@@ -1,0 +1,131 @@
+"""Contrapeso: le na SEC (dados publicos dos EUA) os numeros das empresas de base_eua.json."""
+import gzip, json, time, urllib.request, urllib.error
+from datetime import date, timedelta
+UA = {"User-Agent": "Contrapeso estudo pessoal salamito689@users.noreply.github.com", "Accept-Encoding": "gzip"}
+NI = ["NetIncomeLossAvailableToCommonStockholdersBasic", "NetIncomeLoss", "ProfitLoss"]
+EQ = ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
+DV = ["PaymentsOfDividendsCommonStock", "PaymentsOfDividends", "PaymentsOfOrdinaryDividends", "DividendsCommonStockCash"]
+RC = ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "RevenuesNetOfInterestExpense", "SalesRevenueNet", "RealEstateRevenueNet"]
+D = date.fromisoformat
+
+def pega(u):
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r:
+                b = r.read()
+                return json.loads(gzip.decompress(b) if b[:2] == b"\x1f\x8b" else b)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            err = e
+        except Exception as e:
+            err = e
+        time.sleep(3 * (i + 1))
+    print("SEC erro", err, u)
+    return False
+
+def serie(g, tag):
+    out = {}
+    for x in g.get(tag, {}).get("units", {}).get("USD", []):
+        k = (x.get("start"), x["end"])
+        if k not in out or x.get("filed", "") >= out[k][1]:
+            out[k] = (x["val"], x.get("filed", ""))
+    return {k: v[0] for k, v in out.items()}
+
+def n_dias(k):
+    return (D(k[1]) - D(k[0])).days
+
+def ttm(s):
+    an = [k for k in s if k[0] and 350 <= n_dias(k) <= 380]
+    if not an:
+        return None
+    a = max(an, key=lambda k: k[1])
+    ini = D(a[1]) + timedelta(days=1)
+    y = [k for k in s if k[0] and abs((D(k[0]) - ini).days) <= 7 and k[1] > a[1] and n_dias(k) < 300]
+    if not y:
+        return s[a], a[1]
+    y = max(y, key=lambda k: k[1])
+    p = [k for k in s if k[0] and abs((D(k[0]) - D(a[0])).days) <= 7 and abs((D(y[1]) - D(k[1])).days - 365) <= 10]
+    return (s[a] + s[y] - s[p[0]], y[1]) if p else (s[a], a[1])
+
+def melhor(g, tags):
+    r = None
+    for t in tags:
+        x = ttm(serie(g, t))
+        if x and (r is None or x[1] > r[0][1]):
+            r = (x, t)
+    return r
+
+def anual(g, tags):
+    o = {}
+    for t in reversed(tags):
+        for k, v in serie(g, t).items():
+            if k[0] and 350 <= n_dias(k) <= 380:
+                o[k[1]] = v
+    return o
+
+def empresa(j):
+    g = j.get("facts", {}).get("us-gaap", {})
+    ni = melhor(g, NI)
+    if not ni:
+        return None
+    (lucro, ref), tag = ni
+    if (date.today() - D(ref)).days > 300:
+        return None
+    eq = None
+    for t in EQ:
+        s = serie(g, t)
+        if s:
+            k = max(s, key=lambda k: k[1])
+            if eq is None or k[1] > eq[1]:
+                eq = (s[k], k[1])
+    if not eq or abs((D(eq[1]) - D(ref)).days) > 100:
+        return None
+    pref = serie(g, "PreferredStockValue")
+    p = 0
+    if pref:
+        k = max(pref, key=lambda k: k[1])
+        p = pref[k] if k[1] == eq[1] else 0
+    dv = melhor(g, DV)
+    d = dv[0][0] if dv and abs((D(dv[0][1]) - D(ref)).days) <= 100 else 0
+    if dv and not d and abs((D(dv[0][1]) - D(ref)).days) <= 370:
+        d = dv[0][0]
+    rc = sorted(anual(g, RC).items())[-6:]
+    cr = None
+    if len(rc) >= 4 and rc[0][1] > 0 and rc[-1][1] > 0:
+        cr = round((rc[-1][1] / rc[0][1]) ** (1 / (len(rc) - 1)) - 1, 4)
+    h = {}
+    for e, v in anual(g, NI).items():
+        h[e[:4]] = round(v / 1e6, 1)
+    sh = None
+    s = [x for x in j.get("facts", {}).get("dei", {}).get("EntityCommonStockSharesOutstanding", {}).get("units", {}).get("shares", [])]
+    if s:
+        u = max(s, key=lambda x: (x["end"], x.get("filed", "")))
+        if (date.today() - D(u["end"])).days < 300:
+            sh = round(u["val"] / 1e6, 2)
+    return {"ni": round(lucro / 1e6, 1), "eq": round((eq[0] - p) / 1e6, 1), "dv": round(d / 1e6, 1), "g": cr, "sh": sh, "ref": ref, "h": [[k, h[k]] for k in sorted(h)[-10:]]}
+
+def ler(velho):
+    base = json.load(open("base_eua.json"))
+    m = pega("https://www.sec.gov/files/company_tickers.json")
+    if not m:
+        raise RuntimeError("lista da SEC indisponivel")
+    cik = {x["ticker"].replace("-", "."): x["cik_str"] for x in m.values()}
+    out, sem = {}, []
+    for t in base:
+        j = pega(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik[t]:010d}.json") if t in cik else None
+        x = None
+        if j:
+            try:
+                x = empresa(j)
+            except Exception as e:
+                print("EUA", t, "erro", e)
+        elif j is False and velho and t in velho:
+            x = velho[t]
+        if x:
+            out[t] = x
+        else:
+            sem.append(t)
+        time.sleep(0.25)
+    print(f"EUA: {len(out)} empresas lidas, {len(sem)} sem dado:", " ".join(sem))
+    return out

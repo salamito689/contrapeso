@@ -243,6 +243,12 @@ def principal():
         emp[c] = e
     sem_dado = sorted(set(base) - set(sai))
     res = {"checagem": HOJE.isoformat(), "t": {t: dict(x, c=tic[t]) for t, x in sai.items()}, "c": emp, "cal": cal, "hist": hist, "sem": sem_dado, "avisos": avisos}
+    try:
+        import robo_eua
+        res["us"] = robo_eua.ler(velho.get("us"))
+    except Exception as e:
+        print("EUA: falhou,", e)
+        res["us"] = velho.get("us")
     json.dump(res, open("dados.json", "w"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     print(f"{len(sai)} acoes lidas, {sum(x['ok'] for x in sai.values())} conferem, {sum(x['n'] for x in sai.values())} com balanco novo, {len(sem_dado)} sem dado")
     print("SEM DADO:", " ".join(sem_dado))
