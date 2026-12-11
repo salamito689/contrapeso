@@ -78,6 +78,8 @@ def principal():
     for t in acoes:
         raizes.setdefault(t[:4], []).append(t)
     lidos = {}
+    teste = pega(URL + "listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/" + b64({"issuingCompany": "PETR", "language": "pt-br"}))
+    print("B3 teste PETR:", type(teste).__name__, str(teste)[:200])
     for r, ts in raizes.items():
         j = pega(URL + "listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/" + b64({"issuingCompany": r, "language": "pt-br"}))
         if isinstance(j, list) and j:
@@ -103,8 +105,18 @@ def principal():
             if x["c"] >= HOJE - timedelta(days=40) and (x["p"] is None or x["p"] >= HOJE):
                 ag.append([t, x["k"], round(x["v"], 8), x["c"].isoformat(), x["p"].isoformat() if x["p"] else ""])
     if ok < 0.5 * len(todos):
-        print(f"B3: so {ok} de {len(todos)} responderam; mantive os proventos anteriores")
+        print(f"B3: so {ok} de {len(todos)} responderam; uso a ultima lista salva")
         dv, ag = vb.get("dv") or dv, vb.get("ag") or ag
+        try:
+            sd = json.load(open("b3_seed.json"))
+            iso = lambda x: f"{x[:4]}-{x[4:6]}-{x[6:]}" if x else ""
+            if not vb.get("dv") or sd.get("ck", "") >= vb.get("ck", ""):
+                dv = sd["dv"]
+                ag = [[t, k, v, iso(c), iso(p)] for t, k, v, c, p in sd["ag"]]
+                print("B3: usei a lista lida pelo navegador")
+        except Exception as e:
+            print("B3: sem lista do navegador", e)
+    ag = [x for x in ag if not x[4] or x[4] >= HOJE.isoformat()]
     px, nt = dict(vb.get("px") or {}), dict(vb.get("nt") or {})
     ref = pega("https://cotacao.b3.com.br/mds/api/v1/DailyFluctuationHistory/PETR4")
     dref = (ref or {}).get("TradgFlr", {}).get("date")
