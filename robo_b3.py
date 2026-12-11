@@ -118,7 +118,7 @@ def principal():
         except Exception as e:
             print("B3: sem lista do navegador", e)
     ag = [x for x in ag if not x[4] or x[4] >= HOJE.isoformat()]
-    px, nt = dict(vb.get("px") or {}), dict(vb.get("nt") or {})
+    px, nt, nd = dict(vb.get("px") or {}), dict(vb.get("nt") or {}), dict(vb.get("nd") or {})
     ref = pega("https://cotacao.b3.com.br/mds/api/v1/DailyFluctuationHistory/PETR4")
     dref = (ref or {}).get("TradgFlr", {}).get("date")
     if dref and (ref.get("TradgFlr", {}).get("scty", {}).get("lstQtn")):
@@ -128,13 +128,14 @@ def principal():
             if q:
                 px[t] = [q[-1].get("closPric"), dref]
                 nt[t] = 0
-            elif j is not None and px.get(t, [0, ""])[1] != dref:
+            elif j is not None and px.get(t, [0, ""])[1] != dref and nd.get(t) != dref:
                 nt[t] = nt.get(t, 0) + 1
+                nd[t] = dref
             time.sleep(0.1)
     else:
         print("B3: pregao sem negocios agora; precos mantidos")
     ag.sort(key=lambda x: (x[3], x[0]))
-    velho["b3"] = {"ck": HOJE.isoformat(), "dv": dv, "ag": ag, "px": px, "nt": {k: v for k, v in nt.items() if v}}
+    velho["b3"] = {"ck": HOJE.isoformat(), "dv": dv, "ag": ag, "px": px, "nt": {k: v for k, v in nt.items() if v}, "nd": {k: v for k, v in nd.items() if nt.get(k)}}
     json.dump(velho, open("dados.json", "w"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     print(f"B3: {ok} ativos lidos, {len(dv)} com proventos de 12 meses, {len(ag)} proventos a receber, {len(px)} precos, sem negocio: {sorted(k for k, v in nt.items() if v >= 3)}")
 
