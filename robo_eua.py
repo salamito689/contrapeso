@@ -1,7 +1,9 @@
 """Contrapeso: le na SEC (dados publicos dos EUA) os numeros das empresas de base_eua.json."""
 import gzip, json, time, urllib.request, urllib.error
 from datetime import date, timedelta
-UA = {"User-Agent": "Contrapeso estudo pessoal salamito689@users.noreply.github.com", "Accept-Encoding": "gzip"}
+import os
+UA = {"User-Agent": os.environ.get("SEC_UA") or "Contrapeso estudo pessoal salamito689@users.noreply.github.com", "Accept-Encoding": "gzip", "Host": None}
+UA = {k: v for k, v in UA.items() if v}
 NI = ["NetIncomeLossAvailableToCommonStockholdersBasic", "NetIncomeLoss", "ProfitLoss"]
 EQ = ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
 DV = ["PaymentsOfDividendsCommonStock", "PaymentsOfDividends", "PaymentsOfOrdinaryDividends", "DividendsCommonStockCash"]

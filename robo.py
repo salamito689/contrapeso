@@ -189,7 +189,8 @@ def principal():
                 q = [q[0]] + [None if v is None else round(v / 1e6, 1) for v in q[1:]]
             ultimo[c] = {"ref": dt, "ni": an["lucro"] + la - lb, "pl": doc["pl"], "qt": doc["qt"], "q": q}
     if sem or not n_itr:
-        sys.exit("ERRO: a CVM nao respondeu por completo; nada foi alterado")
+        print("ERRO: a CVM nao respondeu por completo; balancos mantidos")
+        return
     cal, sai, avisos = velho.get("cal", {}), {}, []
     for t, c in sorted(tic.items()):
         u, (l0, v0) = ultimo.get(c), base[t]
@@ -249,6 +250,7 @@ def principal():
     except Exception as e:
         print("EUA: falhou,", e)
         res["us"] = velho.get("us")
+    res["b3"] = velho.get("b3")
     json.dump(res, open("dados.json", "w"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     print(f"{len(sai)} acoes lidas, {sum(x['ok'] for x in sai.values())} conferem, {sum(x['n'] for x in sai.values())} com balanco novo, {len(sem_dado)} sem dado")
     print("SEM DADO:", " ".join(sem_dado))
