@@ -12,8 +12,11 @@ TIPO = {"DIVIDENDO": "D", "JRS CAP PROPRIO": "J", "RENDIMENTO": "R"}
 def pega(u):
     for i in range(3):
         try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=40) as r:
-                return json.loads(r.read().decode("utf-8"))
+            with urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=20) as r:
+                j = json.loads(r.read().decode("utf-8"))
+                while isinstance(j, str) and j[:1] in "[{":
+                    j = json.loads(j)
+                return j
         except Exception as e:
             erro = e
             time.sleep(2 * (i + 1))
@@ -78,8 +81,6 @@ def principal():
     for t in acoes:
         raizes.setdefault(t[:4], []).append(t)
     lidos = {}
-    teste = pega(URL + "listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/" + b64({"issuingCompany": "PETR", "language": "pt-br"}))
-    print("B3 teste PETR:", type(teste).__name__, str(teste)[:200])
     for r, ts in raizes.items():
         j = pega(URL + "listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/" + b64({"issuingCompany": r, "language": "pt-br"}))
         if isinstance(j, list) and j:
