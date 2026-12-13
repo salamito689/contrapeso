@@ -20,6 +20,8 @@ jobs:
         if: always()
       - run: python3 robo_div_eua.py
         if: always()
+        timeout-minutes: 15
+        continue-on-error: true
       - if: always()
         run: |
           git config user.name "robo-contrapeso"
