@@ -1,0 +1,18 @@
+name: Historico de precos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: balancos
+jobs:
+  historico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 robo_hist.py
+      - run: |
+          git config user.name "robo-contrapeso"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hist.json
+          git diff --cached --quiet || (git commit -m "Historico de precos" && git pull --rebase && git push)
