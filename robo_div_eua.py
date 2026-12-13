@@ -7,16 +7,22 @@ INI = HOJE - timedelta(days=760)
 H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36", "Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9"}
 
 
+FALHA = {"nasdaq": 0, "yahoo": 0}
+INICIO = time.time()
+
+
 def pega(u):
-    for i in range(2):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=20) as r:
-                return json.loads(r.read().decode("utf-8"))
-        except Exception as e:
-            erro = e
-            time.sleep(2)
-    print("EUA div erro", erro, u[:90])
-    return None
+    k = "nasdaq" if "nasdaq" in u else "yahoo"
+    if FALHA[k] >= 8 or time.time() - INICIO > 600:
+        return None
+    try:
+        with urllib.request.urlopen(urllib.request.Request(u, headers=H), timeout=10) as r:
+            FALHA[k] = 0
+            return json.loads(r.read().decode("utf-8"))
+    except Exception as e:
+        FALHA[k] += 1
+        print("EUA div erro", e, u[:90], flush=True)
+        return None
 
 
 def dus(s):
