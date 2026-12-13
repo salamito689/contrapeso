@@ -38,7 +38,7 @@ def mensal(sym):
     d = {}
     for ts, c in zip(r["timestamp"], cl):
         if c:
-            d[datetime.fromtimestamp(ts + tz, timezone.utc).strftime("%Y-%m")] = round(c, 4)
+            d[datetime.fromtimestamp(ts + tz + 43200, timezone.utc).strftime("%Y-%m")] = round(c, 4)
     return [d.get(k) for k in MESES]
 
 
@@ -94,6 +94,11 @@ def principal():
         v = mensal(t.replace(".", "-") + (".SA" if t in br else ""))
         if v and any(v):
             p[t] = v
+        time.sleep(0.25)
+    for k, sym in [("BTC", "BTC-BRL"), ("ETH", "ETH-BRL"), ("SOL", "SOL-BRL"), ("USDT", "USDT-BRL")]:
+        v = mensal(sym)
+        if v and any(v):
+            p[k] = v
         time.sleep(0.25)
     if len(p) < 0.3 * len(br + us) and velho.get("p"):
         print(f"hist: so {len(p)} lidos; mantive os anteriores")
