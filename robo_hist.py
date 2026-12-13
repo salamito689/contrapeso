@@ -90,15 +90,20 @@ def principal():
             if any(x is not None for x in v):
                 b["IPCA"] = v
     p = {}
+    for k in ["BTC", "ETH", "SOL"]:
+        v = mensal(k + "-BRL")
+        if not (v and any(v)) and b.get("USD"):
+            u = mensal(k + "-USD")
+            if u:
+                v = [round(a * c, 2) if a and c else None for a, c in zip(u, b["USD"])]
+        print("cripto", k, "ok" if v and any(v) else "falhou", flush=True)
+        if v and any(v):
+            p[k] = v
+        time.sleep(0.3)
     for t in br + us:
         v = mensal(t.replace(".", "-") + (".SA" if t in br else ""))
         if v and any(v):
             p[t] = v
-        time.sleep(0.25)
-    for k, sym in [("BTC", "BTC-BRL"), ("ETH", "ETH-BRL"), ("SOL", "SOL-BRL"), ("USDT", "USDT-BRL")]:
-        v = mensal(sym)
-        if v and any(v):
-            p[k] = v
         time.sleep(0.25)
     if len(p) < 0.3 * len(br + us) and velho.get("p"):
         print(f"hist: so {len(p)} lidos; mantive os anteriores")
