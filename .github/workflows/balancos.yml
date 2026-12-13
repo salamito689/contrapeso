@@ -18,6 +18,8 @@ jobs:
           SEC_UA: ${{ secrets.SEC_UA }}
       - run: python3 robo_b3.py
         if: always()
+      - run: python3 robo_div_eua.py
+        if: always()
       - if: always()
         run: |
           git config user.name "robo-contrapeso"
