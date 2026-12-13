@@ -68,8 +68,27 @@ def principal():
         time.sleep(0.3)
     for k, c in [("CDI", 4391), ("IPCA", 433)]:
         v = sgs(c)
-        if v:
+        if v and any(x is not None for x in v):
             b[k] = v
+    if "CDI" not in b:
+        v = mensal("LFTS11.SA")
+        if v and any(v):
+            r = [None] + [(v[i] / v[i - 1] - 1) * 100 if v[i] and v[i - 1] else None for i in range(1, len(v))]
+            b["CDI"] = [round(x, 4) if x is not None else None for x in r]
+            b["CDIfonte"] = "LFTS11"
+    if "IPCA" not in b:
+        j = pega("https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63/p/last%2048?formato=json", 30)
+        if isinstance(j, list) and len(j) > 1:
+            d = {}
+            for x in j[1:]:
+                p = str(x.get("D3C", ""))
+                try:
+                    d[p[:4] + "-" + p[4:6]] = float(x.get("V"))
+                except (TypeError, ValueError):
+                    pass
+            v = [d.get(k) for k in MESES]
+            if any(x is not None for x in v):
+                b["IPCA"] = v
     p = {}
     for t in br + us:
         v = mensal(t.replace(".", "-") + (".SA" if t in br else ""))
