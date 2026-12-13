@@ -7,6 +7,8 @@ UA = {k: v for k, v in UA.items() if v}
 NI = ["NetIncomeLossAvailableToCommonStockholdersBasic", "NetIncomeLoss", "ProfitLoss"]
 EQ = ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
 DV = ["PaymentsOfDividendsCommonStock", "PaymentsOfDividends", "PaymentsOfOrdinaryDividends", "DividendsCommonStockCash"]
+OCF = ["NetCashProvidedByUsedInOperatingActivities", "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations"]
+CPX = ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets", "PaymentsForCapitalImprovements", "PaymentsToAcquireOtherPropertyPlantAndEquipment"]
 RC = ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "RevenuesNetOfInterestExpense", "SalesRevenueNet", "RealEstateRevenueNet"]
 D = date.fromisoformat
 
@@ -26,9 +28,9 @@ def pega(u):
     print("SEC erro", err, u)
     return False
 
-def serie(g, tag):
+def serie(g, tag, un="USD"):
     out = {}
-    for x in g.get(tag, {}).get("units", {}).get("USD", []):
+    for x in g.get(tag, {}).get("units", {}).get(un, []):
         k = (x.get("start"), x["end"])
         if k not in out or x.get("filed", "") >= out[k][1]:
             out[k] = (x["val"], x.get("filed", ""))
@@ -58,10 +60,10 @@ def melhor(g, tags):
             r = (x, t)
     return r
 
-def anual(g, tags):
+def anual(g, tags, un="USD"):
     o = {}
     for t in reversed(tags):
-        for k, v in serie(g, t).items():
+        for k, v in serie(g, t, un).items():
             if k[0] and 350 <= n_dias(k) <= 380:
                 o[k[1]] = v
     return o
@@ -105,7 +107,17 @@ def empresa(j):
         u = max(s, key=lambda x: (x["end"], x.get("filed", "")))
         if (date.today() - D(u["end"])).days < 300:
             sh = round(u["val"] / 1e6, 2)
-    return {"ni": round(lucro / 1e6, 1), "eq": round((eq[0] - p) / 1e6, 1), "dv": round(d / 1e6, 1), "g": cr, "sh": sh, "ref": ref, "h": [[k, h[k]] for k in sorted(h)[-10:]]}
+    fcf = None
+    oc = melhor(g, OCF)
+    if oc and abs((D(oc[0][1]) - D(ref)).days) <= 100:
+        cx = melhor(g, CPX)
+        c = cx[0][0] if cx and abs((D(cx[0][1]) - D(oc[0][1])).days) <= 100 else 0
+        fcf = round((oc[0][0] - c) / 1e6, 1)
+    ao, ac = anual(g, OCF), anual(g, CPX)
+    fh = [[e[:10], round((ao[e] - ac.get(e, 0)) / 1e6, 1)] for e in sorted(ao)[-6:]]
+    ep = anual(g, ["EarningsPerShareDiluted", "EarningsPerShareBasic"], "USD/shares")
+    eh = [[e[:10], round(ep[e], 3)] for e in sorted(ep)[-7:]]
+    return {"ni": round(lucro / 1e6, 1), "eq": round((eq[0] - p) / 1e6, 1), "dv": round(d / 1e6, 1), "g": cr, "sh": sh, "ref": ref, "h": [[k, h[k]] for k in sorted(h)[-10:]], "fcf": fcf, "fh": fh, "eh": eh}
 
 def ler(velho):
     base = json.load(open("base_eua.json"))
