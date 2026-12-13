@@ -105,6 +105,18 @@ def principal():
         for x in meus:
             if x["c"] >= HOJE - timedelta(days=40) and (x["p"] is None or x["p"] >= HOJE):
                 ag.append([t, x["k"], round(x["v"], 8), x["c"].isoformat(), x["p"].isoformat() if x["p"] else ""])
+    if ok >= 0.5 * len(todos):
+        ini = HOJE - timedelta(days=760)
+        hist = {}
+        for t in todos:
+            l = lidos.get(t[:4] + "#F") if t in fiis else lidos.get(t[:4])
+            if not l:
+                continue
+            meus = [x for x in l if casa(t, x["isin"]) and x["c"] >= ini]
+            if meus:
+                hist[t] = sorted([[x["k"], round(x["v"], 8), x["c"].isoformat(), x["p"].isoformat() if x["p"] else ""] for x in meus], key=lambda y: y[2])
+        json.dump({"ck": HOJE.isoformat(), "p": hist}, open("proventos.json", "w"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+        print(f"B3: historico de proventos de {len(hist)} ativos salvo")
     if ok < 0.5 * len(todos):
         print(f"B3: so {ok} de {len(todos)} responderam; uso a ultima lista salva")
         dv, ag = vb.get("dv") or dv, vb.get("ag") or ag
