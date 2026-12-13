@@ -115,9 +115,11 @@ def empresa(j):
         fcf = round((oc[0][0] - c) / 1e6, 1)
     ao, ac = anual(g, OCF), anual(g, CPX)
     fh = [[e[:10], round((ao[e] - ac.get(e, 0)) / 1e6, 1)] for e in sorted(ao)[-6:]]
+    rv = anual(g, RC)
+    rh = [[e[:10], round(rv[e] / 1e6, 1)] for e in sorted(rv)[-7:]]
     ep = anual(g, ["EarningsPerShareDiluted", "EarningsPerShareBasic"], "USD/shares")
     eh = [[e[:10], round(ep[e], 3)] for e in sorted(ep)[-7:]]
-    return {"ni": round(lucro / 1e6, 1), "eq": round((eq[0] - p) / 1e6, 1), "dv": round(d / 1e6, 1), "g": cr, "sh": sh, "ref": ref, "h": [[k, h[k]] for k in sorted(h)[-10:]], "fcf": fcf, "fh": fh, "eh": eh}
+    return {"ni": round(lucro / 1e6, 1), "eq": round((eq[0] - p) / 1e6, 1), "dv": round(d / 1e6, 1), "g": cr, "sh": sh, "ref": ref, "h": [[k, h[k]] for k in sorted(h)[-10:]], "fcf": fcf, "fh": fh, "eh": eh, "rh": rh}
 
 def ler(velho):
     base = json.load(open("base_eua.json"))
