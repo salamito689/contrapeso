@@ -115,7 +115,12 @@ def principal():
             meus = [x for x in l if casa(t, x["isin"]) and x["c"] >= ini]
             if meus:
                 hist[t] = sorted([[x["k"], round(x["v"], 8), x["c"].isoformat(), x["p"].isoformat() if x["p"] else ""] for x in meus], key=lambda y: y[2])
-        json.dump({"ck": HOJE.isoformat(), "p": hist}, open("proventos.json", "w"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+        try:
+            pv = json.load(open("proventos.json"))
+        except Exception:
+            pv = {}
+        pv.update({"ck": HOJE.isoformat(), "p": hist})
+        json.dump(pv, open("proventos.json", "w"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
         print(f"B3: historico de proventos de {len(hist)} ativos salvo")
     if ok < 0.5 * len(todos):
         print(f"B3: so {ok} de {len(todos)} responderam; uso a ultima lista salva")
