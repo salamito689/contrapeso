@@ -77,7 +77,7 @@ def principal():
     acoes = list(json.load(open("base.json")))
     fiis = json.load(open("base_fii.json"))
     todos = acoes + fiis
-    raizes, dv, ag, ok = {}, {}, [], 0
+    raizes, dv, ag, ok, tr = {}, {}, [], 0, []
     for t in acoes:
         raizes.setdefault(t[:4], []).append(t)
     lidos = {}
@@ -101,7 +101,10 @@ def principal():
         meus = [x for x in l if casa(t, x["isin"])]
         if not meus and t.endswith("11") and t not in fiis and not any(casa(t, x["isin"]) for x in l):
             continue
-        dv[t] = round(sum(x["v"] for x in meus if HOJE - timedelta(days=365) < x["c"] <= HOJE), 6)
+        if len(l) >= 10 and min(x["c"] for x in l) > HOJE - timedelta(days=365):
+            tr.append(t)
+        else:
+            dv[t] = round(sum(x["v"] for x in meus if HOJE - timedelta(days=365) < x["c"] <= HOJE), 6)
         for x in meus:
             if x["c"] >= HOJE - timedelta(days=40) and (x["p"] is None or x["p"] >= HOJE):
                 ag.append([t, x["k"], round(x["v"], 8), x["c"].isoformat(), x["p"].isoformat() if x["p"] else ""])
@@ -152,7 +155,7 @@ def principal():
     else:
         print("B3: pregao sem negocios agora; precos mantidos")
     ag.sort(key=lambda x: (x[3], x[0]))
-    velho["b3"] = {"ck": HOJE.isoformat(), "dv": dv, "ag": ag, "px": px, "nt": {k: v for k, v in nt.items() if v}, "nd": {k: v for k, v in nd.items() if nt.get(k)}}
+    velho["b3"] = {"ck": HOJE.isoformat(), "dv": dv, "tr": tr, "ag": ag, "px": px, "nt": {k: v for k, v in nt.items() if v}, "nd": {k: v for k, v in nd.items() if nt.get(k)}}
     json.dump(velho, open("dados.json", "w"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
     print(f"B3: {ok} ativos lidos, {len(dv)} com proventos de 12 meses, {len(ag)} proventos a receber, {len(px)} precos, sem negocio: {sorted(k for k, v in nt.items() if v >= 3)}")
 
