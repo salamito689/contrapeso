@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SalamitoSkins | Skins de CS2</title>
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
+<meta name="description" content="Skins de CS2 com preço em reais, float e pattern à vista. Pedido fechado pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SalamitoSkins | Skins de CS2">
+<meta property="og:description" content="Skins de CS2 com preço em reais, float e pattern à vista. Pedido fechado pelo WhatsApp.">
+<meta property="og:image" content="https://salamitoskins.com.br/og.png">
+<meta name="theme-color" content="#080f1e">
+<style>
+:root{color-scheme:dark;--bg:#080f1e;--panel:#111c30;--panel2:#0c1729;--line:#28374f;--text:#edf5ff;--muted:#9baecb;--blue:#42b5ff;--blue2:#196cfa;--green:#22c55e}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 75% -15%,#193e76 0,transparent 42%),var(--bg);color:var(--text);font:14px system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+header{position:sticky;top:0;z-index:5;background:#0b1526ee;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.wrap{max-width:1400px;margin:auto;padding:0 20px}
+.top{min-height:68px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:850;letter-spacing:-1px;color:#fff;text-decoration:none}
+.logo img{width:54px;height:54px;border-radius:12px;display:block}
+.sk{background:linear-gradient(90deg,#a2e8ff,#42b5ff,#196cfa);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+nav{display:flex;gap:6px}
+nav a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--muted);font-weight:650}
+nav a[aria-current=page]{background:var(--blue2);color:#fff}
+nav a{white-space:nowrap}
+@media(max-width:860px){nav{flex-wrap:wrap;width:100%;gap:4px 2px}nav a{padding:8px 11px;font-size:14px}}
+.sp{flex:1}
+.tag.hold{color:#f5b942;font-weight:700}
+.wa{background:linear-gradient(90deg,var(--blue),var(--blue2));color:#fff;text-decoration:none;font-weight:700;padding:9px 18px;border-radius:999px}
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:22px;padding:22px 0 60px}
+.sidefoot,.sideclose{display:none}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.side{display:none}.side.open{display:block;position:fixed;inset:0;height:100vh;height:100dvh;align-self:auto;z-index:40;max-height:none;border-radius:0;border:0;padding:16px 16px 96px;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}.sidefoot{position:fixed;left:0;right:0;bottom:0;z-index:41;display:flex;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));background:#0b1526;border-top:1px solid var(--line)}.sidefoot .btn{flex:1;padding:13px;font-weight:700}.sidefoot .apply{background:var(--blue2);border-color:var(--blue)}.sidehead{display:flex;justify-content:space-between;align-items:center}.sideclose{display:inline-block}}
+.side{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;align-self:start;position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto}
+.side h2{font-size:15px;margin:0 0 6px}
+.f{margin:16px 0 0}
+.f>label,.f>b{display:block;color:#b8c8e0;font-size:12px;font-weight:700;margin-bottom:6px}
+input[type=text],input[type=search],input[type=number],select{width:100%;background:var(--panel2);color:var(--text);border:1px solid #334661;border-radius:9px;padding:10px;font:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chk{display:flex;gap:8px;align-items:center;padding:3px 0;color:var(--text)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip,.btn{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:7px 13px;font:inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--blue2);border-color:var(--blue)}
+.link{background:none;border:0;color:var(--blue);cursor:pointer;font:inherit;padding:0}
+.bar{display:flex;gap:10px;align-items:center;margin-bottom:14px;flex-wrap:wrap}
+.bar input{flex:1;min-width:180px}.bar select{width:auto}
+.status{color:var(--muted);font-size:12px;margin:4px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px}
+@media(min-width:861px){
+.layout{grid-template-columns:260px minmax(0,1fr);gap:20px;padding-top:16px}
+.side{top:76px;max-height:calc(100vh - 92px);padding:16px}
+.side .sidehead{display:none}.side .f{margin:14px 0 0}.side .f:first-of-type{margin-top:0}
+.f[data-l="Tipo"]{display:none}
+.tipos{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.tipos .chip{padding:6px 12px;font-size:13px}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(min-width:1500px){.wrap{max-width:1640px}.grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(min-width:861px) and (max-width:1180px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:861px) and (max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.tipos{display:none}}
+.card{background:linear-gradient(155deg,#182842,#101b2f);border:1px solid #2a3b56;border-radius:15px;overflow:hidden;display:flex;flex-direction:column}
+.vis{height:130px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 55%,#2a4c7a 0,transparent 62%),#101c30;cursor:pointer}
+.vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:12px;box-sizing:border-box}
+.vis .ph{font-size:40px;opacity:.35}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.name{font-weight:750;font-size:13px;line-height:1.35;cursor:pointer}
+.tag{font-size:10px;color:var(--muted)}
+table.w{width:100%;border-collapse:separate;border-spacing:0 3px;font-size:12px}
+table.w td{padding:5px 8px;background:var(--panel2)}
+table.w td:first-child{border-radius:7px 0 0 7px;color:var(--muted);width:38px}
+table.w td:last-child{border-radius:0 7px 7px 0;text-align:right;color:var(--muted);font-size:11px}
+table.w tr.best td{background:#0f3b24;color:#d7ffe7}
+table.w tr.best td:first-child{box-shadow:inset 3px 0 var(--green)}
+table.w tr{cursor:pointer}
+table.w tr:hover td{filter:brightness(1.25)}
+table.w td.p{text-align:right;font-weight:750;color:var(--text)}
+table.w tr.none td{opacity:.45;cursor:default}
+.more{margin:22px auto 0;display:block}
+.stot{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin:2px 0 12px;padding:10px 14px;border:1px solid var(--line,#1f3350);border-radius:12px;background:rgba(40,110,255,.08)}.stot:empty{display:none}.stotl{font-size:13px;opacity:.8}.stotv{font-size:20px}.stotn{font-size:13px;opacity:.7}
+
+/* celular: 2 anúncios por linha no catálogo e campos com 16px (o iPhone dá zoom em campo menor que isso) */
+@media(max-width:860px){input:not([type=range]):not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}}
+@media(max-width:600px){
+#grid:not(.lstgrid){grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#grid:not(.lstgrid) .card{border-radius:13px}
+#grid:not(.lstgrid) .vis{height:92px}
+#grid:not(.lstgrid) .vis img{padding:7px}
+#grid:not(.lstgrid) .body{padding:8px 8px 10px;gap:6px}
+#grid:not(.lstgrid) .name{font-size:12px;line-height:1.28;min-height:3.1em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#grid:not(.lstgrid) table.w{font-size:11px;border-spacing:0 2px}
+#grid:not(.lstgrid) table.w td{padding:4px 5px}
+#grid:not(.lstgrid) table.w td:first-child{width:auto}
+#grid:not(.lstgrid) table.w td:last-child{display:none}
+#grid:not(.lstgrid) .buy{font-size:12px;padding:8px 4px}
+}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;padding:44px 0 30px}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:1px;background:var(--blue)}
+.hero h1{font-size:clamp(34px,5.4vw,60px);line-height:1.04;margin:14px 0 14px;letter-spacing:-.02em}.hero h1 em{font-style:normal;color:var(--blue)}
+.hero p.lead{color:var(--muted);font-size:17px;line-height:1.55;max-width:520px;margin:0 0 22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 20px}.cta a{text-decoration:none;font-weight:750;padding:13px 22px;border-radius:12px;font-size:15px}
+.cta .p{background:linear-gradient(90deg,var(--blue),var(--blue2));color:#fff}.cta .s{background:var(--panel2);border:1px solid var(--line);color:var(--text)}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:13px}.ticks span:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px}
+.herovis{position:relative;display:grid;place-items:center;min-height:300px}.herovis:before{content:"";position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,#2457e655,transparent 68%)}
+.herovis img{position:relative;width:min(300px,70%);border-radius:28px;box-shadow:0 24px 70px #0009;border:1px solid var(--line)}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:16px;background:var(--panel2);margin:14px 0 54px}.trio div{padding:20px 22px;border-right:1px solid var(--line)}.trio div:last-child{border:0}.trio b{display:block;margin-bottom:4px}.trio small{color:var(--muted);font-size:13px;line-height:1.45}
+.sec{margin:0 0 64px}.sec h2{font-size:clamp(26px,3.6vw,38px);margin:12px 0 10px;letter-spacing:-.01em}.sec .sub{color:var(--muted);max-width:560px;line-height:1.55;margin:0 0 18px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.steps div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.steps i{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#1b3a6e;color:var(--blue);font-style:normal;font-weight:800;margin-bottom:10px}.steps b{display:block;margin-bottom:4px}.steps small{color:var(--muted);line-height:1.45}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}.about .ph{aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center}.about .ph img{width:100%;height:100%;object-fit:cover}.about p{color:var(--muted);line-height:1.65;margin:0 0 12px;font-size:15px}
+.fbhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.fbgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}.fbc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:14px;text-decoration:none;color:var(--text)}.fbc:hover{border-color:var(--blue)}
+.fbc p{margin:0;line-height:1.5;font-size:14px}.fbw{display:flex;align-items:center;gap:10px;margin-top:auto}.fbw .av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;flex:none}.fbw b{display:block;font-size:13px}.fbw small{color:var(--muted);font-size:12px}
+.igb{margin-left:auto;display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:11px}.igb svg{width:16px;height:16px}
+.final{background:linear-gradient(120deg,#12284d,#0c1729);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:40px}.final h2{margin:6px 0}.final p{margin:0;color:var(--muted)}
+@media(max-width:860px){.hero,.about{grid-template-columns:1fr}.herovis{order:-1;min-height:200px}.trio,.steps,.fbgrid{grid-template-columns:1fr}.trio div{border-right:0;border-bottom:1px solid var(--line)}.hero{padding-top:22px}}
+.skel{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:18px}.skel i{display:block;height:230px;border-radius:14px;background:linear-gradient(100deg,#0f1b33 30%,#16264a 50%,#0f1b33 70%);background-size:200% 100%;animation:skl 1.2s linear infinite}@keyframes skl{to{background-position:-200% 0}}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+.crumb{margin:18px 0 14px;color:var(--muted)}
+.head{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.head .vis{width:200px;height:130px;border-radius:14px;cursor:default}
+.head h1{font-size:22px;margin:0 0 4px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start;margin:6px auto 30px;max-width:1180px}
+.bigvis .vis{height:auto;aspect-ratio:16/11;border-radius:20px;cursor:default;box-shadow:0 20px 60px rgba(0,0,0,.45),inset 0 -3px 0 var(--blue2)}
+.bigvis .vis img{padding:6%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:16px}
+.facts small{display:block;color:var(--muted);font-size:12px;margin-bottom:3px}.facts b{font-size:14px}
+.weap{color:var(--muted);font-weight:650;font-size:15px}
+h1.skin{font-size:clamp(30px,4.2vw,50px);line-height:1.05;margin:6px 0 16px;font-weight:850;letter-spacing:-.5px}
+.lbl{color:#b8c8e0;font-size:12px;font-weight:700;margin:16px 0 8px}
+.vtabs{display:inline-flex;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:5px;margin-bottom:4px}
+.vtab{background:none;border:1px solid transparent;color:var(--text);border-radius:10px;padding:7px 14px;font:inherit;cursor:pointer;text-align:left}
+.vtab small{display:block;color:var(--muted);font-size:11px}.vtab[aria-pressed=true]{background:var(--blue2);border-color:var(--blue)}.vtab[aria-pressed=true] small{color:#dbe8ff}
+.wgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.wtile{background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:12px 4px;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}
+.wtile b{font-size:17px}.wtile small{color:var(--muted);font-size:12px}
+.wtile.best{border-color:var(--green)}.wtile.best small{color:#7bf0a8}
+.wtile[aria-pressed=true]{background:linear-gradient(160deg,var(--blue),var(--blue2));border-color:var(--blue)}.wtile[aria-pressed=true] small{color:#fff}
+.wtile.none{opacity:.4;border-style:dashed;cursor:default}
+.pcard{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;background:linear-gradient(160deg,#10223f,#0c1729);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:18px 0 14px}
+.pcard h3{margin:0 0 4px;font-size:22px}
+.bigprice{font-size:clamp(34px,4vw,48px);font-weight:900;letter-spacing:-1px}
+.buy.wide{display:flex;width:100%;box-sizing:border-box;padding:15px;font-size:16px;border-radius:12px}
+.note{color:var(--muted);font-size:12.5px;line-height:1.5;margin:14px 0 0}
+.sec{margin:10px 0 50px}.sec h2{font-size:26px;margin:0 0 4px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:6px 18px 10px;margin:16px 0}
+.adm{margin-top:8px;border-top:1px dashed var(--line,#2a3550);padding-top:8px}.adm .btns input{flex:1 1 120px;min-width:110px}
+.lstgrid .btns{flex-wrap:wrap}.lstgrid .btns>*{min-width:110px}
+.lstgrid .vis{height:170px}
+
+.stage{position:relative;overflow:hidden;border-radius:26px;border:1px solid var(--line);padding:22px 26px 12px;margin:6px 0 20px;background:radial-gradient(120% 90% at 50% 38%,color-mix(in srgb,var(--acc,#2a62d6) 38%,transparent) 0,transparent 62%),linear-gradient(180deg,#0e1b33,#09111f);text-align:center}
+.ghost{position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);font-size:clamp(70px,15vw,210px);font-weight:900;letter-spacing:-4px;white-space:nowrap;color:transparent;-webkit-text-stroke:2px color-mix(in srgb,var(--acc,#2a62d6) 30%,transparent);pointer-events:none;user-select:none;max-width:100%;overflow:hidden;text-overflow:clip}
+.stop{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.wpn{color:#b8c8e0;font-weight:700;margin-right:4px}
+.pill{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--text);border-radius:999px;padding:5px 12px;font:inherit;font-size:12.5px}
+.pv{cursor:pointer}.pv[aria-pressed=true]{background:linear-gradient(90deg,var(--blue),var(--blue2));border-color:var(--blue)}
+.pic{position:relative;max-width:640px;margin:0 auto}
+.pic .vis{height:auto;aspect-ratio:16/8;background:none;cursor:default;overflow:visible}
+.pic .vis img{padding:0;filter:drop-shadow(0 22px 28px rgba(0,0,0,.55))}
+.plat{position:relative;height:26px;max-width:520px;margin:-6px auto 4px;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc,#2a62d6) 70%,#fff 0%),transparent);opacity:.55;filter:blur(6px)}
+h1.skin{position:relative;margin:2px 0 14px;font-size:clamp(28px,4.4vw,52px);line-height:1.05;font-weight:900;letter-spacing:-.5px;background:linear-gradient(90deg,#fff,#9cc4ff 55%,#4aa8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.buyrow{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(260px,1fr);gap:18px;align-items:stretch;margin-bottom:30px}
+.spec{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:18px 18px 20px}
+.rail{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}.ruler{display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted);margin:8px 2px 0;padding-top:8px;border-top:3px solid;border-image:linear-gradient(90deg,#2ee6a0,#4aa8ff,#7a6bff) 1}
+.spfoot{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.spfoot small{display:block;color:var(--muted);font-size:11px}.spfoot b{font-size:14px}
+.seg{flex-basis:auto;min-width:max-content;text-align:center;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:14px 10px 10px;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative}
+.seg b{font-size:18px}.seg small{font-size:11.5px;color:var(--text);white-space:nowrap}.seg em{font-style:normal;font-size:10px;color:var(--muted);white-space:nowrap}
+.seg.best{border-color:var(--green)}.seg.best small{color:#7bf0a8}
+.seg[aria-pressed=true]{background:linear-gradient(170deg,var(--blue),var(--blue2));border-color:#8cc8ff;box-shadow:0 8px 24px rgba(40,110,255,.4)}.seg[aria-pressed=true] em,.seg[aria-pressed=true] small{color:#eaf3ff}
+.seg.none{opacity:.4;border-style:dashed;cursor:default}
+.ticket{position:relative;background:linear-gradient(160deg,#10223f,#0b1426);border:1px solid var(--line);border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.ticket::before,.ticket::after{content:"";position:absolute;left:-9px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+.ticket::before{top:46%}.ticket::after{display:none}
+.tk1{font-size:11px;color:#b8c8e0;font-weight:700;text-transform:uppercase;letter-spacing:.8px}
+.tip{display:flex;gap:10px;align-items:center;background:rgba(74,168,255,.09);border:1px dashed #3a67a8;border-radius:14px;padding:9px 12px;margin:8px 0}
+.tip img{width:34px;height:34px;flex:none}.tip p{margin:0;font-size:12.5px;line-height:1.45;color:#cfe0ff}
+.wbar{margin:6px 2px 2px}.wbar .wb{position:relative;display:flex;height:7px;border-radius:4px;gap:1px}.wbar .wb i{display:block;min-width:0}.wbar .wb i:first-child{border-radius:4px 0 0 4px}.wbar .wb i:last-of-type{border-radius:0 4px 4px 0}
+.wbar .wb b{position:absolute;top:-4px;width:4px;height:15px;border-radius:2px;background:#fff;box-shadow:0 0 0 1.5px #0a1424,0 0 6px rgba(255,255,255,.7)}
+.wbar .wl{display:flex;margin-top:5px;font-size:9.5px;color:var(--muted);gap:1px}.wbar .wl span{text-align:center;min-width:0;overflow:visible;white-space:nowrap}.wbar .wl span.on{color:#fff;font-weight:700}
+.wbar .wr{position:relative;height:16px;margin-top:6px}.wbar .wr span{position:absolute;transform:translateX(-50%);font-size:11px;font-weight:800;color:#fff;white-space:nowrap}
+.spec .wbar{margin:12px 2px 0}.spec .wbar .wb{height:9px}.spec .wbar .wl{font-size:11px}
+.gauge{position:relative;height:5px;border-radius:4px;background:linear-gradient(90deg,#2ee6a0,#4aa8ff,#7a6bff);margin:4px 2px 2px}.gauge i{position:absolute;top:-4px;width:3px;height:13px;border-radius:2px;background:#fff;box-shadow:0 0 6px #fff}
+.gl{display:flex;justify-content:space-between;font-size:9.5px;color:var(--muted)}
+.ribbon{position:absolute;top:10px;left:10px;z-index:2;background:linear-gradient(90deg,#1fd18a,#18a96c);color:#04150d;font-weight:800;font-size:11px;padding:4px 10px;border-radius:999px}
+.ribbon.b{background:linear-gradient(90deg,#4aa8ff,#2a62d6);color:#fff;left:auto;right:10px}
+.lst{position:relative}
+@media(max-width:860px){.buyrow{grid-template-columns:1fr}.stage{padding:16px 12px 8px;border-radius:20px}.rail .seg{flex:1 1 28%!important;min-width:0;padding:12px 4px 9px}.seg b{font-size:15px}.seg small{font-size:10px}.seg em{display:none}.ticket::before{display:none}}
+
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:18px}.wgrid{gap:5px}.wtile{padding:10px 2px}.wtile small{font-size:10.5px}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.tabs .chip{display:flex;flex-direction:column;align-items:flex-start;gap:2px;border-radius:12px}
+.tabs .chip small{color:var(--muted)}
+.row .chip{display:inline-flex;flex-direction:column;align-items:flex-start;gap:1px}.row .chip small{color:var(--muted);font-size:10px}.row .chip.best{border-color:var(--green)}.row .chip.best small{color:#7bf0a8}
+.tabs .chip.best{border-color:var(--green)}
+.tabs .chip.best small{color:#7bf0a8}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.row>span{color:var(--muted);font-size:12px;font-weight:700;margin-right:4px}
+.lst .meta{display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:12px}
+.lst .meta div{background:var(--panel2);border-radius:8px;padding:6px 8px}
+.lst .meta b{display:block;font-size:10px;color:var(--muted);font-weight:600}
+.stk{display:flex;flex-wrap:wrap;gap:4px}
+.stkf{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.stkw{position:relative;flex:1 1 280px;min-width:0}.stkw input{width:100%}.sgl{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:30;background:var(--panel);border:1px solid #334661;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.5);max-height:320px;overflow:auto}.sgl[hidden]{display:none}.sgo{padding:9px 12px;font-size:13px;cursor:pointer;border-bottom:1px solid #1b2a42}.sgo:last-child{border-bottom:0}.sgo:hover,.sgo.on{background:#17325c}.stkf select{flex:0 0 auto;width:auto}.stkf .chip{flex:0 0 auto}
+.stk span.hit{background:#14532d;border-color:#3ddc84;color:#d9ffe9}
+.stk span{font-size:11px;background:#14305a;border:1px solid #35547b;border-radius:6px;padding:2px 7px}
+.price{font-size:24px;font-weight:850;margin-top:auto}
+.btns{display:flex;gap:8px}
+.btns a{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:9px 6px;border-radius:9px;font-weight:700;text-decoration:none;font-size:13px}
+.insp{border:1px solid #388cda;color:#9edbff}
+.buy{background:linear-gradient(90deg,var(--blue),var(--blue2));color:#fff;display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:9px;font-weight:700;text-decoration:none;font-size:14px;text-align:center}
+.btns .buy{flex:1;padding:9px 6px;font-size:13px}
+.body>.buy{width:100%;box-sizing:border-box;padding:9px 6px;font-size:13px;margin-top:auto}
+.card .name{min-height:2.7em}
+.dual{position:relative;height:26px;margin:4px 0}
+.dual input[type=range]:focus{outline:none}.dual input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px #42b5ff88}
+.dual .track{position:absolute;left:0;right:0;top:11px;height:4px;border-radius:4px;background:#26395a}
+.dual input[type=range]{position:absolute;left:0;top:0;width:100%;height:26px;margin:0;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+.dual input[type=range]::-webkit-slider-thumb{pointer-events:auto;-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:linear-gradient(90deg,var(--blue),var(--blue2));border:2px solid #fff;cursor:grab}
+.dual input[type=range]::-moz-range-thumb{pointer-events:auto;width:16px;height:16px;border-radius:50%;background:var(--blue2);border:2px solid #fff;cursor:grab}
+.dual input[type=range]::-webkit-slider-runnable-track{background:none}
+.dual input[type=range]::-moz-range-track{background:none}
+.scale{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin:2px 0 8px}
+.fbtn{display:none}
+@media(max-width:860px){.fbtn{display:inline-block}}
+button.buy{border:0;cursor:pointer;font:inherit}
+.cc:not(:empty){background:var(--blue2);color:#fff;border-radius:999px;padding:1px 8px;margin-left:6px;font-size:11px}
+.cart{display:grid;gap:8px;margin:12px 0}
+.crow{display:grid;grid-template-columns:72px minmax(0,1fr) auto auto auto auto;gap:12px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.cname small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
+.cqty{display:flex;align-items:center;gap:8px}.cqty .chip{padding:4px 11px}
+.cline{font-weight:750;min-width:84px;text-align:right}
+.csum{margin:16px 0 40px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.ctot{font-size:22px;font-weight:800}
+.credit{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 7px;margin-top:5px}.credit .clab{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#9fe8c0;font-weight:700}.credit .cval{font-size:20px;font-weight:800;color:#2ee59d;text-shadow:0 0 14px rgba(46,229,157,.35);line-height:1.1}.trinv .trrow .credit{justify-content:center;flex-direction:column;align-items:center}.trinv .trrow .credit .cval{font-size:24px}
+.upsr{margin:14px 0 18px}.upsr input{width:100%;font-size:16px;padding:12px 14px}.upres{display:flex;flex-direction:column;gap:8px;margin-top:10px}.uprow{display:flex;gap:12px;align-items:center;background:var(--card,#0f1b3d);border:1px solid #1d2f63;border-radius:12px;padding:8px 12px}.uprow .cthumb{flex:0 0 auto}.upw{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.upw .chip{width:auto;padding:9px 16px;font-size:16px;font-weight:700}.uprow .cname b{font-size:18px}.uprow{padding:12px 14px}.uplist{display:flex;flex-direction:column;gap:6px;margin-top:8px}.upad{display:flex;align-items:center;gap:10px;background:#0a1424;border:1px solid #1d2f63;border-radius:9px;padding:8px 10px}.upinf{flex:1;min-width:0;font-size:16px}.upinf small{font-size:13px}.upp{font-size:18px}.upad .chip{font-size:15px;padding:8px 14px}.insp-i{text-decoration:none;font-size:20px;line-height:1;padding:6px 8px;border-radius:8px;background:#13234a;border:1px solid #2a417f;flex:0 0 auto}.insp-i:hover{background:#1c3369}.trrow{position:relative}.trinv .trrow>.insp-i{position:absolute;top:8px;right:8px;font-size:17px;padding:4px 6px}.upinf small{display:block;color:#9db4e8;margin-top:2px}.upp{font-weight:800;color:#2ee59d}.upad .chip{width:auto;padding:6px 12px}
+.wear{display:block;color:#9db4e8;font-weight:600;margin-top:1px}
+.upw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:8px;max-width:520px}.upw.one{display:flex}.upw .chip{width:auto;padding:6px 2px;font-size:15px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;line-height:1.15;min-width:0}.upw .chip b{font-size:15px}.upw .chip small{font-size:11px;font-weight:600;color:#9db4e8;white-space:nowrap}.upw .chip.off{opacity:.35;cursor:default}.upw .chip[aria-pressed=true]{background:#1f4fb4;border-color:#4d86ff;color:#fff}.upw .chip[aria-pressed=true] small{color:#dbe8ff}.upw.one .chip{padding:9px 16px;flex-direction:row;font-size:16px}.trfind{flex-direction:column;align-items:stretch}.trfind .upw{max-width:420px}.fadeb{display:inline-flex;align-items:baseline;gap:6px;padding:4px 12px;border-radius:10px;margin:4px 0;font-weight:800;color:#fff;border:1px solid rgba(255,255,255,.35);box-shadow:0 0 14px rgba(255,120,60,.35)}.fadeb small{font-size:12px;letter-spacing:.12em;opacity:.9}.fadeb strong{font-size:26px;line-height:1.1}.fadeb.f1{background:linear-gradient(90deg,#ff8a00,#ff3d2e)}.fadeb.f2{background:linear-gradient(90deg,#ff3d8b,#c026d3);box-shadow:0 0 14px rgba(236,72,153,.5)}.fadeb.f3{background:linear-gradient(90deg,#ffd000,#ff3d8b 55%,#7c3aed);box-shadow:0 0 18px rgba(255,208,0,.5)}
+.kitgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:16px}.kit{padding:16px;display:flex;flex-direction:column;gap:10px}.kit h2{margin:0;font-size:20px;line-height:1.25}.kit h2+p.tag{min-height:2.7em;margin:0}.kit .kittot{margin-top:auto}.kitadd{width:100%;padding:12px;font-size:16px}.kitrow{min-height:92px;display:flex;align-items:center;gap:12px;background:#0c1729;border:1px solid var(--line);border-radius:12px;padding:8px}.kitimg{width:96px;height:72px;flex:0 0 96px;border-radius:8px}.kitinfo{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}.kitinfo b{font-size:15px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.kitpr{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.kitpr b{font-size:18px;color:#7ee8a3}.kittot{display:flex;justify-content:space-between;align-items:center;font-size:18px;padding:10px 12px;border-radius:10px;background:linear-gradient(90deg,#0f3b2a,#0c1729)}.kittot b{font-size:24px;color:#7ee8a3}
+@media(max-width:520px){.kitrow{flex-wrap:wrap}.kitpr{flex-direction:row;width:100%;justify-content:space-between;align-items:center}.kitimg{width:84px;flex-basis:84px;height:63px}}
+.upk{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}.upk .chip{width:auto;padding:5px 12px;font-size:13px;font-weight:700}.upk .chip[aria-pressed=true]{background:#1f4fb4;border-color:#4d86ff;color:#fff}
+@media(max-width:640px){.uprow{flex-direction:column;align-items:stretch;gap:8px}.uprow .cthumb{align-self:center}.uprow .cname b{font-size:16px}.upw{max-width:none}}
+
+.cnote{display:block;color:#f5c04a;margin-top:3px;font-weight:600}.cnote.bad{color:#ff8a8a}
+.swatches{display:flex;flex-wrap:wrap;gap:5px;align-items:center;max-width:340px}.sw{width:22px;height:22px;border-radius:50%;border:2px solid #2a3d5e;cursor:pointer;padding:0}.sw[aria-pressed="true"]{border-color:#fff;box-shadow:0 0 0 2px #2f7bff}.swn{flex-basis:100%;color:var(--muted);font-size:11px}
+.trbox{width:100%;max-width:560px;box-sizing:border-box;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}.trbox h2{margin:0;font-size:17px}.trbox h3{margin:6px 0 0;font-size:14px}.trbox a.buy{align-self:flex-start}.trbox .err{color:#ff8a8a;margin:0}
+.trth{display:flex;align-items:center;gap:6px;flex:0 0 auto;max-width:48%}.trth .im{width:56px;height:42px;object-fit:contain;flex:0 0 auto}.trth .st{display:flex;flex-wrap:wrap;gap:1px;max-width:104px}.trth .st img{width:25px;height:19px;object-fit:contain}.trrow{display:flex;align-items:center;gap:10px;justify-content:space-between;background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 10px}.trrow .cname{flex:1;min-width:0}.trlist{display:flex;flex-direction:column;gap:6px;max-height:340px;overflow:auto}.trw{display:flex;gap:4px;flex-wrap:wrap}.trsel,.trinv,.trman,.trsum{display:flex;flex-direction:column;gap:8px}
+.trinv .trlist{flex-direction:row;overflow-x:auto;overflow-y:hidden;max-height:none;padding-bottom:6px;scroll-snap-type:x proximity}
+.trinv .trrow{flex:0 0 190px;flex-direction:column;align-items:stretch;justify-content:flex-start;text-align:center;gap:6px;padding:8px;scroll-snap-align:start}
+.trinv .trrow .trth{flex-direction:column;max-width:none;gap:4px}.trinv .trrow .trth .im{width:100%;height:78px}.trinv .trrow .trth .st{justify-content:center;max-width:none}
+.trinv .trrow .cname{flex:0 0 auto}.trinv .trrow .cname b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;line-height:1.25}.trinv .trrow .cname small{display:block;font-size:11px;margin-top:2px}.trinv .trrow .cname small.cnote{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.trinv .trrow>.chip{margin-top:auto;width:100%}
+@media(min-width:1100px){.trbox{max-width:none;display:grid;grid-template-columns:minmax(380px,520px) minmax(0,1fr);column-gap:22px;row-gap:10px;align-items:start}.trbox>*{grid-column:1}.trbox>.trinv{grid-column:2;grid-row:1/span 14}
+.trinv .trlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;overflow-x:hidden;overflow-y:auto;max-height:720px;padding-right:4px}.trinv .trrow{flex:none;padding:10px}.trinv .trrow .trth .im{height:150px}.trinv .trrow .trth .st img{width:38px;height:29px}.trinv .trrow .cname b{font-size:14.5px}.trinv .trrow .cname small{font-size:12px}}
+@media(min-width:1500px){.wrap:has(.trbox){max-width:2300px}}
+.trbox input[type=search]{background:#0a1424;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px;font:inherit;box-sizing:border-box;width:100%}
+.pixbox{width:100%;max-width:560px;box-sizing:border-box;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px}.pixbox summary{cursor:pointer;font-weight:700}.pixbox .err{color:#f5c04a;margin:0}.pixbox input{background:#0a1424;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px;font:inherit;box-sizing:border-box;width:100%}.qrw{background:#fff;padding:6px;border-radius:10px;align-self:flex-start;line-height:0}.pxh{width:100%;max-width:560px}
+.buyform{width:100%;max-width:560px;box-sizing:border-box;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.buyform h2{margin:0;font-size:17px}.buyform label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600}
+.buyform input,.buyform textarea{background:#0a1424;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px;font:inherit;font-weight:400;box-sizing:border-box;width:100%}
+.buyform textarea{min-height:70px;resize:vertical}
+@media(min-width:1100px){.trinv .trlist{grid-template-columns:repeat(2,minmax(0,1fr));max-height:960px}.trinv .trrow{flex-direction:row;align-items:center;text-align:left;gap:14px;min-height:172px;padding:12px 14px}.trinv .trrow .trth{flex:0 0 150px;max-width:150px}.trinv .trrow .trth .im{height:120px}.trinv .trrow .cname{flex:1;min-width:0}.trinv .trrow .cname b{font-size:16px;-webkit-line-clamp:3}.trinv .trrow .wear{font-size:13px}.trinv .trrow .credit{align-items:flex-start;justify-content:flex-start}.trinv .trrow>.chip{margin-top:0;width:auto;align-self:center;padding:10px 16px}}
+@media(min-width:1100px){.trbox .buyform{display:grid;grid-template-columns:1fr 1.6fr;gap:8px 12px;padding:14px}.trbox .buyform>*{grid-column:1/-1}.trbox .buyform>label:nth-of-type(1){grid-column:1}.trbox .buyform>label:nth-of-type(2){grid-column:2}.trbox .buyform textarea{min-height:44px;height:44px}.trbox .buyform>p.tag:not(.err){margin:0}.trbox .buyform>.err:empty{display:none}.trbox>.buy{justify-self:start}.trbox>.pxh{max-width:560px}}@media(min-width:1100px){.trbox:not(.invopen){display:flex;max-width:760px}}@media(min-width:900px){.uprow{align-items:flex-start;gap:20px;padding:16px 18px}.uprow .cthumb{width:210px;height:150px;flex:0 0 210px}.uprow .cname{flex:1;min-width:0}.uprow .cname b{font-size:24px}.upw .chip{font-size:19px;padding:11px 20px}.upgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(5,auto);grid-auto-flow:column;gap:8px 14px;margin-top:10px}.upad{padding:11px 14px}.upinf{font-size:19px}.upinf small{font-size:15px}.upp{font-size:23px}.upad .chip{font-size:17px;padding:9px 16px}.uplist>p.tag{font-size:16px;margin:10px 0 0}}
+@media(max-width:899px){.upgrid{display:flex;flex-direction:column;gap:6px;margin-top:8px}}
+.trsel .trrow .cname b{font-size:18px}.trsel .trrow .wear{font-size:15px}.trsel .credit .clab{font-size:13px}.trsel .credit .cval{font-size:28px}.trsel .trrow .cnote{font-size:14px}.trsel .trrow .trth .im{width:96px;height:72px}
+.trsel .trrow{flex-wrap:wrap;justify-content:flex-start;gap:8px 14px}.trsel .trrow .trth{max-width:none}.trsel .trrow .cname{flex:1 1 200px}.trsel .trrow .credit{flex:0 0 auto;flex-direction:column;gap:0;align-items:flex-end;text-align:right;margin-left:auto}.trsel .trrow .trth .im{width:84px;height:63px}.trsel .trrow .credit .cval{font-size:24px}.trsel .trrow .cnote{margin:0;font-size:14px}.trsel .trrow .cqty{display:flex;align-items:center;gap:6px;flex:0 0 auto}.trsel .trrow>.chip{flex:0 0 auto}
+@media(min-width:1100px){.trbox{grid-template-columns:minmax(420px,640px) minmax(0,1fr)}.trsel .trrow .cname b{font-size:17px}}
+.shotb{border:1px solid #2f4b86;background:#10224a;color:#cfe0ff;border-radius:8px;padding:3px 8px;cursor:pointer;font-size:14px;margin-left:6px}.shotb:hover{background:#1f4fb4}
+.shotm{position:fixed;inset:0;background:rgba(3,8,20,.82);z-index:90;display:flex;align-items:center;justify-content:center;padding:16px}.shotm>div{background:#0b1730;border:1px solid #2f4b86;border-radius:14px;max-width:min(960px,96vw);width:100%;padding:14px;text-align:center}.shotm img{max-width:100%;max-height:72vh;border-radius:8px;display:block;margin:8px auto}.shotm .x{float:right}
+.info{max-width:820px;margin:0 auto;padding:10px 0 30px}.info h1{font-size:30px;margin:14px 0 6px}.info h2{font-size:20px;margin:22px 0 6px;color:#9fc0ff}.info p,.info li{font-size:16px;line-height:1.55;color:#d6e2ff}.info ul{padding-left:20px}.info .box{border:1px solid #2f4b86;background:#0e1b3a;border-radius:12px;padding:12px 16px;margin:10px 0}
+.upflt{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 2px}.upflt .fl{font-weight:700;font-size:16px;color:#cfe0ff}.upflt .chip{width:auto;padding:8px 14px;font-size:15px}.upflt .chip[aria-pressed=true]{background:#1f4fb4;border-color:#4d86ff;color:#fff}
+.buyform .err{color:#ff8a8a;margin:0}.buyform .how{font-size:13px}.buyform .how summary{cursor:pointer;color:#7fb4ff}.buyform .how a{color:#7fb4ff}
+.buy.off{opacity:.45;cursor:not-allowed;pointer-events:none}
+.nwbox{display:flex;flex-direction:column;gap:10px;align-items:flex-start;margin:14px 0}
+.cthumb{width:72px;height:54px;position:relative}.cthumb .vis{width:100%;height:100%;border-radius:8px;cursor:default}
+@media(max-width:860px){.crow{grid-template-columns:64px minmax(0,1fr) auto;grid-template-areas:"t n x" "t q l"}.crow .cthumb{grid-area:t;width:64px;height:48px}.crow .cname{grid-area:n}.crow .cqty{grid-area:q}.crow .cline{grid-area:l}.crow>.chip{grid-area:x;justify-self:end;padding:6px 14px}.crow .cunit{display:none}}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 20px 30px}
+/* ===== TEMA DE NATAL (tudo escopado em .natal: sem a classe, o site fica exatamente como era) ===== */
+.natalbar{display:none}
+.natal .natalbar{display:block;text-align:center;font-size:13px;font-weight:650;letter-spacing:.2px;padding:5px 12px;color:#fff;background:linear-gradient(90deg,#b3101f,#c8202f 30%,#1c7a45 70%,#14683a)}
+.natal header{border-bottom-color:#7a2a3a}
+.natal header:after{content:"";position:absolute;left:0;right:0;top:100%;height:14px;pointer-events:none;background:
+radial-gradient(circle at 8px 8px,#ff4d5a 0 3px,transparent 4px) 0 0/48px 14px,
+radial-gradient(circle at 20px 9px,#ffd24d 0 3px,transparent 4px) 0 0/48px 14px,
+radial-gradient(circle at 32px 8px,#3ddc84 0 3px,transparent 4px) 0 0/48px 14px,
+radial-gradient(circle at 44px 9px,#4da6ff 0 3px,transparent 4px) 0 0/48px 14px;animation:luzes 1.6s ease-in-out infinite alternate;filter:drop-shadow(0 0 3px #fff6)}
+@keyframes luzes{from{opacity:1}to{opacity:.45}}
+.natal .herovis:before{background:radial-gradient(circle,#e0344f55,#1c7a4533 45%,transparent 68%)}
+.natal .herovis img{border-color:#7a2a3a}
+#neve{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+@media(prefers-reduced-motion:reduce){.natal header:after{animation:none}#neve{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="logo" href="/" data-go="#/inicio"><img src="/logo.png" width="54" height="54" alt=""><span>Salamito<span class="sk">Skins</span></span></a>
+  <nav><a id="n0" href="/" data-go="#/inicio">Início</a><a id="n1" href="/catalogo" data-go="#/">Catálogo</a><a id="n2" href="/facas" data-go="#/facas" hidden style="display:none">Facas mais baratas</a><a id="n4" href="/salamito-store" data-go="#/estoque">Salamito Store</a><a id="n5" href="/upgrade" data-go="#/upgrade">Upgrade</a><a id="n7" href="/kits" data-go="#/kits">Kits</a><a id="n6" href="/como-funciona" data-go="#/como-funciona">Como funciona</a><a id="n3" href="/carrinho" data-go="#/carrinho">Carrinho<b id="cc" class="cc"></b></a></nav>
+  <div class="sp"></div>
+</div></header>
+<main class="wrap" id="app"><div class="skel" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></main>
+<footer><div>SalamitoSkins · CNPJ 64.879.450/0001-89 · Entrega em até 12 horas · <a href="/como-funciona" data-go="#/como-funciona">Como funciona</a></div>Projeto independente, sem vínculo com a Valve. Counter-Strike e CS2 são marcas da Valve Corporation. A imagem é a do modelo; float, pattern e adesivos são os do anúncio.</footer>
+<script>
+/* ===== TEMA DE NATAL =====
+   Liga sozinho de 01/12 a 06/01 e desliga sozinho depois dessa data (o site volta ao normal sem você fazer nada).
+   Desligar já:  NATAL_LIGADO=false   |   Ligar fora da data:  NATAL_FORCAR=true   |   Logo com gorro:  NATAL_LOGO=true (só depois de subir o logo_natal.png)
+   Prévia sem mudar nada:  adicione ?natal=1 (liga) ou ?natal=0 (desliga) no endereço do site. */
+var NATAL_LIGADO=true,NATAL_LOGO=true,NATAL_FORCAR=false,NATAL_DE=[12,1],NATAL_ATE=[1,6];
+var NATAL_ON=(function(){var q=/[?&]natal=(\d)/.exec(location.search);if(q)return q[1]==="1";if(!NATAL_LIGADO)return false;if(NATAL_FORCAR)return true;var d=new Date(),m=d.getMonth()+1,n=d.getDate();return (m===NATAL_DE[0]&&n>=NATAL_DE[1])||(m===NATAL_ATE[0]&&n<=NATAL_ATE[1])})();
+function LOGO(){return NATAL_ON&&NATAL_LOGO?"/logo_natal.png":"/logo.png"}
+(function(){if(!NATAL_ON)return;
+  document.documentElement.classList.add("natal");
+  var bar=document.createElement("div");bar.className="natalbar";bar.textContent="\uD83C\uDF84 Boas festas! Feliz Natal e Ano Novo \uD83C\uDF81";
+  var hd=document.querySelector("header");if(hd&&hd.parentNode)hd.parentNode.insertBefore(bar,hd);
+  var li=document.querySelector(".logo img");if(li)li.src=LOGO();
+  [].forEach.call(document.querySelectorAll('link[rel="icon"],link[rel="apple-touch-icon"]'),function(l){l.href=LOGO()});
+  if(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  var c=document.createElement("canvas");c.id="neve";document.body.appendChild(c);var x=c.getContext("2d"),W=0,H=0,fl=[];
+  function size(){W=c.width=innerWidth;H=c.height=innerHeight;var n=Math.max(18,Math.min(70,Math.round(W/22)));while(fl.length<n)fl.push({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.6,v:.35+Math.random()*.9,s:Math.random()*6.3});fl.length=n}
+  size();addEventListener("resize",size);
+  (function t(){x.clearRect(0,0,W,H);x.fillStyle="rgba(255,255,255,.85)";fl.forEach(function(f){f.y+=f.v;f.s+=.02;f.x+=Math.sin(f.s)*.4;if(f.y>H+5){f.y=-5;f.x=Math.random()*W}x.beginPath();x.arc(f.x,f.y,f.r,0,6.283);x.fill()});requestAnimationFrame(t)})();
+})();
+var CFG=null,CAT=null,PMAX=0,seq=0,timer=null;
+var F={q:"",cat:"",color:"",kind:"Normal",pmin:"",pmax:"",fmin:"",fmax:"",wears:{},sort:"fx",limit:48};
+var AB={"Factory New":"FN","Minimal Wear":"MW","Field-Tested":"FT","Well-Worn":"WW","Battle-Scarred":"BS"};
+var BRL=new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL"});
+var $=function(id){return document.getElementById(id)};
+function crd(u,each){var d=mk("div","credit");d.appendChild(mk("span","clab","Crédito estimado"));d.appendChild(mk("strong","cval",money(u/100)));if(each)d.appendChild(mk("span","clab","cada"));return d}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function clr(e){while(e.firstChild)e.removeChild(e.firstChild)}
+function brl(usd){return(CAT&&CAT.mult&&usd!=null)?Math.round(usd*CAT.mult*100)/100:null}
+function money(v){return v==null?"—":BRL.format(v)}
+function okimg(u){return typeof u==="string"&&/^https:\/\/[a-z0-9.-]+\.steamstatic\.com\//i.test(u)}
+function RESET_TXT(){try{var hr=Number(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo",hour:"2-digit",hour12:false}))%24;return hr>=13?"amanhã às 13h":"às 13h"}catch(e){return"às 13h"}}
+function ago(ts){if(!ts)return"ainda carregando";var s=Math.max(0,Math.round(Date.now()/1000-ts));return s<90?"há "+s+" s":"há "+Math.round(s/60)+" min"}
+function tint(hex){var m=/^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex||"");if(!m)return"";
+  var r=parseInt(m[1],16),g=parseInt(m[2],16),b=parseInt(m[3],16);
+  return"radial-gradient(circle at 50% 55%,rgba("+r+","+g+","+b+",.60) 0,rgba("+r+","+g+","+b+",.14) 62%,transparent 80%),#101c30"}
+function fadeBadge(v){var n=Number(v),c=mk("div","fadeb "+(n>=97?"f3":n>=90?"f2":"f1"));c.appendChild(mk("small",null,"FADE"));c.appendChild(mk("strong",null,String(v).replace(".",",")+"%"));return c}
+function vis(url,onclick,color){var v=mk("div","vis");if(onclick)v.onclick=onclick;var bg=tint(color);if(bg)v.style.background=bg;
+  if(okimg(url)){var i=mk("img");i.src=url;i.alt="Imagem do modelo";i.loading="lazy";i.onerror=function(){i.remove();v.appendChild(mk("span","ph","◇"))};v.appendChild(i)}else v.appendChild(mk("span","ph","◇"));return v}
+/* ---------- carrinho ---------- */
+var CART=[];try{CART=JSON.parse(localStorage.getItem("ss_cart3")||"[]");if(!Array.isArray(CART))CART=[]}catch(e){CART=[]}
+function inCart(){return ROUTE==="/carrinho"||ROUTE==="/upgrade"}
+function cartCount(){return CART.reduce(function(n,x){return n+x.qty},0)}
+function cartBadge(){var e=$("cc");if(e)e.textContent=cartCount()?String(cartCount()):""}
+function cartSave(){try{localStorage.setItem("ss_cart3",JSON.stringify(CART))}catch(e){}cartBadge()}
+function cartFind(k){for(var i=0;i<CART.length;i++)if(CART[i].k===k)return CART[i];return null}
+function cartAdd(it,qty){if(String(it.k).indexOf("L:")===0){CART=CART.filter(function(c){return String(c.k).indexOf("W:"+it.name)!==0})}var x=cartFind(it.k);
+  if(x){if(it.img&&!x.img){x.img=it.img;x.color=it.color||""}if(!it.one){x.qty=Math.min(x.qty+(qty||1),it.max||99);x.usd=it.usd;x.max=it.max||99}}
+  else CART.push({k:it.k,name:it.name,det:it.det||"",hold:it.hold||"",usd:it.usd,qty:it.one?1:Math.min(qty||1,it.max||99),max:it.one?1:(it.max||99),one:!!it.one,img:it.img||"",color:it.color||""});
+  cartSave()}
+function cartRemove(k){CART=CART.filter(function(x){return x.k!==k});QT.tries=0;cartSave()}
+/* preços do carrinho acompanham o catálogo: se mudou, atualiza e avisa; se o anúncio sumiu, marca como indisponível */
+function repriceLocal(){var ch=false;if(!CAT||CAT.complete===false)return false;
+  if(!CAT._nw){var m={};CAT.items.forEach(function(g){var w=g.wears&&g.wears[NW];if(nowear(g)&&w&&w.usd>0)m[w.name]=w.usd});CAT._nw=m}
+  if(!CAT._ww){var mw={};CAT.items.forEach(function(g){Object.keys(g.wears||{}).forEach(function(w){var q=g.wears[w];if(q&&q.name)mw[q.name]=q})});CAT._ww=mw}
+  CART.forEach(function(x){if(String(x.k).indexOf("W:")!==0)return;var pr=String(x.k).slice(2).split("~"),q=CAT._ww[pr[0]],u=q&&(pr[1]?(q.phases&&q.phases[pr[1]]&&q.phases[pr[1]].usd):q.usd);
+    if(u>0){if(Math.abs(u-x.usd)>1e-9){if(x.was==null)x.was=x.usd;x.usd=u;ch=true}if(x.gone){x.gone=false;ch=true}}});     /* "mais barato do site": só o servidor diz se sumiu; aqui só atualiza o preço */
+  CART.forEach(function(x){if(x.one||String(x.k).indexOf("N:")!==0)return;var u=CAT._nw[x.name];
+    if(u>0){if(Math.abs(u-x.usd)>1e-9){if(x.was==null)x.was=x.usd;x.usd=u;ch=true}if(x.gone){x.gone=false;ch=true}}
+    else if(!x.gone){x.gone=true;ch=true}});
+  if(ch)cartSave();return ch}
+function repriceAds(done){var ads=CART.filter(function(x){return x.one&&String(x.k).indexOf("L:")===0}).slice(0,12),n=ads.length,ch=false;if(!n)return;
+  ads.forEach(function(x){fetch("/api/listings?model="+encodeURIComponent(x.name)).then(function(r){return r.json()}).then(function(v){
+      var its=(v&&v.items)||[];if(!v||v.partial||!its.length)return;var id=String(x.k).slice(2),f=null;its.forEach(function(i){if(String(i.id)===id)f=i});
+      if(f){if(f.usd>0&&Math.abs(f.usd-x.usd)>1e-9){if(x.was==null)x.was=x.usd;x.usd=f.usd;ch=true}if(x.gone){x.gone=false;ch=true}}
+      else if(its.length<10||x.usd<=its[its.length-1].usd){if(!x.gone){x.gone=true;ch=true}}
+    }).catch(function(){}).then(function(){if(--n===0&&ch){cartSave();done()}})})}
+function repriceInv(done){var its=CART.filter(function(x){return String(x.k).indexOf("I:")===0});if(!its.length)return;
+  fetch("/api/inventario").then(function(r){return r.json()}).then(function(d){if(!d||!d.ready)return;var ch=false,m={};(d.items||[]).forEach(function(i){m[i.id]=i});
+    its.forEach(function(x){var f=m[String(x.k).slice(2)];
+      if(!f){if(!x.gone){x.gone=true;ch=true}}
+      else{if(x.gone){x.gone=false;ch=true}if(f.usd>0&&Math.abs(f.usd-x.usd)>1e-9){if(x.was==null)x.was=x.usd;x.usd=f.usd;ch=true}
+        var h=f.hold_until?"Trade Protect: libera em "+holdTxt(f.hold_until):"";if(h!==x.hold){x.hold=h;ch=true}
+        if(!x.one&&x.qty>f.count){x.qty=Math.max(1,f.count);x.max=Math.max(1,f.count);ch=true}}});
+    if(ch){cartSave();done()}}).catch(function(){})}
+function cartTotal(){var t=0,miss=false;CART.forEach(function(x){if(x.gone)return;var p=brl(x.usd);if(p==null)miss=true;else t+=p*x.qty});return{v:Math.round(t*100)/100,miss:miss}}
+var TRADE_RE=/^https:\/\/steamcommunity\.com\/tradeoffer\/new\/\?partner=\d+&token=[\w-]+$/i;
+function buyer(){try{return JSON.parse(localStorage.getItem("ss_buyer"))||{}}catch(e){return{}}}
+function buyerSave(b){try{localStorage.setItem("ss_buyer",JSON.stringify(b))}catch(e){}}
+/* orçamento assinado: o texto do pedido (itens, preços, total) é montado pelo servidor e leva um código; o navegador só repassa */
+var QT={q:null,key:"",busy:false,tries:0};
+function cartKey(){return JSON.stringify([CART.filter(function(x){return!x.gone||String(x.k).indexOf("W:")===0}).map(function(x){return[x.k,x.qty]}),trPayload()])}
+function fetchQuote(cb){var its=CART.filter(function(x){return!x.gone||String(x.k).indexOf("W:")===0}).map(function(x){return{k:x.k,name:x.name,qty:x.qty}});
+  if(!its.length){QT.q=null;return}
+  QT.busy=true;var key=cartKey(),body={items:its},tp=trPayload();if(tp)body.troca=tp;
+  fetch("/api/orcamento",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){return r.ok?r.json():r.json().then(function(j){return{_err:j}},function(){return null})}).then(function(q){
+    QT.busy=false;if(q&&q._err){QT.q=null;QT.err=(q._err&&q._err.msg)||"Não consegui montar o orçamento agora.";QT.errKey=key;if(cb)cb(false);return}
+    if(!q){QT.q=null;if(cb)cb(false);return}
+    var ch=false;(q.lines||[]).forEach(function(l){var x=cartFind(l.k);if(!x)return;
+      if(l.gone){if(!x.gone){x.gone=true;ch=true}}
+      else if(x.gone){x.gone=false;ch=true}
+      if(!l.gone&&l.unit_cents!=null&&Math.abs(l.unit_cents/100-x.usd)>1e-9){if(x.was==null)x.was=x.usd;x.usd=l.unit_cents/100;ch=true}});
+    if(ch&&QT.tries++<2){cartSave();QT.q=null;if(inCart())viewCart(true);return}
+    QT.q=q;QT.key=key;if(cb)cb(true)}).catch(function(){QT.busy=false;QT.q=null;if(cb)cb(false)})}
+/* troca: login pela Steam, skins do cliente e Pix */
+var ME=null,TR={sel:[],inv:null,busy:false,err:"",f:"",ms:"",mres:[]};
+try{var _s=JSON.parse(localStorage.getItem("ss_troca"));if(Array.isArray(_s))TR.sel=_s.filter(function(x){return x&&typeof x.name==="string"&&x.qty>0}).slice(0,30).map(function(x){return{name:x.name,qty:Math.min(99,x.qty|0||1),max:x.max||99,img:x.img||"",rk:typeof x.rk==="string"?x.rk:x.name,stk:Array.isArray(x.stk)?x.stk.filter(okimg).slice(0,6):[],color:x.color||"",aid:typeof x.aid==="string"&&/^\d{1,20}$/.test(x.aid)?x.aid:"",insp:typeof x.insp==="string"&&INSP_RE.test(x.insp)?x.insp:"",fl:typeof x.fl==="number"?x.fl:null}})}catch(e){}
+function trSave(){try{localStorage.setItem("ss_troca",JSON.stringify(TR.sel))}catch(e){}}
+function trPartner(){var t=buyer().trade||"",m=/partner=(\d+)/.exec(t);return TRADE_RE.test(t)&&m?m[1]:""}
+function trPayload(){if(!TR.sel.length||!ME||!ME.steam||trPartner()!==String(ME.acct))return null;return{items:TR.sel.map(function(x){return{name:x.name,qty:x.qty}}),partner:trPartner()}}
+function ensureMe(cb){if(ME!==null){cb();return}fetch("/api/eu").then(function(r){return r.json()}).then(function(d){ME=d||{on:false};cb()}).catch(function(){ME={on:false};cb()})}
+function qrSvg(rows){var ns="http://www.w3.org/2000/svg",n=rows.length,q=4,s=document.createElementNS(ns,"svg");
+  s.setAttribute("viewBox","0 0 "+(n+2*q)+" "+(n+2*q));s.setAttribute("width","240");s.setAttribute("height","240");s.setAttribute("shape-rendering","crispEdges");s.setAttribute("role","img");s.setAttribute("aria-label","QR Code do Pix");
+  var bg=document.createElementNS(ns,"rect");bg.setAttribute("width",n+2*q);bg.setAttribute("height",n+2*q);bg.setAttribute("fill","#fff");s.appendChild(bg);
+  var d="";for(var y=0;y<n;y++){var r=rows[y],x=0;while(x<n){if(r.charAt(x)==="1"){var e=x;while(e<n&&r.charAt(e)==="1")e++;d+="M"+(x+q)+" "+(y+q)+"h"+(e-x)+"v1h-"+(e-x)+"z";x=e}else x++}}
+  var p=document.createElementNS(ns,"path");p.setAttribute("d",d);p.setAttribute("fill","#000");s.appendChild(p);return s}
+function copyTxt(t,btn){var ok=function(){var o=btn.textContent;btn.textContent="Copiado ✓";setTimeout(function(){btn.textContent=o},1500)};
+  try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){var i=document.createElement("textarea");i.value=t;document.body.appendChild(i);i.select();try{document.execCommand("copy");ok()}catch(x){}document.body.removeChild(i)}}
+function pixBox(q){if(!q||!q.pix)return null;var p=q.pix,b=mk("details","pixbox");b.appendChild(mk("summary",null,"Pagar "+(q.troca?"a diferença ":"")+"com Pix: "+money(p.cents/100)));
+  b.appendChild(mk("p","tag err","Só pague depois que eu confirmar valores e skins no WhatsApp. Se o float ou a disponibilidade mudarem, o valor muda e este QR deixa de valer."));
+  var w=mk("div","qrw");w.appendChild(qrSvg(p.matrix));b.appendChild(w);
+  b.appendChild(mk("p","tag","Valor: "+money(p.cents/100)+" · Referência: "+p.ref));
+  var i=mk("input");i.type="text";i.readOnly=true;i.value=p.payload;i.setAttribute("aria-label","Pix copia e cola");i.onclick=function(){i.select()};b.appendChild(i);
+  var c=mk("button","chip","Copiar Pix copia e cola");c.type="button";c.onclick=function(){copyTxt(p.payload,c)};b.appendChild(c);return b}
+function trImg(ic){return ic?(/^https:\/\//.test(ic)?ic:"https://community.cloudflare.steamstatic.com/economy/image/"+ic+"/128fx128f"):""}
+function trThumb(img,stk){var u=trImg(img);if(!u&&!(stk&&stk.length))return null;var w=mk("div","trth");
+  if(u&&okimg(u)){var im=mk("img","im");im.src=u;im.alt="";im.loading="lazy";im.referrerPolicy="no-referrer";im.onerror=function(){im.remove()};w.appendChild(im)}
+  if(stk&&stk.length){var s=mk("div","st");stk.forEach(function(a){if(okimg(a)){var si=mk("img");si.src=a;si.alt="Adesivo";si.title="Adesivo";si.loading="lazy";si.referrerPolicy="no-referrer";si.onerror=function(){si.remove()};s.appendChild(si)}});w.appendChild(s)}
+  return w}
+var INSP_RE=/^steam:\/\/(?:rungame\/730\/\d+\/|run\/730\/\/)\+csgo_econ_action_preview%20[A-Za-z0-9]+$/;
+function shotB(url,title){if(!(CFG&&CFG.foto)||!url||!INSP_RE.test(url))return null;var b=mk("button","shotb","📷 Foto real");b.type="button";b.title="Foto real do item no jogo";b.setAttribute("aria-label","Ver foto real do item");b.onclick=function(e){e.preventDefault();shotOpen(url,title)};return b}
+function shotOpen(url,title){var ov=mk("div","shotm"),bx=mk("div"),x=mk("button","chip x","Fechar"),st=mk("p","tag","Gerando a foto real do item… pode levar até 1 minuto.");x.type="button";var dead=false;
+  function close(){dead=true;if(ov.parentNode)ov.parentNode.removeChild(ov);document.removeEventListener("keydown",key)}
+  function key(e){if(e.key==="Escape")close()}
+  x.onclick=close;ov.onclick=function(e){if(e.target===ov)close()};document.addEventListener("keydown",key);
+  bx.appendChild(x);if(title)bx.appendChild(mk("b",null,title));bx.appendChild(st);ov.appendChild(bx);document.body.appendChild(ov);
+  var q="/api/foto?u="+encodeURIComponent(url),n=0;
+  function poll(){if(dead)return;fetch(q+"&s=1").then(function(r){return r.json()}).then(function(d){if(dead)return;var e=d&&d.estado;
+    if(e==="ok"){var im=new Image();im.alt="Foto real do item";im.onload=function(){if(dead)return;st.textContent="Foto gerada no jogo. Float, pattern e adesivos são os do anúncio.";bx.appendChild(im)};im.onerror=function(){st.textContent="Não consegui exibir a foto agora."};im.src=q;return}
+    if(e==="falha"){st.textContent="Não consegui gerar a foto desse item agora. Use o botão de inspecionar no CS2.";return}
+    if(e==="limite"){st.textContent="O limite de fotos de hoje acabou. Volta amanhã, ou use o botão de inspecionar no CS2.";return}
+    if(e==="cheio"){st.textContent="Muitas fotos sendo geradas agora. Tente de novo em instantes.";return}
+    if(e==="off"){st.textContent="Foto indisponível no momento.";return}
+    if(++n>45){st.textContent="Demorou mais que o normal. Tente de novo em instantes.";return}
+    setTimeout(poll,e==="gerando"?3000:1500)}).catch(function(){if(!dead)st.textContent="Sem conexão com o servidor."})}
+  poll()}
+function inspI(url){if(!url||!INSP_RE.test(url))return null;var a=mk("a","insp-i","🔍");a.href=url;a.title="Inspecionar no CS2";a.setAttribute("aria-label","Inspecionar no CS2");return a}
+function nmB(nm,pre,fl){var m=/^(.*?)\s*\(([^()]+)\)$/.exec(nm),w=document.createDocumentFragment();w.appendChild(mk("b",null,pre+(m?m[1]:nm)));
+  if(m)w.appendChild(mk("small","wear","("+m[2]+")"+(typeof fl==="number"?" · "+fl.toFixed(6):"")));return w}
+function trRk(i){return i.name+"|"+(i.stk||[]).join(",")+"|"+(i.aid||"")}
+function trAdd(it,onch){var f=null,rk=it.rk||it.name;TR.sel.forEach(function(x){if((x.rk||x.name)===rk)f=x});
+  if(f){f.qty=Math.min(f.max||99,f.qty+1)}else if(TR.sel.length<30)TR.sel.push({name:it.name,rk:rk,qty:1,max:it.max||99,img:it.img||"",stk:it.stk||[],color:it.color||"",aid:it.aid||"",insp:it.insp||"",fl:typeof it.fl==="number"?it.fl:null});onch()}
+function trBox(onch){
+  if(!ME||!ME.on)return null;
+  var b=mk("div","trbox");b.appendChild(mk("h2",null,ROUTE==="/upgrade"?"2. Suas skins (entrada do upgrade)":"Pagar com minhas skins (opcional)"));
+  b.appendChild(mk("p","tag","Entre com a Steam e escolha as skins que quer dar na troca. Elas são avaliadas pelo preço de mercado com "+ME.desconto+"% de desconto. Float, pattern e adesivos são conferidos por mim antes de fechar, e a troca só acontece depois da minha confirmação."));
+  if(!ME.steam){var a=mk("a","buy","Entrar com a Steam");a.href=ROUTE==="/upgrade"?"/auth/steam?r=upgrade":"/auth/steam";b.appendChild(a);
+    b.appendChild(mk("p","tag","Você vai para a página oficial da Steam. Eu só recebo o seu ID público, nunca a sua senha."));
+    if(/[?&]login=erro/.test(location.search))b.appendChild(mk("p","tag err","Não consegui confirmar o login com a Steam. Tente de novo."));return b}
+  var who=mk("p","tag","Conta Steam conectada: "+ME.steam+" · "),so=mk("a",null,"sair");so.href=ROUTE==="/upgrade"?"/auth/sair?r=upgrade":"/auth/sair";who.appendChild(so);b.appendChild(who);
+  var selBox=mk("div","trsel"),invBox=mk("div","trinv"),manBox=mk("div","trman"),sumBox=mk("div","trsum");sumBox.id="trsum";
+  function est(nm){var q=QT.q&&QT.q.troca;if(!q){var L=TR.inv&&TR.inv.items||[];for(var j=0;j<L.length;j++)if(L[j].name===nm)return L[j];return null}for(var i=0;i<q.items.length;i++)if(q.items[i].name===nm)return q.items[i];return null}
+  function mtv(m){return m.indexOf("valor abaixo")===0?"Não aceita: "+m:m.indexOf("skin de baixa liquidez")===0?m.charAt(0).toUpperCase()+m.slice(1)+".":"Valor a combinar: "+m}
+  function drawSel(){clr(selBox);if(!TR.sel.length){selBox.appendChild(mk("p","tag","Nenhuma skin escolhida ainda."));if(TR.refill)TR.refill();return}
+    selBox.appendChild(mk("h3",null,"Skins que vou dar"));
+    TR.sel.forEach(function(x){var r=mk("div","trrow"),n=mk("div","cname");var th=trThumb(x.img,x.stk);if(th)r.appendChild(th);n.appendChild(nmB(x.name,"",x.fl));var e=est(x.name);
+      r.appendChild(n);if(e)r.appendChild(e.unit_cents==null?mk("small","cnote",e.motivo&&e.motivo.indexOf("valor abaixo")===0?"Não aceita":"Valor a combinar"):crd(e.unit_cents,x.qty>1));
+      var mi=mk("button","chip","−"),pl=mk("button","chip","+"),v=mk("span",null,String(x.qty));mi.type=pl.type="button";
+      mi.onclick=function(){if(x.qty>1){x.qty--;onch();drawSel()}};pl.onclick=function(){if(x.qty<(x.max||99)){x.qty++;onch();drawSel()}};
+      var q=mk("div","cqty");q.appendChild(mi);q.appendChild(v);q.appendChild(pl);r.appendChild(q);
+      var d=mk("button","chip","✕");d.type="button";d.setAttribute("aria-label","Remover "+x.name);d.onclick=function(){TR.sel=TR.sel.filter(function(y){return y!==x});onch();drawSel()};r.appendChild(d);selBox.appendChild(r)});if(TR.refill)TR.refill()}
+  function invSig(d){return((d&&d.items)||[]).map(function(i){return i.name+"|"+i.count+"|"+(i.tradable?1:0)+"|"+(i.hold||"")+"|"+(i.unit_cents==null?"":i.unit_cents)}).join(";")}
+  function loadInv(silent){if(TR.busy)return;if(!silent){TR.busy=true;TR.err="";drawInv()}
+    fetch("/api/troca/inventario?fresh=1").then(function(r){return r.json()}).then(function(d){TR.invAt=Date.now();
+      if(silent){if(d&&d.ok&&invSig(d)!==invSig(TR.inv)){TR.inv=d;drawInv()}else if(d&&d.ok&&TR.inv){TR.inv.lido_em=d.lido_em}return}
+      TR.busy=false;
+      if(d&&d.ok){TR.inv=d}else{TR.inv=null;TR.err=d&&d.erro==="privado"?"Seu inventário está privado. Na Steam, deixe o inventário como Público e tente de novo, ou escolha as skins manualmente abaixo.":(d&&d.erro==="bloqueado"?"A Steam está limitando a leitura do inventário neste momento. Espere cerca de 1 minuto e clique de novo, ou escolha as skins pelo nome abaixo (ou fale comigo no WhatsApp).":(d&&d.error==="login"?"Sua sessão expirou. Entre com a Steam de novo.":"Não consegui ler o inventário agora. Escolha as skins manualmente abaixo."))}
+      drawInv()}).catch(function(){if(silent)return;TR.busy=false;TR.err="Não consegui ler o inventário agora. Escolha as skins manualmente abaixo.";drawInv()})}
+  TR.reload=function(){if(document.hidden||!TR.inv||!TR.inv.ok||!document.body.contains(invBox))return false;if(Date.now()-(TR.invAt||0)<150000)return false;TR.invAt=Date.now();loadInv(true);return true};
+  clearInterval(TR.at);TR.at=setInterval(function(){if(!document.body.contains(invBox)){clearInterval(TR.at);return}TR.reload()},30000);
+  if(!TR.vh){TR.vh=true;document.addEventListener("visibilitychange",function(){if(!document.hidden&&TR.reload)TR.reload()})}
+  function drawInv(){clr(invBox);
+    b.classList.toggle("invopen",!!(TR.inv&&TR.inv.ok&&(TR.inv.items||[]).length));
+    var bt=mk("button","chip",TR.inv&&TR.inv.ok?"Atualizar meu inventário":"Carregar meu inventário");bt.type="button";if(TR.busy){bt.disabled=true;bt.textContent="Lendo seu inventário…"}
+    bt.onclick=function(){loadInv(false)};
+    invBox.appendChild(bt);if(TR.err)invBox.appendChild(mk("p","tag err",TR.err));
+    if(TR.inv&&TR.inv.ok){var iv=TR.inv,hh=iv.lido_em?new Date(iv.lido_em*1000).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}):"";
+      invBox.appendChild(mk("p","tag","Lemos "+(iv.total||0)+" itens da sua conta"+(hh?" às "+hh:"")+". Esta lista se atualiza sozinha a cada poucos minutos. Skin que acabou de sair do Trade Protect e ainda não aparece? Clique em Atualizar meu inventário."));
+      if(iv.truncado||iv.sem_descricao)invBox.appendChild(mk("p","tag err","Atenção: "+(iv.truncado?"seu inventário é muito grande e só lemos parte dele. ":"")+(iv.sem_descricao?iv.sem_descricao+" item(ns) a Steam não detalhou. ":"")+"Se a sua skin não aparece, escolha pelo nome abaixo ou fale comigo no WhatsApp."))}
+    if(TR.inv&&TR.inv.ok){var its=TR.inv.items||[];if(!its.length)invBox.appendChild(mk("p","tag","Não achei skins de CS2 no seu inventário."));
+      else{var fi=mk("input");fi.type="search";fi.placeholder="Filtrar meu inventário";fi.value=TR.f;fi.setAttribute("aria-label","Filtrar meu inventário");var list=mk("div","trlist");
+        function fill(){clr(list);var t=TR.f.toLowerCase(),n=0;its.forEach(function(i0){var rk=trRk(i0),used=0;TR.sel.forEach(function(x){if((x.rk||x.name)===rk)used+=x.qty});var i=Object.assign({},i0,{count:i0.count-used});if(i.count<=0)return;if(t&&i.name.toLowerCase().indexOf(t)<0)return;if(n++>=600)return;
+          var r=mk("div","trrow"),nm=mk("div","cname");var th=trThumb(i.icon,i.stk);if(th)r.appendChild(th);nm.appendChild(nmB(i.name,i.count>1?i.count+"x ":"",i.fl));var ii=inspI(i.insp);if(ii)r.appendChild(ii);
+          if(!i.tradable)nm.appendChild(mk("small","cnote",i.hold?"Em Trade Protect até "+holdTxt(i.hold)+": ainda não dá para trocar.":"Esta skin não pode ser trocada."));
+          else{nm.appendChild((i.unit_cents==null?mk("small","cnote",mtv(i.motivo)):crd(i.unit_cents,i.count>1)));if(i.unit_cents!=null&&i.motivo)nm.appendChild(mk("small","cnote",i.motivo[0].toUpperCase()+i.motivo.slice(1)+". Valor final combinado no privado."))}
+          r.appendChild(nm);if(i.tradable){var ad=mk("button","chip","Adicionar");ad.type="button";ad.onclick=function(){trAdd({name:i0.name,rk:rk,max:i0.count,img:i0.icon,stk:i0.stk,aid:i0.aid,insp:i0.insp,fl:i0.fl},onch);drawSel()};r.appendChild(ad)}list.appendChild(r)});
+          if(n>600)list.appendChild(mk("p","tag","Mostrando 600 skins. Use o filtro para achar as outras."))}
+        fi.oninput=function(){TR.f=fi.value.trim();fill()};invBox.appendChild(fi);invBox.appendChild(list);TR.refill=fill;fill()}}}
+  function drawMan(){clr(manBox);manBox.appendChild(mk("h3",null,"Ou escolha as skins que você vai dar, pelo nome"));
+    var mi=mk("input");mi.type="search";mi.placeholder="Ex.: AK-47 Redline";mi.value=TR.ms;mi.setAttribute("aria-label","Buscar skin pelo nome");var res=mk("div","trlist");
+    function find(){clr(res);var q=TR.ms.toLowerCase().replace(/stat\s*-?\s*track™?/g,"stattrak"),t=q.split(/\s+/).filter(Boolean);if(!t.length||TR.ms.length<3||!CAT)return;
+      var wantST=t.indexOf("stattrak")>=0,wantSV=t.indexOf("souvenir")>=0;t=t.filter(function(w){return w!=="stattrak"&&w!=="souvenir"});
+      var by={},list=[];CAT.items.forEach(function(g){var k=g.base.replace(/StatTrak\u2122 /,"").replace(/^(\u2605 )?Souvenir /,"$1"),e=by[k];if(!e){e=by[k]={key:k,v:{}};list.push(e)}e.v[g.kind||"Normal"]=g});
+      var hit=list.filter(function(e){var hay=e.key.toLowerCase();return t.every(function(w){return hay.indexOf(w)>=0})&&(!wantST||e.v.StatTrak)&&(!wantSV||e.v.Souvenir)});
+      hit.sort(function(a,b){return a.key.length-b.key.length});
+      hit.slice(0,8).forEach(function(e){var kinds=["Normal","StatTrak","Souvenir"].filter(function(k){return e.v[k]}),cur=wantST&&e.v.StatTrak?"StatTrak":(wantSV&&e.v.Souvenir?"Souvenir":(e.v.Normal?"Normal":kinds[0]));
+        var r=mk("div","trrow trfind"),nm=mk("div","cname");r.appendChild(nm);
+        function draw(){clr(nm);var g=e.v[cur],wr=g.wears||{};nm.appendChild(mk("b",null,e.key));
+          if(kinds.length>1){var kb=mk("div","upk");kinds.forEach(function(k){var c=mk("button","chip",k==="StatTrak"?"StatTrak\u2122":k);c.type="button";c.setAttribute("aria-pressed",String(k===cur));c.onclick=function(){cur=k;draw()};kb.appendChild(c)});nm.appendChild(kb)}
+          var ws=mk("div",wr[NW]?"upw one":"upw");
+          if(wr[NW]){var x0=wr[NW];if(x0&&x0.name){var b0=mk("button","chip","Adicionar");b0.type="button";b0.onclick=function(){trAdd({name:x0.name,img:g.image,color:g.color},onch);drawSel()};ws.appendChild(b0)}}
+          else UPW.forEach(function(w){var x=wr[w],ok=!!(x&&x.name),bt=mk("button","chip"+(ok?"":" off"));bt.type="button";bt.appendChild(mk("b",null,AB[w]));bt.appendChild(mk("small",null,ok?"+":"\u2014"));
+            if(ok){bt.title=x.name;bt.setAttribute("aria-label","Adicionar "+x.name);bt.onclick=function(){trAdd({name:x.name,img:g.image,color:g.color},onch);drawSel()}}else{bt.disabled=true;bt.setAttribute("aria-label",w+": não existe")}
+            ws.appendChild(bt)});
+          nm.appendChild(ws);if(!wr[NW])nm.appendChild(mk("small","tag","Toque no desgaste para adicionar. O float é conferido por mim no WhatsApp."))}
+        draw();res.appendChild(r)});
+      if(!hit.length)res.appendChild(mk("p","tag","Não achei. Tente outras palavras."))}
+    mi.oninput=function(){TR.ms=mi.value.trim();find()};manBox.appendChild(mi);manBox.appendChild(res);find()}
+  b.appendChild(selBox);b.appendChild(invBox);b.appendChild(manBox);b.appendChild(sumBox);drawSel();drawInv();drawMan();b.redrawSel=drawSel;return b}
+function trSumFill(q,trb){var s=$("trsum");if(!s)return;clr(s);if(!TR.sel.length||!q||!q.troca)return;var t=q.troca;
+  s.appendChild(mk("div","ctot","Valor das suas skins: "+money(t.credit_cents/100)));
+  if(t.manual)s.appendChild(mk("p","tag cnote",t.manual+" skin(s) sem preço de referência: não entram no crédito até eu avaliar."));
+  if(t.upgrade_cents>0)s.appendChild(mk("div","ctot","Desconto de upgrade nos itens do site: −"+money(t.upgrade_cents/100)));
+  else if(t.up_potential_cents>0&&t.up_need_cents>0)s.appendChild(mk("p","tag","Com mais "+money(t.up_need_cents/100)+" em crédito de skins, os itens do site ficam no preço de upgrade (economia de cerca de "+money(t.up_potential_cents/100)+")."));
+  if(t.diff_cents>0)s.appendChild(mk("div","ctot","Diferença a pagar: "+money(t.diff_cents/100)));
+  else if(t.diff_cents===0)s.appendChild(mk("div","ctot","Sem diferença a pagar."));
+  else{s.appendChild(mk("div","ctot","Crédito excedente: "+money(-t.diff_cents/100)));s.appendChild(mk("p","tag",ME&&ME.excedente||""))}
+  if(trb&&trb.redrawSel)trb.redrawSel()}
+function cartText(){var b=buyer(),q=QT.q,l=["Olá! Quero fechar este pedido:","",q?q.block:""];
+  l.push("","Nome: "+(b.nome||""),"Trade Link: "+(b.trade||""));l.push("","Estou ciente de que o preço pode mudar, para mais ou para menos, se algum anúncio for cancelado ou vendido, e que pode haver cobrança da diferença.");if(CART.some(function(x){return x.hold&&!x.gone}))l.push("Estou ciente de que há item em Trade Protect, que só pode ser enviado depois da data de liberação.");if(TR.sel.length)l.push("Estou ciente de que os valores das minhas skins são estimativas e serão conferidos (float, pattern e adesivos) antes de fechar.");if(b.obs)l.push("Observações: "+b.obs);if(q)l.push("","Código: "+q.code);return l.join("\n")}
+var UPQ="";
+function upSearch(){var b=mk("div","upsr");b.appendChild(mk("h2",null,"1. O item que você quer pegar"));
+  var mi=mk("input");mi.type="search";mi.placeholder="Buscar item no catálogo. Ex.: AWP Asiimov, Karambit Doppler";mi.value=UPQ;mi.setAttribute("aria-label","Buscar item que quero pegar");var res=mk("div","upres");
+  function find(){clr(res);var q=UPQ.toLowerCase().replace(/stat\s*-?\s*track™?/g,"stattrak"),t=q.split(/\s+/).filter(Boolean);if(!t.length||UPQ.length<2)return;if(!CAT||!CAT.items){res.appendChild(mk("p","tag","Carregando o catálogo…"));return}
+    var wantST=t.indexOf("stattrak")>=0,wantSV=t.indexOf("souvenir")>=0;t=t.filter(function(w){return w!=="stattrak"&&w!=="souvenir"});
+    var by={},list=[];CAT.items.forEach(function(g){var k=g.base.replace(/StatTrak\u2122 /,"").replace(/^(\u2605 )?Souvenir /,"$1"),e=by[k];if(!e){e=by[k]={key:k,v:{}};list.push(e)}e.v[g.kind||"Normal"]=g});
+    var hit=list.filter(function(e){var hay=e.key.toLowerCase();return t.every(function(w){return hay.indexOf(w)>=0})&&(!wantST||e.v.StatTrak)&&(!wantSV||e.v.Souvenir)});
+    hit.sort(function(a,b){return a.key.length-b.key.length});
+    hit.slice(0,12).forEach(function(e){var kinds=["Normal","StatTrak","Souvenir"].filter(function(k){return e.v[k]}),cur=wantST&&e.v.StatTrak?"StatTrak":(wantSV&&e.v.Souvenir?"Souvenir":(e.v.Normal?"Normal":kinds[0]));
+      var r=mk("div","uprow"),th=mk("div","cthumb"),nm=mk("div","cname");r.appendChild(th);r.appendChild(nm);
+      function draw(){clr(th);clr(nm);var g=e.v[cur];th.appendChild(vis(g.image,null,g.color));nm.appendChild(mk("b",null,e.key));
+        if(kinds.length>1){var kb=mk("div","upk");kinds.forEach(function(k){var c=mk("button","chip",k==="StatTrak"?"StatTrak\u2122":k);c.type="button";c.setAttribute("aria-pressed",String(k===cur));c.onclick=function(){cur=k;draw()};kb.appendChild(c)});nm.appendChild(kb)}
+        var ws=mk("div","upw"),lp=mk("div","uplist"),wr=g.wears||{};
+        if(wr[NW]){ws.className="upw one";var x=wr[NW];if(x&&x.name&&x.usd>0&&brl(x.usd)!=null){var p=brl(x.usd),bt=mk("button","chip","Adicionar · "+money(p));bt.type="button";bt.setAttribute("aria-label","Adicionar "+x.name);
+          bt.onclick=function(){cartAdd({k:"N:"+x.name,name:x.name,usd:x.usd,max:x.count||99,img:g.image,color:g.color},1);viewCart(true)};ws.appendChild(bt)}}
+        else UPW.forEach(function(w){var x=wr[w],pr=x&&x.name&&x.usd>0?brl(x.usd):null,ok=pr!=null,bt=mk("button","chip"+(ok?"":" off"));bt.type="button";bt.appendChild(mk("b",null,AB[w]));bt.appendChild(mk("small",null,ok?mnyC(pr):"—"));
+          if(!ok){bt.disabled=true;bt.setAttribute("aria-label",w+": sem estoque")}else{bt.setAttribute("aria-label",w+" "+money(pr));
+            bt.onclick=function(){var open=lp.getAttribute("data-w")===w;clr(lp);lp.removeAttribute("data-w");[].forEach.call(ws.children,function(c){c.setAttribute("aria-pressed","false")});if(open)return;bt.setAttribute("aria-pressed","true");lp.setAttribute("data-w",w);upAds(lp,x.name,g,w)}}
+          ws.appendChild(bt)});
+        nm.appendChild(ws);nm.appendChild(lp)}
+      draw();res.appendChild(r)});
+    if(!hit.length)res.appendChild(mk("p","tag","Não achei. Tente outras palavras."));else if(hit.length>12)res.appendChild(mk("p","tag","Mostrando 12 de "+hit.length+" itens. Digite mais letras para afinar a busca."))}
+  mi.oninput=function(){UPQ=mi.value.trim();find()};b.appendChild(mi);b.appendChild(res);find();return b}
+function upAds(box,model,g,wear){var band=null,phase="",fade="",seq=0,wc=(g.wears&&wear&&g.wears[wear])||{},pp=wc.phases||{};clr(box);
+  var body=mk("div","upbody"),groups=[];
+  function row(label,opts,get,set){var f=mk("div","upflt"),cs=[];f.appendChild(mk("span","fl",label));
+    opts.forEach(function(o){var c=mk("button","chip");c.type="button";c.appendChild(document.createTextNode(o[1]));if(o[2])c.appendChild(mk("small",null,o[2]));
+      c.onclick=function(){set(o[0]);cs.forEach(function(x){x[0].setAttribute("aria-pressed",String(x[1]===o[0]))});load()};cs.push([c,o[0]]);f.appendChild(c)});
+    function sync(){cs.forEach(function(x){x[0].setAttribute("aria-pressed",String(x[1]===get()))})}sync();groups.push(sync);box.appendChild(f)}
+  if(g.phases&&g.phases.length){row("Phase:",[["","Qualquer"]].concat(g.phases.map(function(p){var q=pp[p];return[p,p,q&&q.usd!=null&&brl(q.usd)!=null?money(brl(q.usd)):(wc.phases?"sem estoque":"")]})),function(){return phase},function(v){phase=v})}
+  if(/\| Fade$/.test(g.base||"")){row("Fade:",[["","Qualquer"],["80-90","80–90%"],["90-93","90–93%"],["93-95","93–95%"],["95-97","95–97%"],["97-99","97–99%"],["99-100","99–100%"]],function(){return fade},function(v){fade=v})}
+  var bl=(wear&&((g.bands&&g.bands[wear])||(CFG&&CFG.bands&&CFG.bands[wear])))||[];
+  if(bl.length){row("Float:",[[null,"Qualquer"]].concat(bl.map(function(b){return[b,b[0].toFixed(2)+" a "+b[1].toFixed(2)]})),function(){return band},function(v){band=v})}
+  box.appendChild(body);load();
+  function load(){var my=++seq,tries=0,url="/api/listings?model="+encodeURIComponent(model)+(phase?"&phase="+encodeURIComponent(phase):"")+(band?"&fmin="+band[0]+"&fmax="+band[1]:"")+(fade?"&fade="+encodeURIComponent(fade):"");clr(body);body.appendChild(mk("p","tag",fade?"Procurando peças com esse fade…":"Carregando anúncios…"));
+  (function run(){fetch(url).then(function(r){return r.json()}).then(function(d){
+    if(my!==seq||!box.isConnected||box.getAttribute("data-w")==null)return;
+    var its=(d&&d.items)||[];
+    if(d&&d.error&&d.msg){clr(body);body.appendChild(mk("p","tag err",d.msg));return}
+    if((!its.length||d.partial)&&!fade&&tries++<30&&!(d&&d.error)){if(!its.length){if(tries>2){clr(body);body.appendChild(mk("p","tag","Buscando os anúncios no mercado… na primeira vez pode levar até 1 minuto."))}setTimeout(run,2000);return}setTimeout(run,2000)}
+    clr(body);if(!its.length){body.appendChild(mk("p","tag",fade?"Nenhuma peça nessa faixa de fade agora.":(band||phase)?"Sem anúncios com esse filtro agora.":"Sem anúncios disponíveis agora."));return}
+    body.appendChild(mk("p","tag","Escolha o anúncio (float e pattern são os do item):"));
+    var gr=mk("div","upgrid");body.appendChild(gr);its.slice(0,10).forEach(function(i){if(!(i.usd>0)||i.brl==null)return;var key="L:"+i.id,r=mk("div","upad"),inf=mk("div","upinf");
+      var t=(i.float!=null?"Float "+Number(i.float).toFixed(6)+" · #"+(i.seed==null?"-":i.seed):"")+(i.phase?(i.float!=null?" · ":"")+i.phase:"");
+      if(i.fade!=null)inf.appendChild(fadeBadge(i.fade));
+      inf.appendChild(mk("b",null,t||model));
+      if(i.stickers&&i.stickers.length)inf.appendChild(mk("small",null,i.stickers.map(function(x){return x.name}).join(", ")));
+      if(i.hold_until)inf.appendChild(mk("small","cnote","Trade Protect: libera em "+holdTxt(i.hold_until)));
+      r.appendChild(inf);var ib=inspI(i.inspect);if(ib)r.appendChild(ib);var sb=shotB(i.inspect,i.model+(i.phase?" · "+i.phase:""));if(sb)r.appendChild(sb);r.appendChild(mk("span","upp",money(i.brl)));
+      var cb=mk("button","chip");cb.type="button";function mark(){cb.textContent=cartFind(key)?"No carrinho ✓":"Adicionar"}
+      cb.onclick=function(){if(cartFind(key))cartRemove(key);else cartAdd({k:key,name:i.model,det:(i.float!=null?"float "+Number(i.float).toFixed(6)+", pattern "+(i.seed==null?"-":i.seed):"")+(i.phase?(i.float!=null?", ":"")+i.phase:"")+(i.fade!=null?(i.float!=null||i.phase?", ":"")+"fade "+String(i.fade).replace(".",",")+"%":""),hold:i.hold_until?"Trade Protect: libera em "+holdTxt(i.hold_until):"",usd:i.usd,one:true,img:phImg(g,i.phase)||g.image,color:phColor(i.phase)||g.color});viewCart(true)};
+      mark();r.appendChild(cb);gr.appendChild(r)})
+  }).catch(function(){if(my===seq){clr(body);body.appendChild(mk("p","tag err","Não consegui carregar os anúncios agora."))}})})()}}
+function viewCart(skip){
+  repriceLocal();if(!skip&&!QT.wchk&&CART.some(function(x){return x.gone&&String(x.k).indexOf("W:")===0})){QT.wchk=1;fetchQuote(function(){if(inCart())viewCart(true)})}
+  if(!skip){repriceAds(function(){if(inCart())viewCart(true)});repriceInv(function(){if(inCart())viewCart(true)})}
+  if(ME===null)ensureMe(function(){if(inCart())viewCart(true)});
+  var UP=ROUTE==="/upgrade";
+  var app=$("app");clr(app);var crumb=mk("p","crumb"),back=mk("a",null,"← Continuar comprando");back.href="/catalogo";back.setAttribute("data-go","#/");crumb.appendChild(back);if(!UP)app.appendChild(crumb);
+  app.appendChild(mk("h1",null,UP?"Upgrade: troque suas skins por uma melhor":"Seu carrinho"));
+  if(UP){app.appendChild(mk("p","tag","Escolha o item que você quer, escolha as skins do seu inventário que vai dar na troca e pague só a diferença no Pix. Quanto mais crédito você usar, melhor o preço do item (preço de upgrade)."));app.appendChild(upSearch())}
+  if(!CART.length){if(!UP){app.appendChild(mk("p","empty","Seu carrinho está vazio."));return}app.appendChild(mk("p","tag","Nenhum item escolhido ainda. Busque acima o que você quer pegar."))}
+  var box=mk("div","cart");
+  CART.forEach(function(x){var r=mk("div","crow"),n=mk("div","cname"),th=mk("div","cthumb");th.appendChild(vis(x.img,null,x.color));r.appendChild(th);n.appendChild(mk("b",null,x.name));if(x.det)n.appendChild(mk("small",null,x.det));
+    if(x.hold&&!x.gone)n.appendChild(mk("small","cnote",x.hold+". O item é enviado assim que liberar."));
+    if(x.gone){n.appendChild(mk("small","cnote bad","Indisponível no momento. Remova para finalizar."))}
+    else if(x.was!=null&&Math.abs(x.was-x.usd)>1e-9){n.appendChild(mk("small","cnote","Preço atualizado: era "+money(brl(x.was))+", agora "+money(brl(x.usd))))}r.appendChild(n);
+    var p=brl(x.usd);r.appendChild(mk("div","cunit",p==null?"—":money(p)));
+    var q=mk("div","cqty");
+    if(x.one){q.appendChild(mk("span",null,"1 un."))}
+    else{var mi=mk("button","chip","−"),pl=mk("button","chip","+"),v=mk("span",null,String(x.qty));mi.type=pl.type="button";
+      mi.onclick=function(){if(x.qty>1){x.qty--;cartSave();viewCart()}};pl.onclick=function(){if(x.qty<x.max){x.qty++;cartSave();viewCart()}};
+      q.appendChild(mi);q.appendChild(v);q.appendChild(pl)}
+    r.appendChild(q);r.appendChild(mk("div","cline",p==null?"—":money(p*x.qty)));
+    var d=mk("button","chip","✕");d.type="button";d.setAttribute("aria-label","Remover "+x.name);d.onclick=function(){cartRemove(x.k);viewCart()};r.appendChild(d);box.appendChild(r)});
+  app.appendChild(box);
+  var t=cartTotal(),sum=mk("div","csum");sum.appendChild(mk("div","ctot","Total: "+(t.miss?"indisponível":money(t.v))));
+  sum.appendChild(mk("p","tag","Os preços acompanham o mercado e o estoque muda a toda hora. Se um anúncio for cancelado ou vendido, o preço pode mudar, para mais ou para menos, e pode haver cobrança da diferença. Confirmamos valores e disponibilidade no WhatsApp antes do pagamento."));
+  var mo=CFG.min_order||0,B=buyer(),lastQ;
+  var trb=trBox(function(){trSave();QT.err="";QT.q=null;refresh()});if(trb)sum.appendChild(trb);
+  var fm=mk("div","buyform");fm.appendChild(mk("h2",null,"Seus dados"));
+  fm.appendChild(mk("p","tag","Preencha para agilizar o atendimento. Nada é cobrado aqui: o pagamento e a entrega são combinados no WhatsApp."));
+  function fld(lbl,key,ph,area){var l=mk("label",null,lbl),i=mk(area?"textarea":"input");if(!area)i.type="text";i.placeholder=ph;i.value=B[key]||"";i.autocomplete=key==="nome"?"name":"off";
+    i.oninput=function(){B[key]=i.value.trim();buyerSave(B);refresh()};l.appendChild(i);fm.appendChild(l);return i}
+  fld("Nome *","nome","Seu nome");
+  fld("Trade Link da Steam *","trade","https://steamcommunity.com/tradeoffer/new/?partner=...&token=...");
+  var er=mk("p","tag err");er.id="trerr";fm.appendChild(er);
+  var how=mk("details","how"),hs=mk("summary",null,"Como encontrar meu Trade Link?");how.appendChild(hs);
+  var hl=mk("a",null,"Abrir a página de Trade Link da Steam");hl.href="https://steamcommunity.com/my/tradeoffers/privacy";hl.target="_blank";hl.rel="noopener";
+  how.appendChild(mk("p","tag","Na Steam: Inventário → Ofertas de troca → \"Quem pode me enviar ofertas de troca?\" → copie o link em \"URL de troca\" e cole acima."));how.appendChild(hl);fm.appendChild(how);
+  fld("Observações (opcional)","obs","Float desejado, pattern, preferência de desgaste...",true);
+  var tgt=trb||sum;tgt.appendChild(fm);
+  var w=mk("a","buy","Finalizar pelo WhatsApp"),note=mk("p","tag"),pxh=mk("div","pxh");
+  function refresh(){var ok=true,msg="";
+    if(CART.some(function(x){return x.gone})){ok=false;msg="Remova os itens indisponíveis para finalizar."}
+    else if(!t.miss&&t.v<mo){ok=false;msg="Pedido mínimo de "+money(mo)+". Faltam "+money(mo-t.v)+" para finalizar."}
+    else if(!(B.nome||"").length){ok=false;msg="Informe seu nome para finalizar."}
+    else if(!TRADE_RE.test(B.trade||"")){ok=false;msg=(B.trade||"").length?"O Trade Link não parece válido. Ele deve ser como https://steamcommunity.com/tradeoffer/new/?partner=123&token=abc":"Informe seu Trade Link da Steam para finalizar."}
+    if(ok&&TR.sel.length){if(!ME||!ME.steam){ok=false;msg="Entre com a Steam para usar a troca, ou remova as skins da troca."}
+      else if(trPartner()&&trPartner()!==String(ME.acct)){ok=false;msg="O Trade Link precisa ser da mesma conta Steam que entrou no site ("+ME.steam+")."}}
+    var te=$("trerr");if(te)te.textContent=(B.trade||"").length&&!TRADE_RE.test(B.trade)?"O Trade Link não parece válido.":"";
+    note.textContent=msg;note.style.display=msg?"":"none";
+    if(ok&&QT.err&&QT.errKey===cartKey()){ok=false;msg=QT.err}
+    else if(ok&&!(QT.q&&QT.q.block&&QT.key===cartKey())){ok=false;msg="Gerando seu orçamento seguro…";if(!QT.busy)fetchQuote(function(){refresh()})}
+    note.textContent=msg;note.style.display=msg?"":"none";
+    if(ok){w.className="buy";w.removeAttribute("aria-disabled");w.target="_blank";w.rel="noopener";w.href="https://wa.me/"+CFG.whatsapp+"?text="+encodeURIComponent(cartText())}
+    else{w.className="buy off";w.setAttribute("aria-disabled","true");w.removeAttribute("href")}
+    var cur=(QT.q&&QT.key===cartKey())?QT.q:null;
+    if(cur!==lastQ){lastQ=cur;trSumFill(cur,trb);clr(pxh);var pb=pixBox(cur);if(pb)pxh.appendChild(pb)}}
+  w.onclick=function(e){if(repriceLocal()){e.preventDefault();viewCart(true)}};
+  tgt.appendChild(note);refresh();
+  tgt.appendChild(w);tgt.appendChild(pxh);
+  var cl=mk("button","link","Esvaziar carrinho");cl.type="button";cl.onclick=function(){CART=[];TR.sel=[];trSave();cartSave();viewCart()};sum.appendChild(cl);app.appendChild(sum)}
+function nowearBox(app,g){var x=g.wears[NW],p=brl(x.usd),q=1,box=mk("div","nwbox");
+  box.appendChild(mk("div","price",p==null?"Preço indisponível":money(p)+" cada"));
+  box.appendChild(mk("div","tag",(x.count!=null?x.count+" unidade(s) disponível(is) · ":"")+"preço do menor anúncio"));
+  var row=mk("div","cqty"),mi=mk("button","chip","−"),pl=mk("button","chip","+"),v=mk("span",null,"1"),ad2=mk("button","buy");mi.type=pl.type=ad2.type="button";
+  function upd(){ad2.textContent="Adicionar ao carrinho"+(p==null?"":" · "+money(p*q))}
+  mi.onclick=function(){if(q>1){q--;v.textContent=q;upd()}};pl.onclick=function(){if(q<(x.count||99)){q++;v.textContent=q;upd()}};
+  ad2.onclick=function(){cartAdd({k:"N:"+x.name,name:x.name,usd:x.usd,max:x.count||99,img:g.image,color:g.color},q);ad2.textContent="Adicionado ✓";setTimeout(upd,1300)};
+  row.appendChild(mi);row.appendChild(v);row.appendChild(pl);box.appendChild(row);upd();box.appendChild(ad2);
+  var vc=mk("a","link","Ver carrinho");vc.href="/carrinho";vc.setAttribute("data-go","#/carrinho");box.appendChild(vc);app.appendChild(box)}
+var NW="Único",UPW=["Factory New","Minimal Wear","Field-Tested","Well-Worn","Battle-Scarred"];function mnyC(v){return v>=100?"R$ "+Math.round(v).toLocaleString("pt-BR"):money(v)}function nowear(g){return !!g.wears[NW]}
+function best(g){if(nowear(g))return NW;var b=null,bp=Infinity;CFG.wears.forEach(function(w){var x=g.wears[w];if(x){var p=brl(x.usd);if(p!=null&&x.usd>0&&p<bp){bp=p;b=w}}});return b}
+var PMAP={"/catalogo":"/","/salamito-store":"/estoque"},RMAP={"/":"/catalogo","/estoque":"/salamito-store","/inicio":"/"};
+function toURL(r){r=String(r).replace(/^#/,"")||"/";var q=r.indexOf("?"),p=q<0?r:r.slice(0,q),t=q<0?"":r.slice(q);return(RMAP[p]||p)+t}
+function fromLoc(){var h=location.hash;if(h&&h.indexOf("#/")===0)return h.slice(1);var p=location.pathname.replace(/\/+$/,"")||"/";if(p==="/")return"/inicio"+location.search;return(PMAP[p]||p)+location.search}
+var ROUTE=fromLoc(),SCROLL=0;
+try{var u0=toURL(ROUTE);if(u0!==location.pathname+location.search+location.hash)history.replaceState(null,"",u0)}catch(e){}
+function nt(el,route){try{el.setAttribute("data-nt",toURL(route))}catch(e){}return el}
+function go(h){ROUTE=String(h).replace(/^#/,"")||"/";try{var u=toURL(ROUTE);if(u!==location.pathname+location.search)history.pushState(null,"",u)}catch(e){}view()}
+
+/* ---------- catálogo ---------- */
+/* ---------- busca: ignora maiúsculas, acento, ★ ™ | - e a ordem das palavras ---------- */
+function nrm(s){return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[★™|]/g," ").replace(/[^a-z0-9]+/g," ").trim()}
+var SYN={faca:"knife",facas:"knife",luva:"gloves",luvas:"gloves",adesivo:"sticker",adesivos:"sticker",grafite:"graffiti",grafites:"graffiti",caixa:"case",caixas:"case",capsula:"capsule",capsulas:"capsule",chaveiro:"charm",chaveiros:"charm",broche:"pin",broches:"pin",musica:"music",musicas:"music",agente:"agent",agentes:"agent",fuzil:"rifle",rifle:"rifle",pistola:"pistol",escopeta:"shotgun",sniper:"sniper",deagle:"desert eagle",usps:"usp s",dlore:"dragon lore",dmlad:"dragon lore"};
+function hay(g){if(!g._h){var s=nrm(g.base+" "+g.cat+" "+(g.phases||[]).join(" ")+" "+Object.keys(g.wears||{}).join(" "));g._h=" "+s+" ";g._hs=s.replace(/ /g,"")}return g}
+var PTEN=[["xadrez imperial","imperial plaid"],["entrelacamento carmesim","crimson weave"],["quimono carmesim","crimson kimono"],["rei cobra","king snake"],["leopardo das neves","snow leopard"],["caixa de pandora","pandora s box"],["labirinto vivo","hedge maze"],["marmore desbotado","marble fade"],["teia rubra","crimson web"],["maquina urbana","urban masked"],["mascara urbana","urban masked"],["cuidado","caution"],["vicio","vice"],["labirinto","hedge maze"],["menta","spearmint"],["massacre","slaughter"],["manchado","stained"],["brasas","scorched"],["marmore","marble fade"],["entrelacamento","crimson weave"]];
+function ptEn(n){var r=" "+n+" ";PTEN.forEach(function(x){var re=new RegExp(" "+x[0]+" ","g");r=r.replace(re," "+x[1]+" ")});return r.trim()}
+function queryInfo(){var q=F.q||"";if(F._qs!==q){var t=ptEn(nrm(q)).split(" ").filter(Boolean),kind=F.kind;
+  t=t.filter(function(w){if(w==="stattrak"||w==="st"){kind="StatTrak";return false}if(w==="souvenir"){kind="Souvenir";return false}return true});
+  F._qs=q;F._qt=t;F._qk=(nrm(q).indexOf("stattrak")>=0||/\bst\b/.test(nrm(q)))?"StatTrak":(nrm(q).indexOf("souvenir")>=0?"Souvenir":"")}return{t:F._qt,k:F._qk}}
+function matchQ(g){var qi=queryInfo();if(!qi.t.length)return true;hay(g);
+  return qi.t.every(function(w){return g._h.indexOf(w)>=0||g._hs.indexOf(w)>=0||(SYN[w]&&(g._h.indexOf(SYN[w])>=0))})}
+function musicPair(g){if(g.cat!=="Músicas"||!nowear(g))return null;if(!CAT._mk){var m={};CAT.items.forEach(function(x){if(x.cat==="Músicas"&&nowear(x)){var k=x.base.replace(/^StatTrak\u2122 /,"");(m[k]=m[k]||{})[x.kind==="StatTrak"?"s":"n"]=x}});CAT._mk=m}
+  return CAT._mk[g.base.replace(/^StatTrak\u2122 /,"")]||null}
+function passes(g){
+  var mp=musicPair(g);if(mp&&mp.n&&mp.s){if(g.kind==='StatTrak')return false;var wk=queryInfo().k||F.kind;if(wk&&!(wk==='Normal'?mp.n:mp.s))return false;g=Object.create(g,{kind:{value:wk||g.kind}})}
+  var qk=queryInfo().k;if((qk||F.kind)&&g.kind!==(qk||F.kind))return false;
+  if(F.color&&(g.cores||[]).indexOf(F.color)<0)return false;
+  if(nowear(g)){if(F.cat&&g.cat!==F.cat)return false;if(!matchQ(g))return false;
+    if(CFG.wears.some(function(w){return F.wears[w]})||F.fmin!==""||F.fmax!=="")return false;
+    var x0=g.wears[NW];if(!(x0.usd>0))return false;var p0=brl(x0.usd),a0=F.pmin===""?null:+F.pmin,b0=F.pmax===""?null:+F.pmax;
+    if(a0!=null&&(p0==null||p0<a0))return false;if(b0!=null&&(p0==null||p0>b0))return false;return true}
+  if(F.cat&&g.cat!==F.cat)return false;
+  if(!matchQ(g))return false
+  var picked=CFG.wears.filter(function(w){return F.wears[w]}),use=picked.length?picked:CFG.wears;
+  var fa=F.fmin===""?0:+F.fmin,fb=F.fmax===""?1:+F.fmax,pa=F.pmin===""?null:+F.pmin,pb=F.pmax===""?null:+F.pmax;
+  return use.some(function(w){var x=g.wears[w];if(!x||!(x.usd>0))return false;
+    var r=CFG.wear_range[w];if(r[1]<=fa||r[0]>=fb)return false;
+    var p=brl(x.usd);if(pa!=null&&(p==null||p<pa))return false;if(pb!=null&&(p==null||p>pb))return false;return true})}
+function shownWears(g){ if(nowear(g))return [NW]; /* só desgastes que existem: os que têm anúncio e, se a skin tem faixa de float conhecida, os que cabem nela */
+  var low=g.low||[];
+  return CFG.wears.filter(function(w){var x=g.wears[w];if(x&&x.usd>0)return true;
+    if(low.indexOf(w)>=0)return false; /* existe, mas abaixo do preço mínimo: não aparece */
+    if(!g.frange)return false;var r=CFG.wear_range[w];return r[1]>g.frange[0]&&r[0]<g.frange[1]})}
+function cheapest(g){var m=Infinity;(nowear(g)?[NW]:CFG.wears).forEach(function(w){var x=g.wears[w];if(x&&x.usd>0){var p=brl(x.usd);if(p!=null&&p<m)m=p}});return m}
+function gcard(g){
+  var c=mk("article","card"),b=mk("div","body"),rt=function(w){return"#/item/"+encodeURIComponent(g.base)+(w?"/"+encodeURIComponent(w):"")},open=function(w){go(rt(w))};
+  c.appendChild(nt(vis(g.image,function(){open()},g.color),rt()));
+  var n=mk("div","name",g.base);n.onclick=function(){open()};nt(n,rt());b.appendChild(n);
+  b.appendChild(mk("div","tag",g.cat));
+  var mp=musicPair(g),t=mk("table","w"),bw=best(g);
+  if(mp&&mp.n&&mp.s){[["Normal",mp.n],["StatTrak\u2122",mp.s]].forEach(function(e){var x=e[1].wears[NW],has=x&&x.usd>0,tr=mk("tr",has?"":"none"),go2=function(){go("#/item/"+encodeURIComponent(e[1].base))};tr.appendChild(mk("td",null,e[0]));tr.appendChild(mk("td","p",has?money(brl(x.usd)):nostock()));tr.appendChild(mk("td",null,has&&x.count!=null?x.count+" un.":""));if(has)tr.onclick=go2;t.appendChild(tr)});b.appendChild(t);
+    [["Normal",mp.n],["StatTrak\u2122",mp.s]].forEach(function(e){var x=e[1].wears[NW];if(!(x&&x.usd>0))return;var ab=mk("button","buy","Adicionar "+e[0]);ab.type="button";ab.onclick=function(){cartAdd({k:"N:"+x.name,name:x.name,usd:x.usd,max:x.count||99,img:e[1].image,color:e[1].color},1);ab.textContent="Adicionado ✓";setTimeout(function(){ab.textContent="Adicionar "+e[0]},1300)};b.appendChild(ab)});
+    c.appendChild(b);return c}
+  shownWears(g).forEach(function(w){var x=g.wears[w],has=x&&x.usd>0,tr=mk("tr",has?(w===bw?"best":""):"none");
+    tr.appendChild(mk("td",null,w===NW?"Preço":AB[w]));tr.appendChild(mk("td","p",has?money(brl(x.usd)):nostock()));tr.appendChild(mk("td",null,has&&x.count!=null?x.count+" un.":""));
+    if(has){tr.onclick=function(){open(w)};nt(tr,rt(w))}t.appendChild(tr)});
+  b.appendChild(t);
+  if(nowear(g)&&g.wears[NW].usd>0){var ab=mk("button","buy","Adicionar ao carrinho");ab.type="button";ab.onclick=function(){cartAdd({k:"N:"+g.wears[NW].name,name:g.wears[NW].name,usd:g.wears[NW].usd,max:g.wears[NW].count||99,img:g.image,color:g.color},1);ab.textContent="Adicionado ✓";setTimeout(function(){ab.textContent="Adicionar ao carrinho"},1300)};b.appendChild(ab)}
+  c.appendChild(b);return c}
+function side(){
+  var s=mk("aside","side");s.id="side";var hd=mk("div","sidehead");hd.appendChild(mk("h2",null,"Filtros"));var xb=mk("button","chip sideclose","✕ Fechar");xb.type="button";xb.onclick=function(){openSide(false)};hd.appendChild(xb);s.appendChild(hd);
+  function field(label,el){var d=mk("div","f");d.setAttribute("data-l",label);d.appendChild(mk("label",null,label));d.appendChild(el);s.appendChild(d)}
+  var q=mk("input");q.type="search";q.placeholder="Nome da skin ou arma";q.value=F.q;q.oninput=function(){F.q=q.value;F.limit=48;draw()};field("Buscar",q);
+  var cats=["","Facas","Luvas","Rifles","Pistolas","SMGs","Snipers","Escopetas","Metralhadoras","Caixas","Cápsulas","Adesivos","Patches","Chaveiros","Músicas","Agentes"],ch=mk("div","chips");
+  cats.forEach(function(c){var b=mk("button","chip",c||"Todos");b.type="button";b.setAttribute("aria-pressed",String(F.cat===c));b.onclick=function(){F.cat=c;F.limit=48;draw();paintSide()};ch.appendChild(b)});field("Tipo",ch);
+  var k=mk("select");["Normal","StatTrak","Souvenir"].forEach(function(x){var o=mk("option",null,x==="StatTrak"?"StatTrak™":x);o.value=x;k.appendChild(o)});k.value=F.kind;k.onchange=function(){F.kind=k.value;F.limit=48;draw()};field("Versão",k);
+  var so2=mk("select");[["fx","Destaques"],["asc","Menor preço"],["desc","Maior preço"],["name","Nome A–Z"]].forEach(function(o2){var e=mk("option",null,o2[1]);e.value=o2[0];so2.appendChild(e)});so2.value=F.sort;so2.onchange=function(){F.sort=so2.value;F.limit=48;draw()};field("Ordenar",so2);
+  if(CAT&&CAT.cores_ok){var cw=mk("div","swatches");
+    var CC={"Vermelho":"#e5383b","Laranja":"#f4881f","Amarelo":"#f2d03b","Verde":"#3bb55a","Azul":"#2f7bff","Roxo":"#8b4fe0","Rosa":"#ee5fa7","Marrom":"#8a5a32","Branco":"#f1f4f8","Cinza":"#8590a0","Preto":"#15181f"};
+    Object.keys(CC).forEach(function(n){var b=mk("button","sw");b.type="button";b.style.background=CC[n];b.title=n;b.setAttribute("aria-label","Cor "+n);b.setAttribute("aria-pressed",String(F.color===n));
+      b.onclick=function(){F.color=F.color===n?"":n;F.limit=48;draw();paintSide()};cw.appendChild(b)});
+    var cn=mk("small","swn",F.color||"Todas"+(CAT.cores_pct<100?" · analisando cores "+CAT.cores_pct+"%":""));cw.appendChild(cn);field("Cor",cw)}
+  var MAXP=PMAX||1000,pr=mk("div"),a=mk("input"),b2=mk("input"),nums=mk("div","two"),dual=mk("div","dual"),r1=mk("input"),r2=mk("input"),lab=mk("div","scale");
+  function t2p(t){return Math.round(MAXP*Math.pow(t/1000,3))}
+  function p2t(p){return Math.max(0,Math.min(1000,Math.round(1000*Math.cbrt(p/MAXP))))}
+  a.type=b2.type="number";a.min=b2.min="0";a.placeholder="Mín. R$";b2.placeholder="Máx. R$";a.value=F.pmin;b2.value=F.pmax;
+  r1.type=r2.type="range";r1.min=r2.min="0";r1.max=r2.max="1000";r1.step=r2.step="1";
+  r1.value=F.pmin===""?0:p2t(+F.pmin);r2.value=F.pmax===""?1000:p2t(+F.pmax);
+  r1.setAttribute("aria-label","Preço mínimo");r2.setAttribute("aria-label","Preço máximo");
+  function apply(){F.limit=48;draw()}
+  r1.oninput=function(){if(+r1.value>+r2.value)r1.value=r2.value;F.pmin=+r1.value===0?"":String(t2p(+r1.value));a.value=F.pmin;apply()};
+  r2.oninput=function(){if(+r2.value<+r1.value)r2.value=r1.value;F.pmax=+r2.value===1000?"":String(t2p(+r2.value));b2.value=F.pmax;apply()};
+  a.oninput=function(){F.pmin=a.value;r1.value=a.value===""?0:p2t(+a.value);apply()};
+  b2.oninput=function(){F.pmax=b2.value;r2.value=b2.value===""?1000:p2t(+b2.value);apply()};
+  dual.appendChild(mk("div","track"));dual.appendChild(r1);dual.appendChild(r2);
+  lab.appendChild(mk("span",null,"R$ 0"));lab.appendChild(mk("span",null,"R$ "+MAXP.toLocaleString("pt-BR")));
+  nums.appendChild(a);nums.appendChild(b2);pr.appendChild(dual);pr.appendChild(lab);pr.appendChild(nums);field("Preço (R$)",pr);
+  var wr=mk("div");CFG.wears.forEach(function(w){var l=mk("label","chk"),i=mk("input");i.type="checkbox";i.checked=!!F.wears[w];i.onchange=function(){F.wears[w]=i.checked;F.limit=48;draw()};l.appendChild(i);l.appendChild(document.createTextNode(w));wr.appendChild(l)});field("Desgaste",wr);
+  var fl=mk("div","two"),f1=mk("input"),f2=mk("input");f1.type=f2.type="number";f1.step=f2.step="0.01";f1.min=f2.min="0";f1.max=f2.max="1";f1.placeholder="Float de 0";f2.placeholder="até 1";f1.value=F.fmin;f2.value=F.fmax;
+  f1.oninput=function(){F.fmin=f1.value;F.limit=48;draw()};f2.oninput=function(){F.fmax=f2.value;F.limit=48;draw()};fl.appendChild(f1);fl.appendChild(f2);field("Float",fl);
+  var r=mk("button","link","Limpar filtros");r.type="button";r.onclick=function(){F={q:"",cat:"",color:"",kind:"Normal",pmin:"",pmax:"",fmin:"",fmax:"",wears:{},sort:F.sort,limit:48};view()};var d=mk("div","f");d.appendChild(r);s.appendChild(d);
+  var ft=mk("div","sidefoot"),cl=mk("button","btn","Limpar"),ap=mk("button","btn apply");ap.id="applybtn";ap.type=cl.type="button";ap.textContent=APPLYTXT();cl.onclick=function(){r.onclick()};ap.onclick=function(){openSide(false)};ft.appendChild(cl);ft.appendChild(ap);s.appendChild(ft);
+  return s}
+var LASTN=0;function APPLYTXT(){return LASTN?"Ver "+LASTN.toLocaleString("pt-BR")+(LASTN===1?" item":" itens"):"Ver resultados"}
+function openSide(on){var sd=$("side");if(!sd)return;sd.classList.toggle("open",on);try{document.body.style.overflow=on?"hidden":""}catch(e){}if(!on)window.scrollTo(0,0)}
+function paintSide(){var old=$("side"),open=old&&old.classList.contains("open"),n=side();if(open)n.classList.add("open");if(old)old.replaceWith(n)}
+/* vitrine da página inicial: primeiro os itens que chamam atenção, depois um pouco de cada categoria, com preços variados */
+var HOT=["ak 47 fire serpent","karambit doppler","sport gloves hedge maze","awp dragon lore","m4a4 howl","ak 47 neon revolution","butterfly knife fade","specialist gloves crimson kimono","ak 47 case hardened","glock 18 fade","m9 bayonet doppler","driver gloves king snake","awp gungnir","ak 47 vulcan","talon knife doppler","sport gloves pandora s box","awp neo noir","ak 47 wild lotus","bayonet marble fade","hand wraps cobalt skulls","m4a1 s printstream","ak 47 asiimov","karambit tiger tooth","sport gloves vice","desert eagle blaze","usp s kill confirmed","ak 47 the empress","awp medusa","moto gloves spearmint","skeleton knife fade","glock 18 gamma doppler","ak 47 bloodsport","awp asiimov","ak 47 redline","m4a1 s hyper beast","awp lightning strike","bloodhound gloves charred","desert eagle printstream","ak 47 hydroponic","m4a4 neo noir"];
+var CATRANK=["Facas","Luvas","Agentes","Rifles","Pistolas","Snipers","SMGs","Escopetas","Metralhadoras","Adesivos","Caixas","Músicas","Cápsulas","Chaveiros","Broches","Patches","Grafites"];
+var SEED=Math.floor(Math.random()*4294967296);
+function rnd(){SEED=(SEED*1664525+1013904223)>>>0;return SEED/4294967296}
+function hsh(s){var h=SEED;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))>>>0;return h}
+function showcase(list){
+  var used={},top=[],hot=HOT.slice(),s0=SEED;
+  for(var k=hot.length-1;k>0;k--){var j=Math.floor(rnd()*(k+1)),tmp=hot[k];hot[k]=hot[j];hot[j]=tmp}SEED=s0;
+  hot.forEach(function(q){var t=q.split(" "),best=null;
+    list.forEach(function(g){if(used[g.base])return;hay(g);if(!t.every(function(w){return g._h.indexOf(" "+w+" ")>=0}))return;if(!best||g.base.length<best.base.length)best=g});
+    if(best){used[best.base]=1;top.push(best)}});
+  var by={};list.forEach(function(g){if(used[g.base])return;(by[g.cat]=by[g.cat]||[]).push(g)});
+  var cats=Object.keys(by).sort(function(a,b){var x=CATRANK.indexOf(a),y=CATRANK.indexOf(b);return(x<0?99:x)-(y<0?99:y)});
+  if(cats.length>1){var f=cats.slice(0,6);for(var k=f.length-1;k>0;k--){var j=Math.floor(rnd()*(k+1)),tmp=f[k];f[k]=f[j];f[j]=tmp}cats=f.concat(cats.slice(6));SEED=s0}
+  cats.forEach(function(c){by[c].sort(function(a,b){var x=cheapest(a)<30?1:0,y=cheapest(b)<30?1:0;return x-y||hsh(a.base)-hsh(b.base)})});
+  var out=top,i=0,more=true;while(more){more=false;cats.forEach(function(c){if(by[c][i]){out.push(by[c][i]);more=true}});i++}
+  return out}
+function draw(){
+  var list=CAT.items.filter(passes);
+  if(F.sort==="fx")list=showcase(list);else
+  list.sort(function(a,b){if(F.sort==="name")return a.base.localeCompare(b.base);var x=cheapest(a),y=cheapest(b);return F.sort==="desc"?y-x:x-y});
+  var box=$("grid");clr(box);
+  list.slice(0,F.limit).forEach(function(g){box.appendChild(gcard(g))});
+  if(!list.length)box.appendChild(mk("div","empty","Nenhum item com esses filtros."));
+  LASTN=list.length;var ab=$("applybtn");if(ab)ab.textContent=APPLYTXT();$("st").textContent=list.length+" item(ns) · preços atualizados "+ago(CAT.updated_at)+(CAT.mult?"":" · cotação indisponível, preços ocultos")+(CAT.complete===false?" · carregando o catálogo completo, aguarde…":"");
+  var m=$("more");m.style.display=list.length>F.limit?"block":"none"}
+var TIPOS=["","Facas","Luvas","Rifles","Pistolas","SMGs","Snipers","Escopetas","Metralhadoras","Caixas","Cápsulas","Adesivos","Patches","Chaveiros","Músicas","Agentes"];
+function tiposRow(){var r=mk("div","tipos");r.id="tipos";TIPOS.forEach(function(c){var b=mk("button","chip",c||"Todos");b.type="button";b.setAttribute("aria-pressed",String(F.cat===c));b.onclick=function(){F.cat=c;F.limit=48;draw();paintSide();var o=$("tipos");if(o)o.replaceWith(tiposRow())};r.appendChild(b)});return r}
+function viewCatalog(){
+  var app=$("app");clr(app);var lay=mk("div","layout");lay.appendChild(side());
+  var main=mk("div");main.appendChild(tiposRow());var bar=mk("div","bar"),fb=mk("button","chip fbtn","Filtros");fb.type="button";fb.onclick=function(){openSide(true)};bar.appendChild(fb);
+  var so=mk("select");[["fx","Destaques"],["asc","Menor preço"],["desc","Maior preço"],["name","Nome A–Z"]].forEach(function(o){var e=mk("option",null,o[1]);e.value=o[0];so.appendChild(e)});so.value=F.sort;so.onchange=function(){F.sort=so.value;draw()};bar.appendChild(so);
+  main.appendChild(bar);var st=mk("div","status");st.id="st";main.appendChild(st);var g=mk("div","grid");g.id="grid";main.appendChild(g);
+  var m=mk("button","btn more","Mostrar mais");m.id="more";m.onclick=function(){F.limit+=48;draw()};main.appendChild(m);
+  lay.appendChild(main);app.appendChild(lay);draw()}
+
+/* barra de float por desgaste: verde (nova de fábrica) até vermelho forte (riscada) */
+var WCOL={"Factory New":"#2f8f3a","Minimal Wear":"#6a9a34","Field-Tested":"#b39b2a","Well-Worn":"#d2603f","Battle-Scarred":"#ef4444"};
+function wbar(fv,active,rng){var tag=null;
+  var box=mk("div","wbar"),bar=mk("div","wb"),lab=mk("div","wl");
+  CFG.wears.forEach(function(w){var rg=CFG.wear_range[w],sg=mk("i"),lb=mk("span",null,AB[w]||w);
+    var gr=String(Math.round((rg[1]-rg[0])*1000));sg.style.flexGrow=gr;lb.style.flexGrow=gr;sg.style.background=WCOL[w]||"#888";
+    if(active&&w!==active)sg.style.opacity=".35";if(active&&w===active)lb.className="on";bar.appendChild(sg);lab.appendChild(lb)});
+  if(rng){var lo=Math.max(0,Math.min(1,+rng[0])),hi=Math.max(lo,Math.min(1,+rng[1])),ctr=((lo+hi)/2*100).toFixed(2),pn=mk("b");
+    pn.style.left="calc("+ctr+"% - 2px)";bar.appendChild(pn);
+    tag=mk("div","wr");var tx=mk("span",null,(+rng[0]).toFixed(2)+" a "+(+rng[1]).toFixed(2));tx.style.left="clamp(38px,"+ctr+"%,calc(100% - 38px))";tag.appendChild(tx)}
+  if(fv!=null){var m=mk("b");m.style.left="calc("+Math.max(0,Math.min(100,fv*100)).toFixed(2)+"% - 2px)";bar.appendChild(m)}
+  box.appendChild(bar);box.appendChild(lab);if(typeof tag!=="undefined"&&tag)box.appendChild(tag);return box}
+/* ---------- anúncios ---------- */
+/* ---------- phases do Doppler: cada uma com a sua imagem e a sua cor ---------- */
+var PHGAM={P1:"#6fd6b8",P2:"#1fb457",P3:"#27b5a0",P4:"#2c9bff",Emerald:"#1fb457"},PHN={ruby:"Ruby",sapphire:"Sapphire",blackpearl:"Black Pearl",emerald:"Emerald"},PHCOL={P1:"#7a86f0",P2:"#e8509f",P3:"#27b5a0",P4:"#2c6bff",Ruby:"#d8203a",Sapphire:"#2457e6","Black Pearl":"#2b2b38",Emerald:"#1fb457"};
+function phCanon(p){var t=String(p||"").replace(/[\s_\-]+/g,"").toLowerCase(),m=t.match(/^(?:phase|p)(\d)$/);return m?"P"+m[1]:(PHN[t]||"")}
+function phImg(g,p){var c=phCanon(p);return(c&&g&&g.phase_images&&g.phase_images[c])||""}
+function phFill(ph,model){var c=phCanon(ph);if(!c)return"";var gam=/Gamma Doppler/i.test(model||"");
+  var col=(gam&&PHGAM[c])||(c==="P1"&&!gam&&"#b98ae6")||PHCOL[c];var m=/^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(col||"");if(!m)return"";
+  var r=parseInt(m[1],16),g=parseInt(m[2],16),b=parseInt(m[3],16),a=c==="P1"?.30:c==="Black Pearl"?.45:c==="P4"?.46:.50;
+  function k(x){return"rgba("+r+","+g+","+b+","+(a*x).toFixed(2)+")"}
+  return"radial-gradient(ellipse at 50% 42%,"+k(1)+" 0,"+k(.66)+" 55%,"+k(.38)+" 100%),#101c30"}
+function phColor(p){return PHCOL[phCanon(p)]||""}
+var STKN=null;
+function suggestStk(q){
+  if(!CAT)return[];if(!STKN||STKN.n!==CAT.items.length){var seen={},arr=[];CAT.items.forEach(function(g){if(g.cat==="Adesivos"&&g.kind!=="StatTrak"){var nm=g.base.replace(/^Sticker \| /,"");if(!seen[nm]){seen[nm]=1;arr.push({n:nm,k:nrm(nm)})}}});STKN={n:CAT.items.length,a:arr}}
+  var toks=nrm(q).split(" ").filter(Boolean).map(function(t){return STKPT[t]||t});if(!toks.length)return[];
+  var out=[];for(var i=0;i<STKN.a.length&&out.length<400;i++){var e=STKN.a[i];if(toks.every(function(t){return e.k.indexOf(t)>=0}))out.push(e)}
+  var first=toks[0];out.sort(function(a,b){var x=a.k.indexOf(first)===0?0:1,y=b.k.indexOf(first)===0?0:1;return x-y||a.k.length-b.k.length});
+  return out.slice(0,8).map(function(e){return e.n})}
+var STKPT={holografico:"holo",holografica:"holo",holograficos:"holo",dourado:"gold",dourada:"gold",brilhante:"glitter"};
+function stkHit(name,q){var n=nrm(name);return nrm(q).split(" ").filter(Boolean).map(function(t){return STKPT[t]||t}).every(function(t){return n.indexOf(t)>=0})}
+function holdTxt(ts){try{return new Date(ts*1000).toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo",day:"2-digit",month:"2-digit"})}catch(e){return""}}
+function ad(i,g,o){
+  var c=mk("article","card lst"),b=mk("div","body");
+  var pimg=phImg(g,i.phase)||(g&&g.image),pv=vis(pimg,null,phColor(i.phase)||(g&&g.color)),pf=phFill(i.phase,i.model);if(pf)pv.style.background=pf;c.appendChild(pv);
+  var fpos=null;
+  if(i.float!=null&&CFG&&CFG.wear_range){CFG.wears.forEach(function(w){var rg=CFG.wear_range[w];if(i.float>=rg[0]&&i.float<rg[1])fpos=(i.float-rg[0])/(rg[1]-rg[0])})}
+  if(o&&o.cheapest){c.appendChild(mk("span","ribbon","Menor preço"))}
+  if(fpos!=null&&fpos<0.2){c.appendChild(mk("span","ribbon b","Float baixo"))}
+  b.appendChild(mk("div","name",i.model+(i.phase?" · "+i.phase:"")));
+  if(i.hold_until)b.appendChild(mk("div","tag hold","Trade Protect: faltam "+i.hold_days+" dia(s) · libera em "+holdTxt(i.hold_until)));
+  if(i.fade!=null)b.appendChild(fadeBadge(i.fade));
+  if(i.float!=null){var m=mk("div","meta"),f=mk("div"),p=mk("div");
+  f.appendChild(mk("b",null,"Float"));f.appendChild(document.createTextNode(Number(i.float).toFixed(8)));
+  p.appendChild(mk("b",null,"Pattern"));p.appendChild(document.createTextNode(i.seed==null?"-":"#"+i.seed));m.appendChild(f);m.appendChild(p);b.appendChild(m);
+  if(i.float!=null&&CFG&&CFG.wear_range){b.appendChild(wbar(i.float,null))}}
+  if(i.stickers&&i.stickers.length){var s=mk("div","stk");i.stickers.forEach(function(x){s.appendChild(mk("span",o&&o.hl&&stkHit(x.name,o.hl)?"hit":null,x.name))});b.appendChild(s)}
+  b.appendChild(mk("div","price",i.brl==null?"Preço indisponível":money(i.brl)));
+  var bt=mk("div","btns");
+  if(i.inspect&&/^steam:\/\/(?:rungame|run)\/730\/[A-Za-z0-9\/+%._-]+$/.test(i.inspect)){var a=mk("a","insp","Inspecionar no CS2");a.href=i.inspect;bt.appendChild(a);var sb=shotB(i.inspect,i.model+(i.phase?" · "+i.phase:""));if(sb)bt.appendChild(sb)}
+  var cb=mk("button","buy"),key=((o&&o.pre)||"L:")+i.id,det=(i.float!=null?"float "+Number(i.float).toFixed(6)+", pattern "+(i.seed==null?"-":i.seed):"")+(i.phase?(i.float!=null?", ":"")+i.phase:"");cb.type="button";
+  function mark(){cb.textContent=cartFind(key)?"No carrinho ✓ (remover)":"Adicionar ao carrinho"}
+  cb.onclick=function(){if(cartFind(key))cartRemove(key);else cartAdd({k:key,name:i.model,det:det,hold:i.hold_until?"Trade Protect: libera em "+holdTxt(i.hold_until):"",usd:i.usd,one:true,img:pimg,color:phColor(i.phase)||(g&&g.color)});mark()};mark();bt.appendChild(cb);b.appendChild(bt);c.appendChild(b);return c}
+var pollT0=0;
+function poll(url,render){
+  var my=++seq;clearTimeout(timer);pollT0=Date.now();
+  (function run(){fetch(url).then(function(r){return r.json()}).then(function(d){
+    if(my!==seq)return;if(d.error){$("lst-st").textContent="Consulta inválida.";return}
+    render(d);timer=setTimeout(run,d.limit?20000:(d.partial||!d.items.length)?2000:10000)
+  }).catch(function(){if(my!==seq)return;$("lst-st").textContent="Sem conexão com o servidor. Tentando de novo…";timer=setTimeout(run,5000)})})()}
+function showAds(g,alt){return function(d){
+  var box=$("lst-box");clr(box);
+  var slow=d.partial&&!d.limit&&Date.now()-pollT0>15000;
+  if(!d.items.length){
+    var em=mk("div","empty");
+    if(d.limit)em.appendChild(document.createTextNode(d.limit_kind==="ritmo"?"Esta faixa entrou na fila e carrega aos poucos: as consultas do dia são liberadas ao longo do dia para sobrar para a noite. Tente de novo daqui a alguns minutos, ou clique em Qualquer para ver todos os anúncios.":d.limit_kind==="hora"?"Muita gente buscando faixas de float agora. Tente de novo em alguns minutos, ou clique em Qualquer para ver todos os anúncios.":"Esta faixa de float só carrega "+(RESET_TXT())+": o limite diário da fonte de preços acabou. Veja outra faixa ou clique em Qualquer para ver todos os anúncios."));
+    else if(slow)em.appendChild(document.createTextNode("Está demorando mais que o normal para buscar esta faixa. Você pode esperar mais um pouco ou ver todos os anúncios."));
+    else em.appendChild(document.createTextNode(d.partial?"Buscando anúncios…":"Nenhum anúncio nesta faixa agora."));
+    if(alt&&(d.limit||slow||!d.partial)){var bt=mk("button","chip","Ver todos os anúncios (Qualquer)");bt.type="button";bt.style.marginTop="12px";bt.onclick=alt;em.appendChild(document.createElement("br"));em.appendChild(bt)}
+    box.appendChild(em)}
+  d.items.forEach(function(i,n){box.appendChild(ad(i,g,{cheapest:n===0&&d.items.length>1}))});
+  $("lst-st").textContent=d.items.length+" anúncio(s) · atualizado "+(d.updated_at?ago(d.updated_at):"agora")+(d.nearest?((d.limit_kind==="hora"||d.limit_kind==="ritmo")?" · faixa na fila: mostrando os mais próximos do float escolhido; tente de novo em alguns minutos":" · sem anúncios exatos nesta faixa agora (limite diário da fonte): mostrando os mais próximos do float escolhido; as faixas completas voltam "+RESET_TXT()):d.limit?(d.limit_kind==="ritmo"?" · faixa na fila (consultas liberadas aos poucos): mostrando só os anúncios já conhecidos; tente de novo em alguns minutos":d.limit_kind==="hora"?" · muitas buscas agora: mostrando só os anúncios já conhecidos; tente de novo em alguns minutos":" · limite diário da fonte atingido: mostrando só os anúncios já conhecidos, o resto volta "+RESET_TXT()):(d.partial?" · carregando a faixa completa; por enquanto só os já conhecidos":""))}}
+
+/* ---------- página do item ---------- */
+function x_isbest(w,bw){return w===bw}
+function viewItem(base,wear){
+  var g=CAT.items.filter(function(x){return x.base===base})[0],app=$("app");clr(app);
+  var w=mk("div","wrap");
+  if(!g){app.appendChild(mk("p","empty","Item não encontrado."));return}
+  if(!wear||!g.wears[wear])wear=best(g)||Object.keys(g.wears)[0];
+  var phase=(ROUTE.split("?")[1]||"").match(/phase=([^&]+)/);phase=phase?decodeURIComponent(phase[1]):"";
+  var band=(ROUTE.split("?")[1]||"").match(/band=([^&]+)/);band=band?decodeURIComponent(band[1]).split("|"):null;
+  var crumb=mk("p","crumb");var back=mk("a",null,"← Catálogo");back.href="/catalogo";back.setAttribute("data-go","#/");crumb.appendChild(back);app.appendChild(crumb);
+  if(nowear(g)){var head=mk("div","head");head.appendChild(vis(g.image,null,g.color));var t=mk("div");t.appendChild(mk("h1",null,g.base));t.appendChild(mk("div","tag",g.cat));head.appendChild(t);app.appendChild(head);nowearBox(app,g);return}
+  var bw=best(g),parts=g.base.split(" | "),weap=parts[0],skin=parts.length>1?parts.slice(1).join(" | "):parts[0];
+  var acc=phColor(phase)||g.color||"#2a62d6",stage=mk("section","stage");stage.style.setProperty("--acc",acc);
+  var top=mk("div","stop");top.appendChild(mk("span","wpn",weap));
+  top.appendChild(mk("span","pill",g.cat));
+  var key0=g.base.replace(/StatTrak™ |Souvenir /,""),sib=CAT.items.filter(function(x){return x.base.replace(/StatTrak™ |Souvenir /,"")===key0});
+  if(sib.length>1){sib.sort(function(x,y){return x.base.length-y.base.length}).forEach(function(x){var c=mk("button","pill pv");c.type="button";c.setAttribute("aria-pressed",String(x.base===g.base));
+    var ch=cheapest(x);c.textContent=(x.kind==="StatTrak"?"StatTrak™":x.kind==="Souvenir"?"Souvenir":"Normal")+(ch===Infinity?"":" · "+money(ch));c.onclick=function(){go("#/item/"+encodeURIComponent(x.base))};nt(c,"#/item/"+encodeURIComponent(x.base));top.appendChild(c)})}
+  stage.appendChild(top);
+  var pic=mk("div","pic");pic.appendChild(vis(phImg(g,phase)||g.image,null,null));stage.appendChild(pic);
+  stage.appendChild(mk("div","plat"));
+  stage.appendChild(mk("h1","skin",skin));
+  app.appendChild(stage);
+  /* escala de float: cada desgaste é um trecho da régua, na ordem do float; clique para escolher */
+  var buy=mk("div","buyrow"),sp=mk("div","spec");sp.appendChild(mk("div","lbl","Escala de float · escolha o desgaste"));
+  var rail=mk("div","rail"),fr=g.frange||[0,1];
+  CFG.wears.forEach(function(x){var rg=CFG.wear_range[x],lo=Math.max(rg[0],fr[0]),hi=Math.min(rg[1],fr[1]);if(hi-lo<=1e-9)return;
+    var y=g.wears[x],has=y&&y.usd>0,c=mk("button","seg"+(has?(x===bw?" best":""):" none"));c.type="button";c.disabled=!has;c.style.flexGrow=String(Math.round(Math.sqrt(hi-lo)*100));c.setAttribute("aria-pressed",String(x===wear));c.title=x;
+    c.appendChild(mk("b",null,AB[x]||x));c.appendChild(mk("small",null,has?money(brl(y.usd)):nostock()));c.appendChild(mk("em",null,lo.toFixed(2)+"–"+hi.toFixed(2)));
+    if(has){c.onclick=function(){go("#/item/"+encodeURIComponent(base)+"/"+encodeURIComponent(x))};nt(c,"#/item/"+encodeURIComponent(base)+"/"+encodeURIComponent(x))}rail.appendChild(c)});
+  sp.appendChild(rail);
+  sp.appendChild(wbar(null,wear,band&&band.length>1?band:null));
+  var sf=mk("div","spfoot");
+  function sfact(k,v){var d=mk("div");d.appendChild(mk("small",null,k));d.appendChild(mk("b",null,v));sf.appendChild(d)}
+  sfact("Tipo",g.cat);sfact("Versão",g.kind==="StatTrak"?"StatTrak™":g.kind==="Souvenir"?"Souvenir":"Normal");if(g.frange)sfact("Float da skin",g.frange[0].toFixed(2)+" a "+g.frange[1].toFixed(2));
+  sp.appendChild(sf);buy.appendChild(sp);
+  var cur=g.wears[wear],tk=mk("div","ticket");tk.appendChild(mk("div","tk1",wear));
+  tk.appendChild(mk("div","bigprice",brl(cur.usd)==null?"—":money(brl(cur.usd))));
+  tk.appendChild(mk("div","tag",(cur.count!=null?cur.count+" à venda":"")+(wear===bw?" · o mais barato desta skin":"")));
+  var diff=(bw&&wear!==bw&&g.wears[bw])?brl(cur.usd)-brl(g.wears[bw].usd):0;
+  var go2=mk("a","buy wide","Escolher skin ↓");go2.href="#pecas";go2.onclick=function(e){e.preventDefault();var el=$("pecas");if(el)el.scrollIntoView({behavior:"smooth",block:"start"})};tk.appendChild(go2);
+  if(!nowear(g)){var pq=phase&&cur.phases&&cur.phases[phase]?cur.phases[phase]:cur,pu=pq&&pq.usd>0?pq.usd:0;
+    if(pu&&brl(pu)!=null){var wk={k:"W:"+cur.name+(phase&&cur.phases&&cur.phases[phase]?"~"+phase:""),name:cur.name,det:(phase?phase+" \u00b7 ":"")+"an\u00fancio mais barato do site",usd:pu,one:true,img:phImg(g,phase)||g.image,color:phColor(phase)||g.color},qb=mk("button","buy wide");qb.type="button";qb.style.marginTop="8px";
+      function qm(){qb.textContent=cartFind(wk.k)?"No carrinho \u2713 (tirar)":"Adicionar o mais barato \u00b7 "+money(brl(pu))}
+      qb.onclick=function(){if(cartFind(wk.k))cartRemove(wk.k);else cartAdd(wk);qm()};qm();tk.appendChild(qb);tk.appendChild(mk("p","tag","Sem escolher float: vai o an\u00fancio mais barato desta op\u00e7\u00e3o."))}}
+  buy.appendChild(tk);app.appendChild(buy);
+  var sec=mk("div","sec");sec.id="pecas";sec.appendChild(mk("h2",null,"Escolha a peça exata"));sec.appendChild(mk("p","tag","Anúncios reais neste desgaste. O float e o pattern são os da peça que você recebe."));
+  var panel=mk("div","panel");sec.appendChild(panel);app.appendChild(sec);
+  function link(p,b){return"#/item/"+encodeURIComponent(base)+"/"+encodeURIComponent(wear)+"?"+(p?"phase="+encodeURIComponent(p)+"&":"")+(b?"band="+encodeURIComponent(b.join("|")):"")}
+  if(nowear(g)){var one=mk("div","row");one.appendChild(mk("span",null,"Menor preço"));one.appendChild(mk("b",null,money(brl(g.wears[NW].usd))+(g.wears[NW].count!=null?" · "+g.wears[NW].count+" un.":"")));panel.appendChild(one)}
+  if(g.phases.length){var r=mk("div","row");r.appendChild(mk("span",null,"Phase"));var pp=g.wears[wear].phases||{},cp=Infinity,cb=null;Object.keys(pp).forEach(function(k){var v=brl(pp[k].usd);if(v!=null&&v<cp){cp=v;cb=k}});
+    [""].concat(g.phases).forEach(function(p){var c=mk("button","chip"+(p&&p===cb?" best":""));c.type="button";c.setAttribute("aria-pressed",String(p===phase));c.appendChild(document.createTextNode(p||"Qualquer"));
+      if(p&&pp[p]){c.appendChild(mk("small",null,money(brl(pp[p].usd))+(pp[p].count!=null?" · "+pp[p].count+" un.":"")))}else if(p&&g.wears[wear].phases){c.appendChild(mk("small",null,"sem estoque"))}
+      c.onclick=function(){go(link(p,band))};nt(c,link(p,band));r.appendChild(c)});panel.appendChild(r)}
+  var r2=mk("div","row");r2.appendChild(mk("span",null,"Float"));
+  [null].concat((g.bands&&g.bands[wear])||CFG.bands[wear]).forEach(function(b){var c=mk("button","chip",b?b[0].toFixed(2)+" a "+b[1].toFixed(2):"Qualquer");c.type="button";c.setAttribute("aria-pressed",String(b?(band&&+band[0]===b[0]&&+band[1]===b[1]):!band));c.onclick=function(){go(link(phase,b))};nt(c,link(phase,b));r2.appendChild(c)});panel.appendChild(r2);
+  var fadeSel="",fchips=[];
+  if(/\| Fade$/.test(base)){var rf=mk("div","row");rf.appendChild(mk("span",null,"Fade"));
+    [["","Qualquer"],["80-90","80–90%"],["90-93","90–93%"],["93-95","93–95%"],["95-97","95–97%"],["97-99","97–99%"],["99-100","99–100%"]].forEach(function(o){var c=mk("button","chip",o[1]);c.type="button";c.setAttribute("aria-pressed",String(o[0]===fadeSel));
+      c.onclick=function(){fadeSel=o[0];fchips.forEach(function(x){x[0].setAttribute("aria-pressed",String(x[1]===fadeSel))});if(fadeSel&&si)si.value="";runFade()};fchips.push([c,o[0]]);rf.appendChild(c)});panel.appendChild(rf)}
+  var lurl="/api/listings?model="+encodeURIComponent(g.wears[wear].name)+(phase?"&phase="+encodeURIComponent(phase):"")+(band?"&fmin="+band[0]+"&fmax="+band[1]:"");
+  var sf2=mk("div","stkf"),si=mk("input"),sm=mk("select"),sb=mk("button","chip","Buscar adesivo"),sc=mk("button","chip","Limpar");
+  si.type="search";si.placeholder="Procurar adesivo nesta skin (ex.: Katowice 2014 Holo, Titan, War Marks)";si.setAttribute("aria-label","Filtrar anúncios por adesivo");
+  [["1","Qualquer quantidade"],["2","2 ou mais iguais"],["3","3 ou mais iguais"],["4","4 iguais"]].forEach(function(o){var op=mk("option",null,o[1]);op.value=o[0];sm.appendChild(op)});
+  sb.type="button";sc.type="button";
+  var sw=mk("div","stkw"),sg=mk("div","sgl");sg.setAttribute("role","listbox");sg.hidden=true;sw.appendChild(si);sw.appendChild(sg);
+  si.autocomplete="off";var sgi=-1,sgl=[];
+  function sgHide(){sg.hidden=true;sgi=-1}
+  function sgPick(n){si.value=n;sgHide();runStk()}
+  function sgShow(){var q=si.value.trim();clr(sg);sgl=suggestStk(q);sgi=-1;if(!q||!sgl.length){sg.hidden=true;return}
+    sgl.forEach(function(n,k){var o=mk("div","sgo",n);o.setAttribute("role","option");o.onmousedown=function(e){e.preventDefault();sgPick(n)};sg.appendChild(o)});sg.hidden=false}
+  function sgMark(){Array.prototype.forEach.call(sg.children,function(c,k){c.className="sgo"+(k===sgi?" on":"")})}
+  si.oninput=sgShow;si.onfocus=sgShow;si.onblur=function(){setTimeout(sgHide,120)};
+  si.onkeydown=function(e){if(e.key==="ArrowDown"&&!sg.hidden){e.preventDefault();sgi=Math.min(sgl.length-1,sgi+1);sgMark()}
+    else if(e.key==="ArrowUp"&&!sg.hidden){e.preventDefault();sgi=Math.max(-1,sgi-1);sgMark()}
+    else if(e.key==="Escape"){sgHide()}
+    else if(e.key==="Enter"){if(!sg.hidden&&sgi>=0)sgPick(sgl[sgi]);else{sgHide();runStk()}}};
+  sf2.appendChild(sw);sf2.appendChild(sm);sf2.appendChild(sb);sf2.appendChild(sc);if(STKCATS.indexOf(g.cat)>=0)sec.appendChild(sf2);
+  var st=mk("div","status");st.id="lst-st";st.textContent="Carregando…";sec.appendChild(st);var ads=mk("div","grid lstgrid");ads.id="lst-box";sec.appendChild(ads);
+  function runFade(){if(!fadeSel){poll(lurl,showAds(g,band?function(){go(link(phase,null))}:null));return}
+    var my=++seq;clearTimeout(timer);clr($("lst-box"));$("lst-st").textContent="Procurando peças com esse fade…";
+    fetch(lurl+"&fade="+encodeURIComponent(fadeSel)).then(function(r){return r.json().then(function(d){return[r.status,d]})}).then(function(a){
+      if(my!==seq)return;var d=a[1];
+      if(a[0]!==200||!d||d.error){$("lst-st").textContent=d&&d.msg?d.msg:"Não consegui buscar agora. Tente de novo em instantes.";return}
+      var box=$("lst-box");clr(box);if(!d.items.length)box.appendChild(mk("div","empty","Nenhuma peça nessa faixa de fade agora."));
+      d.items.forEach(function(i,n){box.appendChild(ad(i,g,{cheapest:n===0&&d.items.length>1}))});
+      var pr=String(d.fade||fadeSel).split("-");$("lst-st").textContent=d.items.length+" anúncio(s) com fade de "+pr[0]+"% a "+pr[1]+"%, do mais barato ao mais caro · atualizado "+ago(d.updated_at)
+    }).catch(function(){if(my===seq)$("lst-st").textContent="Sem conexão com o servidor."})}
+  function runStk(){var t=si.value.trim();if(t&&fadeSel){fadeSel="";fchips.forEach(function(x){x[0].setAttribute("aria-pressed",String(x[1]===""))})}if(!t){runFade();return}
+    var my=++seq;clearTimeout(timer);clr($("lst-box"));$("lst-st").textContent="Procurando anúncios com esse adesivo…";
+    fetch(lurl+"&stk="+encodeURIComponent(t)+"&smin="+sm.value).then(function(r){return r.json().then(function(d){return[r.status,d]})}).then(function(a){
+      if(my!==seq)return;var d=a[1];
+      if(d&&d.error==="escolha"){var bx=$("lst-box");clr(bx);$("lst-st").textContent=d.opcoes&&d.opcoes.length?"Escolha qual adesivo você quer:":"Não encontrei esse adesivo no catálogo. Confira o nome (em inglês funciona melhor).";
+        (d.opcoes||[]).forEach(function(n){var o=mk("button","chip",n);o.type="button";o.onclick=function(){si.value=n;runStk()};bx.appendChild(o)});return}
+      if(a[0]!==200||d.error){$("lst-st").textContent=d&&d.msg?d.msg:"Não consegui buscar agora. Tente de novo em instantes.";return}
+      var box=$("lst-box");clr(box);
+      if(!d.items.length)box.appendChild(mk("div","empty",d.scanned?"Nenhum dos "+d.scanned+" anúncios mais baratos com esse adesivo tem a quantidade pedida. Tente \"Qualquer quantidade\".":"Nenhum anúncio desta seleção tem esse adesivo agora."));
+      d.items.forEach(function(i,n){box.appendChild(ad(i,g,{cheapest:n===0&&d.items.length>1,hl:d.sticker||t}))});
+      $("lst-st").textContent=d.items.length+" anúncio(s) com «"+(d.sticker||t)+"», do mais barato ao mais caro · atualizado "+ago(d.updated_at)+(d.aviso?" · "+d.aviso:"")
+    }).catch(function(){if(my===seq)$("lst-st").textContent="Sem conexão com o servidor."})}
+  sb.onclick=function(){sgHide();runStk()};sm.onchange=function(){if(si.value.trim())runStk()};
+  sc.onclick=function(){si.value="";sm.value="1";sgHide();runStk()};
+  poll(lurl,showAds(g,band?function(){go(link(phase,null))}:null))}
+
+/* ---------- Salamito Store (peças do estoque próprio) ---------- */
+var SK={tab:"now",q:"",cat:"",sort:"desc",data:null};
+var ADM={key:"",all:false,data:null,tried:false,f:"nao"};
+function bkSave(d){try{var o={};(d.items||[]).forEach(function(i){if(i.preco!=null)o[i.id]=i.preco});localStorage.setItem("inv_pr",JSON.stringify({precos:o,modo:d.modo}))}catch(e){}}
+function bkRestore(done,key){var b=null,p=null;try{b=JSON.parse(localStorage.getItem("inv_bk")||"null");p=JSON.parse(localStorage.getItem("inv_pr")||"null")}catch(e){}
+  if(!b||!b.data)return false;var H={"Content-Type":"application/json","X-Admin-Key":key};b.data.em=b.em;
+  fetch("/api/inv/importar",{method:"POST",headers:H,body:JSON.stringify(b.data)}).then(function(r){return r.json()}).then(function(r){
+    if(!r.ok||!p||!p.precos||!Object.keys(p.precos).length)return;return fetch("/api/inv/preco",{method:"POST",headers:H,body:JSON.stringify({set:p.precos,modo:p.modo})})}).then(function(){done()}).catch(function(){done()});return true}
+
+try{ADM.key=sessionStorage.getItem("ak")||""}catch(e){}
+function admKey(k){ADM.key=k;try{if(k)sessionStorage.setItem("ak",k);else sessionStorage.removeItem("ak")}catch(e){}}
+function admPost(p,b){return fetch(p,{method:"POST",headers:{"Content-Type":"application/json","X-Admin-Key":ADM.key},body:JSON.stringify(b)}).then(function(r){return r.json()})}
+function parseBR(t){t=String(t).replace(/[^0-9.,]/g,"");if(t.indexOf(",")>=0)t=t.replace(/\./g,"").replace(",",".");var v=parseFloat(t);return isFinite(v)&&v>0?Math.round(v*100)/100:null}
+function admLoad(my,after){fetch("/api/inv/admin",{headers:{"X-Admin-Key":ADM.key}}).then(function(r){return r.json().then(function(d){return[r.status,d]})}).then(function(a){
+  if(my!==seq)return;if(a[0]!==200){admKey("");ADM.data=null;SK.data=null;viewStock(a[0]===404?"Senha incorreta.":"Não consegui carregar ("+a[0]+").");return}
+  ADM.data=a[1];var its=a[1].items||[];if(!its.length&&!ADM.tried){if(bkRestore(function(){admLoad(my)},ADM.key)){ADM.tried=true;$("lst-st").textContent="O servidor perdeu o inventário. Restaurando a cópia guardada neste navegador…";return}}
+  if(its.length)bkSave(a[1]);SK.data={ready:true,items:its,min:a[1].min_brl||100,modo:a[1].modo,imp:a[1].importado_em,per:a[1].persistencia};drawStock();if(after)after()}).catch(function(){if(my===seq)$("lst-st").textContent="Sem conexão com o servidor."})}
+function admCard(i){var c=i.float==null?stackCard(i):ad(i,{image:i.image,color:i.color||""},{pre:"I:"}),b=c.querySelector(".body"),min=SK.data.min;
+  Array.prototype.slice.call(c.querySelectorAll("button.buy,.cqty")).forEach(function(e){e.remove()});
+  var pr=c.querySelector(".price");if(pr)pr.textContent=i.no_site?money(i.brl)+" no site":"Fora do site";
+  var box=mk("div","adm"),inf=mk("div","tag",(i.oculto?"Oculta (inventario.json)":i.reservado>=i.total?"Reservada":i.no_site?"No site":"Fora do site: "+(i.motivo||"abaixo de "+money(min)))+" · "+(i.sug!=null?"sugestão "+money(i.sug):"sem sugestão"));box.appendChild(inf);
+  var row=mk("div","btns"),inp=mk("input");inp.type="text";inp.inputMode="decimal";inp.placeholder="Seu preço (R$)";inp.value=i.preco!=null?String(i.preco).replace(".",","):"";inp.setAttribute("aria-label","Seu preço");row.appendChild(inp);
+  function save(v){admPost("/api/inv/preco",{set:(function(o){o[i.id]=v;return o})({})}).then(function(r){if(!r.ok){inf.textContent="Não salvei.";return}admLoad(seq)})}
+  var bs=mk("button","buy","Salvar");bs.type="button";bs.onclick=function(){var v=parseBR(inp.value);if(inp.value.trim()&&v==null){inf.textContent="Valor inválido.";return}save(inp.value.trim()?v:null)};row.appendChild(bs);
+  if(i.sug!=null&&i.preco==null){var bu=mk("button","chip","Usar sugestão");bu.type="button";bu.onclick=function(){save(i.sug)};row.appendChild(bu)}
+  if(i.preco!=null){var bc=mk("button","chip","Limpar");bc.type="button";bc.onclick=function(){save(null)};row.appendChild(bc)}
+  var br=mk("button","chip",i.reservado>=i.total?"Liberar":"Reservar");br.type="button";br.onclick=function(){admPost("/api/inv/reservar",{id:i.id,n:i.reservado>=i.total?0:i.total}).then(function(){admLoad(seq)})};row.appendChild(br);
+  box.appendChild(row);b.appendChild(box);return c}
+function stackCard(i){var c=mk("article","card lst"),b=mk("div","body"),q=1,key="I:"+i.id;
+  c.appendChild(vis(i.image,null,i.color||""));b.appendChild(mk("div","name",i.model));
+  if(i.hold_until)b.appendChild(mk("div","tag hold","Trade Protect: faltam "+i.hold_days+" dia(s) · libera em "+holdTxt(i.hold_until)));
+  b.appendChild(mk("div","price",money(i.brl)+" cada"));b.appendChild(mk("div","tag",i.count+" disponível(is)"));
+  var row=mk("div","cqty"),mi=mk("button","chip","−"),pl=mk("button","chip","+"),v=mk("span",null,"1"),ab=mk("button","buy");mi.type=pl.type=ab.type="button";
+  function upd(){ab.textContent="Adicionar ao carrinho · "+money(i.brl*q)}
+  mi.onclick=function(){if(q>1){q--;v.textContent=q;upd()}};pl.onclick=function(){if(q<i.count){q++;v.textContent=q;upd()}};
+  ab.onclick=function(){cartAdd({k:key,name:i.model,det:"",hold:i.hold_until?"Trade Protect: libera em "+holdTxt(i.hold_until):"",usd:i.usd,max:i.count,img:i.image,color:i.color||""},q);ab.textContent="Adicionado ✓";setTimeout(upd,1300)};
+  row.appendChild(mi);row.appendChild(v);row.appendChild(pl);b.appendChild(row);upd();b.appendChild(ab);c.appendChild(b);return c}
+function drawStock(){var d=SK.data,box=$("lst-box"),st=$("lst-st"),tabs=$("stabs"),cats=$("scats");if(!box||!d)return;clr(box);clr(tabs);clr(cats);
+  var all=d.items||[],now=all.filter(function(i){return!i.hold_until}),hold=all.filter(function(i){return!!i.hold_until});
+  [["now","Entrega imediata ("+now.length+")"],["hold","Trade Protect ("+hold.length+")"]].forEach(function(t){var c=mk("button","chip",t[1]);c.type="button";c.setAttribute("aria-pressed",String(SK.tab===t[0]));c.onclick=function(){SK.tab=t[0];SK.cat="";drawStock()};tabs.appendChild(c)});
+  var stt=$("stot");if(stt){var tl=SK.tab==="now"?now:hold,tv=0,tn=0;tl.forEach(function(i){if(i.brl!=null){tv+=i.brl*(i.count||1);tn+=(i.count||1)}});
+    clr(stt);if(tn){stt.appendChild(mk("span","stotl",SK.tab==="now"?"Em estoque, pronto para envio":"Em Trade Protect (já dá para reservar)"));stt.appendChild(mk("b","stotv",money(Math.round(tv*100)/100)));stt.appendChild(mk("span","stotn",tn+" peça"+(tn>1?"s":"")))}}
+  var list=SK.tab==="now"?now:hold,seen={};list.forEach(function(i){seen[i.cat]=(seen[i.cat]||0)+1});
+  if(Object.keys(seen).length>1){[""].concat(Object.keys(seen).sort()).forEach(function(k){var c=mk("button","chip",k?k+" ("+seen[k]+")":"Todos");c.type="button";c.setAttribute("aria-pressed",String(SK.cat===k));c.onclick=function(){SK.cat=k;drawStock()};cats.appendChild(c)})}
+  var q=nrm(SK.q);list=list.filter(function(i){return(!SK.cat||i.cat===SK.cat)&&(!q||nrm(i.model+" "+(i.stickers||[]).map(function(x){return x.name}).join(" ")).indexOf(q)>=0)});
+  var adm=!!ADM.data;if(adm&&!ADM.all)list=list.filter(function(i){return i.no_site||i.preco!=null||(i.sug!=null&&i.sug>=d.min)});
+  if(adm){var nc=list.filter(function(i){return i.preco==null}).length,cc=list.length-nc,sel=$("admf");
+    if(sel){sel.options[0].textContent="Todas ("+list.length+")";sel.options[1].textContent="Não cadastradas ("+nc+")";sel.options[2].textContent="Já cadastradas ("+cc+")"}
+    if(ADM.f==="nao")list=list.filter(function(i){return i.preco==null});else if(ADM.f==="sim")list=list.filter(function(i){return i.preco!=null})}
+  function pv(i){return i.brl!=null?i.brl:(i.sug||0)}
+  list.sort(function(a,b){return SK.sort==="desc"?pv(b)-pv(a):SK.sort==="float"?((a.float==null?9:a.float)-(b.float==null?9:b.float)):SK.sort==="name"?a.model.localeCompare(b.model):pv(a)-pv(b)});
+  if(!d.ready){st.textContent="Carregando o inventário…";return}
+  st.textContent=adm?list.length+" peça(s) · modo administrador · modo de preço: "+(d.modo==="auto"?"automático":"só manual")+" · mínimo "+money(d.min)+(d.per?" · salvamento: "+d.per:"")+(d.imp?" · inventário importado há "+Math.max(0,Math.round((Date.now()/1000-d.imp)/60))+" min":""):list.length+" peça(s) · atualizado "+ago(d.updated_at)+(d.stale?" · a lista pode estar desatualizada agora":"");
+  if(!list.length)box.appendChild(mk("div","empty",adm&&ADM.f==="nao"?"Nenhuma peça sem preço cadastrado aqui. Tudo certo!":SK.tab==="hold"?"Nenhuma peça em Trade Protect agora.":"Nenhuma peça nesta seleção agora."));
+  list.slice(0,120).forEach(function(i){box.appendChild(adm?admCard(i):i.float==null?stackCard(i):ad(i,{image:i.image,color:i.color||""},{pre:"I:"}))})}
+function viewStock(msg){var app=$("app");clr(app);var my=++seq,wantAdm=/admin/.test(ROUTE);if(!wantAdm){ADM.data=null}
+  var h=mk("div","head"),t=mk("div");t.appendChild(mk("h1",null,"Salamito Store"));
+  t.appendChild(mk("div","tag","Peças do estoque da Salamito Store agora, com float, pattern e adesivos reais. Entrega imediata: envio logo após o pagamento. Trade Protect: você já pode reservar e pagar, e o envio é feito assim que o bloqueio acabar."));h.appendChild(t);app.appendChild(h);
+  var stot=mk("div","stot");stot.id="stot";app.appendChild(stot);
+  var tabs=mk("div","row");tabs.id="stabs";app.appendChild(tabs);
+  var bar=mk("div","bar"),si=mk("input"),so=mk("select");si.type="search";si.placeholder="Buscar nesta lista (nome, adesivo...)";si.value=SK.q;si.setAttribute("aria-label","Buscar no inventário");
+  si.oninput=function(){SK.q=si.value;drawStock()};
+  [["desc","Maior preço"],["asc","Menor preço"],["float","Menor float"],["name","Nome A–Z"]].forEach(function(o){var e=mk("option",null,o[1]);e.value=o[0];so.appendChild(e)});so.value=SK.sort;so.onchange=function(){SK.sort=so.value;drawStock()};
+  bar.appendChild(si);bar.appendChild(so);app.appendChild(bar);
+  var cats=mk("div","row");cats.id="scats";app.appendChild(cats);
+  var st=mk("div","status");st.id="lst-st";st.textContent="Carregando…";app.appendChild(st);var ads=mk("div","grid lstgrid");ads.id="lst-box";app.appendChild(ads);
+  if(wantAdm){
+    var ab=mk("div","bar");
+    if(!ADM.key){var ki=mk("input");ki.type="password";ki.placeholder="Senha de administrador";ki.autocomplete="current-password";var kb=mk("button","buy","Entrar");kb.type="button";
+      function ent(){if(ki.value){admKey(ki.value);viewStock()}}kb.onclick=ent;ki.onkeydown=function(e){if(e.key==="Enter")ent()};ab.appendChild(ki);ab.appendChild(kb);if(msg)ab.appendChild(mk("span","tag",msg));st.textContent="Entre com a senha para editar os preços.";app.insertBefore(ab,tabs);return}
+    var al=mk("label",null),ac=mk("input");ac.type="checkbox";ac.checked=ADM.all;ac.onchange=function(){ADM.all=ac.checked;drawStock()};al.appendChild(ac);al.appendChild(document.createTextNode(" mostrar também as peças fora do site"));
+    var ax=mk("button","chip","Sair do modo administrador");ax.type="button";ax.onclick=function(){admKey("");ADM.data=null;go("#/estoque")};var af=mk("select");af.id="admf";af.setAttribute("aria-label","Filtro de cadastro");[["todas","Todas"],["nao","Não cadastradas"],["sim","Já cadastradas"]].forEach(function(o){var e=mk("option",null,o[1]);e.value=o[0];af.appendChild(e)});af.value=ADM.f;af.onchange=function(){ADM.f=af.value;drawStock()};
+    ab.appendChild(af);ab.appendChild(al);ab.appendChild(ax);app.insertBefore(ab,tabs);
+    admLoad(my);return}
+  (function run(){fetch("/api/inventario").then(function(r){return r.json()}).then(function(d){if(my!==seq)return;SK.data=d;drawStock();timer=setTimeout(run,d.ready?30000:5000)}).catch(function(){if(my!==seq)return;$("lst-st").textContent="Sem conexão com o servidor. Tentando de novo…";timer=setTimeout(run,8000)})})()}
+
+/* ---------- facas mais baratas ---------- */
+var STKCATS=["Rifles","Pistolas","SMGs","Snipers","Escopetas","Metralhadoras"];
+function viewKnives(){
+  var app=$("app");clr(app);var h=mk("div","head");var t=mk("div");t.appendChild(mk("h1",null,"As 8 facas mais baratas agora"));t.appendChild(mk("div","tag","Anúncios individuais, com float, pattern e adesivos."));h.appendChild(t);app.appendChild(h);
+  var st=mk("div","status");st.id="lst-st";st.textContent="Carregando…";app.appendChild(st);var ads=mk("div","grid");ads.id="lst-box";app.appendChild(ads);
+  poll("/api/knives",function(d){var box=$("lst-box");clr(box);if(!d.items.length)box.appendChild(mk("div","empty","Buscando anúncios…"));
+    d.items.forEach(function(i){var g=CAT.items.filter(function(x){return CFG&&x.wears&&Object.keys(x.wears).some(function(w){return x.wears[w].name===i.model})})[0];box.appendChild(ad(i,g))});
+    $("lst-st").textContent=d.items.length+" anúncio(s) · atualizado "+ago(d.updated_at)})}
+
+/* ---------- rotas ---------- */
+document.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey||e.shiftKey){var t=e.target.closest&&e.target.closest("[data-nt]");if(t){e.preventDefault();e.stopPropagation();window.open(location.origin+t.getAttribute("data-nt"),"_blank","noopener");return}}var a=e.target.closest&&e.target.closest("a[data-go]");if(a&&!(e.ctrlKey||e.metaKey||e.shiftKey||e.button)){e.preventDefault();go(a.getAttribute("data-go"))}},true);
+document.addEventListener("mousedown",function(e){if(e.button===1&&e.target.closest&&e.target.closest("[data-nt]"))e.preventDefault()},true);
+document.addEventListener("auxclick",function(e){if(e.button!==1)return;var t=e.target.closest&&e.target.closest("[data-nt]");if(t){e.preventDefault();window.open(location.origin+t.getAttribute("data-nt"),"_blank","noopener")}},true);
+var lastKind="";
+function view(){
+  clearTimeout(timer);seq++;try{document.body.style.overflow=""}catch(e){}
+  if(lastKind==="catalog")SCROLL=window.pageYOffset||0;
+  var h=ROUTE,path=h.split("?")[0],p=path.split("/");
+  $("n0").removeAttribute("aria-current");$("n1").removeAttribute("aria-current");$("n2").removeAttribute("aria-current");$("n3").removeAttribute("aria-current");$("n4").removeAttribute("aria-current");$("n5").removeAttribute("aria-current");$("n7").removeAttribute("aria-current");$("n6").removeAttribute("aria-current");
+  if(p[1]==="item"&&p[2]){lastKind="item";viewItem(decodeURIComponent(p[2]),p[3]?decodeURIComponent(p[3]):"");window.scrollTo(0,0);return}
+  if(p[1]==="kits"){lastKind="kits";$("n7").setAttribute("aria-current","page");viewKits();window.scrollTo(0,0);return}
+  if(p[1]==="como-funciona"){lastKind="info";$("n6").setAttribute("aria-current","page");viewInfo();window.scrollTo(0,0);return}
+  if(p[1]==="inicio"){lastKind="home";$("n0").setAttribute("aria-current","page");viewHome();window.scrollTo(0,0);return}
+  if(p[1]==="carrinho"){lastKind="cart";$("n3").setAttribute("aria-current","page");viewCart();window.scrollTo(0,0);return}
+  if(p[1]==="upgrade"){lastKind="cart";$("n5").setAttribute("aria-current","page");viewCart();window.scrollTo(0,0);return}
+  if(p[1]==="estoque"){lastKind="stock";$("n4").setAttribute("aria-current","page");viewStock();window.scrollTo(0,0);return}
+  if(p[1]==="facas"){lastKind="knives";$("n2").setAttribute("aria-current","page");viewKnives();window.scrollTo(0,0);return}
+  var back=lastKind==="item";lastKind="catalog";
+  $("n1").setAttribute("aria-current","page");viewCatalog();window.scrollTo(0,back?SCROLL:0)}
+
+/* ---------- kits recomendados ---------- */
+/* Para mudar ou criar kits, edite esta lista. auto:true = faca e luva mais baratas do site no momento. */
+var KITS=[
+  {titulo:"Kit mais barato",desc:"A faca e a luva mais baratas do site agora. Muda sozinho conforme o mercado.",auto:true},
+  {titulo:"Kukri Boreal Forest + Arboreal",desc:"Kukri Knife Boreal Forest com Hand Wraps Arboreal.",faca:{base:"\u2605 Kukri Knife | Boreal Forest",wear:"Field-Tested"},luva:{base:"\u2605 Hand Wraps | Arboreal",wear:"Field-Tested"}},
+  {titulo:"Survival Rust Coat + Desert Shamagh",desc:"Survival Knife Rust Coat com Hand Wraps Desert Shamagh.",faca:{base:"\u2605 Survival Knife | Rust Coat",wear:"Battle-Scarred"},luva:{base:"\u2605 Hand Wraps | Desert Shamagh",wear:"Field-Tested"}},
+  {titulo:"Navaja Vanilla + Duct Tape",desc:"Navaja Knife vanilla com Hand Wraps Duct Tape.",faca:{base:"\u2605 Navaja Knife",wear:"\u00danico"},luva:{base:"\u2605 Hand Wraps | Duct Tape",wear:"Field-Tested"}},
+  {titulo:"Shadow Daggers Autotronic + Needle Point",desc:"Shadow Daggers Autotronic com Broken Fang Gloves Needle Point.",faca:{base:"\u2605 Shadow Daggers | Autotronic",wear:"Field-Tested"},luva:{base:"\u2605 Broken Fang Gloves | Needle Point",wear:"Field-Tested"}},
+  {titulo:"Ursus Rust Coat + Constrictor",desc:"Ursus Knife Rust Coat com Hand Wraps Constrictor.",faca:{base:"\u2605 Ursus Knife | Rust Coat",wear:"Battle-Scarred"},luva:{base:"\u2605 Hand Wraps | Constrictor",wear:"auto"}},
+  {titulo:"Survival Vanilla + Unhinged",desc:"Survival Knife vanilla com Broken Fang Gloves Unhinged.",faca:{base:"\u2605 Survival Knife",wear:"\u00danico"},luva:{base:"\u2605 Broken Fang Gloves | Unhinged",wear:"Field-Tested"}},
+  {titulo:"Paracord Case Hardened + Hydra Case Hardened",desc:"Paracord Knife Case Hardened com Hydra Gloves Case Hardened.",faca:{base:"\u2605 Paracord Knife | Case Hardened",wear:"Field-Tested"},luva:{base:"\u2605 Hydra Gloves | Case Hardened",wear:"Field-Tested"}},
+  {titulo:"Huntsman Lore + Yellow-banded",desc:"Huntsman Knife Lore com Broken Fang Gloves Yellow-banded.",faca:{base:"\u2605 Huntsman Knife | Lore",wear:"Field-Tested"},luva:{base:"\u2605 Broken Fang Gloves | Yellow-banded",wear:"Field-Tested"}},
+  {titulo:"Falchion Gamma Doppler + Overprint",desc:"Falchion Knife Gamma Doppler com Hand Wraps Overprint.",faca:{base:"\u2605 Falchion Knife | Gamma Doppler",wear:"Factory New"},luva:{base:"\u2605 Hand Wraps | Overprint",wear:"Field-Tested"}},
+  {titulo:"Bayonet Bright Water + Mogul",desc:"Bayonet Bright Water com Specialist Gloves Mogul.",faca:{base:"\u2605 Bayonet | Bright Water",wear:"Field-Tested"},luva:{base:"\u2605 Specialist Gloves | Mogul",wear:"Field-Tested"}},
+  {titulo:"Skeleton Night Stripe + Seigaiha",desc:"Skeleton Knife Night Stripe com Driver Gloves Seigaiha.",faca:{base:"\u2605 Skeleton Knife | Night Stripe",wear:"Field-Tested"},luva:{base:"\u2605 Driver Gloves | Seigaiha",wear:"Field-Tested"}},
+  {titulo:"Classic Blue Steel + Field Agent",desc:"Classic Knife Blue Steel com Specialist Gloves Field Agent.",faca:{base:"\u2605 Classic Knife | Blue Steel",wear:"Field-Tested"},luva:{base:"\u2605 Specialist Gloves | Field Agent",wear:"Field-Tested"}},
+  {titulo:"Nomad Crimson Web + Dragon Fists",desc:"Nomad Knife Crimson Web com Driver Gloves Dragon Fists.",faca:{base:"\u2605 Nomad Knife | Crimson Web",wear:"Field-Tested"},luva:{base:"\u2605 Driver Gloves | Dragon Fists",wear:"Field-Tested"}},
+  {titulo:"Stiletto Slaughter + Scarlet Shamagh",desc:"Stiletto Knife Slaughter com Sport Gloves Scarlet Shamagh.",faca:{base:"\u2605 Stiletto Knife | Slaughter",wear:"Minimal Wear"},luva:{base:"\u2605 Sport Gloves | Scarlet Shamagh",wear:"Field-Tested"}},
+  {titulo:"Talon Rust Coat + Big Game",desc:"Talon Knife Rust Coat com Sport Gloves Big Game.",faca:{base:"\u2605 Talon Knife | Rust Coat",wear:"Battle-Scarred"},luva:{base:"\u2605 Sport Gloves | Big Game",wear:"Field-Tested"}},
+  {titulo:"Flip Tiger Tooth + Omega",desc:"Flip Knife Tiger Tooth com Sport Gloves Omega.",faca:{base:"\u2605 Flip Knife | Tiger Tooth",wear:"Factory New"},luva:{base:"\u2605 Sport Gloves | Omega",wear:"Field-Tested"}},
+  {titulo:"Butterfly Ultraviolet + Imperial Plaid",desc:"Butterfly Knife Ultraviolet com Driver Gloves Imperial Plaid.",faca:{base:"\u2605 Butterfly Knife | Ultraviolet",wear:"Field-Tested"},luva:{base:"\u2605 Driver Gloves | Imperial Plaid",wear:"Field-Tested"}},
+  {titulo:"Bowie Ultraviolet + Plum Quill",desc:"Bowie Knife Ultraviolet com Driver Gloves Plum Quill.",faca:{base:"\u2605 Bowie Knife | Ultraviolet",wear:"Field-Tested"},luva:{base:"\u2605 Driver Gloves | Plum Quill",wear:"Field-Tested"}},
+  {titulo:"Bayonet Doppler + Cobalt Skulls",desc:"Bayonet Doppler com Hand Wraps Cobalt Skulls.",faca:{base:"\u2605 Bayonet | Doppler",wear:"Factory New"},luva:{base:"\u2605 Hand Wraps | Cobalt Skulls",wear:"Field-Tested"}},
+  {titulo:"Butterfly Slaughter + Slingshot",desc:"Butterfly Knife Slaughter com Sport Gloves Slingshot.",faca:{base:"\u2605 Butterfly Knife | Slaughter",wear:"Minimal Wear"},luva:{base:"\u2605 Sport Gloves | Slingshot",wear:"Minimal Wear"}},
+  {titulo:"M9 Bayonet Crimson Web + Specialist Crimson Web",desc:"M9 Bayonet Crimson Web com Specialist Gloves Crimson Web.",faca:{base:"\u2605 M9 Bayonet | Crimson Web",wear:"Field-Tested",foto:"Factory New"},luva:{base:"\u2605 Specialist Gloves | Crimson Web",wear:"Field-Tested"}},
+  {titulo:"Butterfly Gamma Doppler Emerald + Hedge Maze",desc:"Butterfly Knife Gamma Doppler Emerald com Sport Gloves Hedge Maze.",faca:{base:"\u2605 Butterfly Knife | Gamma Doppler",wear:"Factory New",phase:"Emerald"},luva:{base:"\u2605 Sport Gloves | Hedge Maze",wear:"Field-Tested"}},
+  {titulo:"Karambit Doppler Ruby + Crimson Kimono",desc:"Karambit Doppler Ruby com Specialist Gloves Crimson Kimono.",faca:{base:"\u2605 Karambit | Doppler",wear:"Factory New",phase:"Ruby"},luva:{base:"\u2605 Specialist Gloves | Crimson Kimono",wear:"Field-Tested"}},
+  {titulo:"M9 Bayonet Doppler Sapphire + Superconductor",desc:"M9 Bayonet Doppler Sapphire com Sport Gloves Superconductor.",faca:{base:"\u2605 M9 Bayonet | Doppler",wear:"Factory New",phase:"Sapphire"},luva:{base:"\u2605 Sport Gloves | Superconductor",wear:"Field-Tested"}},
+  {titulo:"Flip Doppler P2 + Vice",desc:"Flip Knife Doppler P2 com Sport Gloves Vice.",faca:{base:"\u2605 Flip Knife | Doppler",wear:"Factory New",phase:"P2"},luva:{base:"\u2605 Sport Gloves | Vice",wear:"Field-Tested"}},
+  {titulo:"Nomad Marble Fade + Blaze",desc:"Nomad Knife Marble Fade com Sport Gloves Blaze.",faca:{base:"\u2605 Nomad Knife | Marble Fade",wear:"Factory New"},luva:{base:"\u2605 Sport Gloves | Blaze",wear:"Field-Tested"}},
+  {titulo:"Stiletto Urban Masked + Smoke Out",desc:"Stiletto Knife Urban Masked com Moto Gloves Smoke Out.",faca:{base:"\u2605 Stiletto Knife | Urban Masked",wear:"Field-Tested"},luva:{base:"\u2605 Moto Gloves | Smoke Out",wear:"Field-Tested"}},
+  {titulo:"Huntsman Gamma Doppler P2 + Hand Sweaters",desc:"Huntsman Knife Gamma Doppler P2 com Driver Gloves Hand Sweaters.",faca:{base:"\u2605 Huntsman Knife | Gamma Doppler",wear:"Factory New",phase:"P2"},luva:{base:"\u2605 Driver Gloves | Hand Sweaters",wear:"Field-Tested"}},
+  {titulo:"Survival Marble Fade + Sunburst",desc:"Survival Knife Marble Fade com Specialist Gloves Sunburst.",faca:{base:"\u2605 Survival Knife | Marble Fade",wear:"Factory New"},luva:{base:"\u2605 Specialist Gloves | Sunburst",wear:"Field-Tested"}},
+  {titulo:"Kukri Fade + Specialist Fade",desc:"Kukri Knife Fade com Specialist Gloves Fade.",faca:{base:"\u2605 Kukri Knife | Fade",wear:"Factory New"},luva:{base:"\u2605 Specialist Gloves | Fade",wear:"Field-Tested"}},
+  {titulo:"Karambit Gamma Doppler + Lime Polycam",desc:"Karambit Gamma Doppler com Specialist Gloves Lime Polycam.",faca:{base:"\u2605 Karambit | Gamma Doppler",wear:"Factory New"},luva:{base:"\u2605 Specialist Gloves | Lime Polycam",wear:"Field-Tested"}},
+  {titulo:"Flip Gamma Doppler P1 + Brocade Flowers",desc:"Flip Knife Gamma Doppler P1 com Driver Gloves Brocade Flowers.",faca:{base:"\u2605 Flip Knife | Gamma Doppler",wear:"Factory New",phase:"P1"},luva:{base:"\u2605 Driver Gloves | Brocade Flowers",wear:"Field-Tested"}},
+  {titulo:"Survival Doppler P4 + Wave Chaser",desc:"Survival Knife Doppler P4 com Driver Gloves Wave Chaser.",faca:{base:"\u2605 Survival Knife | Doppler",wear:"Factory New",phase:"P4"},luva:{base:"\u2605 Driver Gloves | Wave Chaser",wear:"Field-Tested"}},
+  {titulo:"Talon Damascus Steel + King Snake",desc:"Talon Knife Damascus Steel com Driver Gloves King Snake.",faca:{base:"\u2605 Talon Knife | Damascus Steel",wear:"Field-Tested"},luva:{base:"\u2605 Driver Gloves | King Snake",wear:"Field-Tested"}},
+  {titulo:"Stiletto Doppler P4 + Cloud Chaser",desc:"Stiletto Knife Doppler P4 com Specialist Gloves Cloud Chaser.",faca:{base:"\u2605 Stiletto Knife | Doppler",wear:"Factory New",phase:"P4"},luva:{base:"\u2605 Specialist Gloves | Cloud Chaser",wear:"Field-Tested"}},
+  {titulo:"Bayonet Black Laminate + Blackbook",desc:"Bayonet Black Laminate com Specialist Gloves Blackbook.",faca:{base:"\u2605 Bayonet | Black Laminate",wear:"Field-Tested"},luva:{base:"\u2605 Specialist Gloves | Blackbook",wear:"Field-Tested"}},
+  {titulo:"Survival Doppler P1 + Violet Beadwork",desc:"Survival Knife Doppler P1 com Sport Gloves Violet Beadwork.",faca:{base:"\u2605 Survival Knife | Doppler",wear:"Factory New",phase:"P1"},luva:{base:"\u2605 Sport Gloves | Violet Beadwork",wear:"Field-Tested"}}
+];
+var WEARPT={"Único":"Sem desgaste (vanilla)","Factory New":"Nova de fábrica","Minimal Wear":"Pouco usada","Field-Tested":"Testada em campo","Well-Worn":"Bem desgastada","Battle-Scarred":"Veterana de guerra"};
+function kitPiece(ref){if(!ref||!CAT)return null;var g=CAT.items.filter(function(x){return x.base===ref.base&&x.kind==="Normal"})[0];if(!g||!g.wears)return null;var w=ref.wear;
+  if(w==="auto"){var bp=null;(nowear(g)?[NW]:CFG.wears).forEach(function(ww){var x=g.wears[ww];if(!(x&&x.usd>0))return;var p=brl(x.usd);if(p!=null&&(!bp||p<bp.price))bp={g:g,wear:ww,price:p,usd:x.usd,wname:x.name}});return bp}
+  var wx=g.wears[w],x=wx;if(ref.phase){x=x&&x.phases&&x.phases[ref.phase]}if(!(x&&x.usd>0))return null;var p=brl(x.usd);return p==null?null:{g:g,wear:w,price:p,phase:ref.phase||"",foto:ref.foto||"",usd:x.usd,wname:wx.name}}
+function kitRoute(pc){return"#/item/"+encodeURIComponent(pc.g.base)+(pc.wear===NW?"":"/"+encodeURIComponent(pc.wear))+(pc.phase?"?phase="+encodeURIComponent(pc.phase):"")}
+function kitCheapest(cat){var bg=null;CAT.items.forEach(function(g){if(g.cat!==cat||g.kind!=="Normal")return;(nowear(g)?[NW]:(CFG.wears||[])).forEach(function(w){var x=g.wears[w];if(!(x&&x.usd>0))return;var p=brl(x.usd);if(p!=null&&(!bg||p<bg.price))bg={g:g,wear:w,price:p,usd:x.usd,wname:x.name}})});return bg}
+function kitItem(pc){var nw=pc.wear===NW,im=phImg(pc.g,pc.phase)||(pc.foto&&pc.g.wear_images&&pc.g.wear_images[pc.foto])||pc.g.image,col=phColor(pc.phase)||pc.g.color;
+  return nw?{k:"N:"+pc.wname,name:pc.wname,usd:pc.usd,max:99,img:im,color:col}:{k:"W:"+pc.wname+(pc.phase?"~"+pc.phase:""),name:pc.wname,det:(pc.phase?pc.phase+" \u00b7 ":"")+"an\u00fancio mais barato do site",usd:pc.usd,one:true,img:im,color:col}}
+function kitBuild(k){var f=k.auto?kitCheapest("Facas"):kitPiece(k.faca),l=k.auto?kitCheapest("Luvas"):kitPiece(k.luva);return{k:k,f:f,l:l,total:(f&&l)?f.price+l.price:null}}
+function kitRow(pc,tipo){var r=mk("div","kitrow");var im=phImg(pc.g,pc.phase)||(pc.foto&&pc.g.wear_images&&pc.g.wear_images[pc.foto])||pc.g.image;var th=vis(im,function(){go(kitRoute(pc))},phColor(pc.phase)||pc.g.color);th.classList.add("kitimg");r.appendChild(th);
+  var d=mk("div","kitinfo");d.appendChild(mk("small","tag",tipo));d.appendChild(mk("b",null,pc.g.base+(pc.phase?" \u00b7 "+pc.phase:"")));d.appendChild(mk("span","tag",WEARPT[pc.wear]||pc.wear));r.appendChild(d);
+  var pr=mk("div","kitpr");pr.appendChild(mk("b",null,money(pc.price)));var bt=mk("button","chip","Ver anúncios");bt.type="button";bt.onclick=function(){go(kitRoute(pc))};pr.appendChild(bt);r.appendChild(pr);return r}
+function viewKits(){var app=$("app");clr(app);var h=mk("div","head"),t=mk("div");t.appendChild(mk("h1",null,"Kits recomendados"));t.appendChild(mk("div","tag","Faca e luva escolhidas por mim, do mais barato ao mais caro. Os preços acompanham o mercado."));h.appendChild(t);app.appendChild(h);
+  if(!CAT||!CFG){app.appendChild(mk("div","empty","Carregando…"));return}
+  var all=KITS.map(kitBuild),list=all.filter(function(x){return x.f&&x.l}),miss=all.length-list.length;list.sort(function(a,b){return a.total-b.total});
+  var loading=miss>0&&CAT.complete===false;
+  if(loading){app.appendChild(mk("div","status","Carregando o catálogo… os kits aparecem em instantes."));clearTimeout(timer);timer=setTimeout(function(){if(ROUTE!=="/kits")return;loadCatalog().then(function(){if(ROUTE==="/kits")viewKits()}).catch(function(){})},4000)}
+  if(!list.length&&!loading){app.appendChild(mk("div","empty","Nenhum kit disponível agora."));return}
+  var gr=mk("div","kitgrid");app.appendChild(gr);
+  list.forEach(function(x){var c=mk("article","card kit");c.appendChild(mk("h2",null,x.k.titulo));c.appendChild(mk("p","tag",x.k.desc));c.appendChild(kitRow(x.f,"Faca"));c.appendChild(kitRow(x.l,"Luva"));
+    var tt=mk("div","kittot");tt.appendChild(mk("span",null,"Kit completo"));tt.appendChild(mk("b",null,money(x.total)));c.appendChild(tt);
+    var its=[kitItem(x.f),kitItem(x.l)],kb=mk("button","buy kitadd");kb.type="button";
+    function mark(){var on=its.every(function(i){return cartFind(i.k)});kb.textContent=on?"Kit no carrinho \u2713 (tirar)":"Adicionar kit ao carrinho";kb.setAttribute("aria-pressed",String(on))}
+    kb.onclick=function(){var on=its.every(function(i){return cartFind(i.k)});if(on)its.forEach(function(i){cartRemove(i.k)});else its.forEach(function(i){if(!cartFind(i.k))cartAdd(i)});mark()};mark();c.appendChild(kb);
+    var ob=mk("p","tag","Entra o an\u00fancio mais barato de cada pe\u00e7a. Para escolher outro float, toque em \"Ver an\u00fancios\" na pe\u00e7a.");c.appendChild(ob);gr.appendChild(c)})
+  if(loading)all.filter(function(x){return !(x.f&&x.l)}).forEach(function(x){var c=mk("article","card kit");c.appendChild(mk("h2",null,x.k.titulo));c.appendChild(mk("p","tag",x.k.desc));c.appendChild(mk("p","tag","Carregando preços…"));c.setAttribute("data-pend","1");gr.appendChild(c)});}
+/* ---------- página inicial ---------- */
+var ABOUT={foto:"/eu.jpg",titulo:"Quem é Salamito?",txt:["Sou o Saimon, dono da SalamitoSkins. Desde criança sempre pesquisei sobre diferentes tipos de investimentos, e tudo começou com uma simples cápsula. Hoje eu vivo disso e agradeço a cada um de vocês que fez isso ser possível.","Aqui você fala direto comigo: escolhe a skin, monta o pedido e fecha pelo WhatsApp."]};
+var AVC=["#2457e6","#7c3aed","#0e9f8e","#d97706","#db2777","#4f46e5"];
+var IGSVG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg>';
+function sellLink(){return CFG&&CFG.ig?CFG.ig:"https://wa.me/"+(CFG&&CFG.whatsapp||"")+"?text="+encodeURIComponent("Olá! Quero vender minhas skins.")}
+function aExt(cls,txt,href){var a=mk("a",cls,txt);a.href=href;a.target="_blank";a.rel="noopener noreferrer";return a}
+function viewInfo(){
+  var app=$("app");clr(app);var w=mk("section","info");w.appendChild(mk("h1",null,"Como funciona"));
+  function sec(t,list){w.appendChild(mk("h2",null,t));list.forEach(function(x){w.appendChild(typeof x==="string"?mk("p",null,x):x)})}
+  var wa=CFG&&CFG.whatsapp?"https://wa.me/"+CFG.whatsapp:"";
+  sec("Quem somos",["Salamito Skins é uma loja de skins de CS2 com empresa registrada.",(function(){var b=mk("div","box");b.appendChild(mk("b",null,"CNPJ: 64.879.450/0001-89"));return b})()]);
+  sec("Prazo de entrega",[(function(){var b=mk("div","box");b.appendChild(mk("b",null,"Até 12 horas"));b.appendChild(mk("p",null,"Depois da confirmação do pagamento, a entrega é feita por meio do seu tradelink que você informou no pedido."));return b})(),"Itens em Trade Protect (veja abaixo) são enviados assim que liberarem. A data de liberação aparece no anúncio e no carrinho."]);
+  sec("O que é Trade Protect?",["É um bloqueio de segurança da própria Steam. Skins que uma conta recebe por troca ou compra ficam travadas por um período (7 dias) e não podem ser negociadas até esse prazo acabar. Durante esse tempo, você pode reverter a troca pela Steam.","Por isso, quando uma skin do nosso estoque está em Trade Protect, o anúncio mostra \"libera em\" com a data. Você já pode fechar o pedido, e o item é enviado assim que liberar."] );
+  sec("Como é o pagamento?",["O pagamento é por Pix, com QR Code e copia-e-cola gerados no carrinho. Pague só depois que o Salamito confirmar o seu pedido no WhatsApp.","O orçamento sai com um código assinado: se qualquer número do pedido for alterado, a assinatura deixa de bater. O preço final do pedido é o que está no orçamento. Se um anúncio for cancelado ou vendido antes do fechamento, o preço pode mudar para mais ou para menos, e a diferença é combinada com você.","Aceitamos também cripto (USDT) e cartão de crédito (com alguns requisitos) enviados no privado."]);
+  sec("Upgrade",["Você entra com a Steam (login oficial, o site nunca vê a sua senha), escolhe as skins do seu inventário e o site calcula o crédito de cada uma. Se a soma for menor que o item que você quer, você paga só a diferença no Pix.","Se o valor das suas skins passar do valor do pedido, o excedente é pago em 7 dias a partir do recebimento das suas skins (prazo de reversão de trocas da Steam).","Skins com float, pattern, adesivo ou fase especial podem valer mais ou menos que a estimativa. Nesses casos o valor final é combinado no privado antes do fechamento."]);
+  app.appendChild(w)}
+function viewHome(){
+  var app=$("app");clr(app);var my=++seq;
+  var hero=mk("section","hero"),l=mk("div"),e=mk("div","eyebrow","Negociação direta e segura");l.appendChild(e);
+  var h=mk("h1");h.appendChild(document.createTextNode("Sua próxima "));h.appendChild(mk("em",null,"skin favorita"));h.appendChild(document.createTextNode(" está aqui."));l.appendChild(h);
+  l.appendChild(mk("p","lead","Veja float, pattern e adesivos reais de cada peça, monte seu pedido e feche pelo WhatsApp, falando direto com o dono da loja."));
+  var cta=mk("div","cta"),c1=mk("a","p","Explorar catálogo →");c1.href="/catalogo";c1.setAttribute("data-go","#/");cta.appendChild(c1);
+  cta.appendChild(aExt("s","Vender minhas skins",sellLink()));l.appendChild(cta);
+  var tk=mk("div","ticks");["Preço final transparente","Atendimento direto","Pedido pelo WhatsApp"].forEach(function(t){tk.appendChild(mk("span",null,t))});l.appendChild(tk);hero.appendChild(l);
+  var v=mk("div","herovis"),im=mk("img");im.src=LOGO();im.alt="";v.appendChild(im);hero.appendChild(v);app.appendChild(hero);
+  var tr=mk("div","trio");[["Catálogo atualizado em tempo real","Preços em reais, direto do mercado, com filtro por tipo, cor e float."],["Conversa direta","Tire dúvidas com quem entende de CS2 antes de fechar."],["Pedido pelo WhatsApp","Você informa nome e tradelink e a gente continua por lá."]].forEach(function(x){var d=mk("div");d.appendChild(mk("b",null,x[0]));d.appendChild(mk("small",null,x[1]));tr.appendChild(d)});app.appendChild(tr);
+  var st=mk("section","sec");st.appendChild(mk("div","eyebrow","Como funciona"));st.appendChild(mk("h2",null,"Do catálogo ao seu inventário"));
+  var sg=mk("div","steps");[["Explore o catálogo","Use a busca e os filtros para achar a skin ideal para você."],["Monte o pedido","Adicione as skins e acompanhe o total em reais."],["Feche pelo WhatsApp","Informe nome e tradelink e combine a entrega."]].forEach(function(x,i){var d=mk("div");d.appendChild(mk("i",null,String(i+1)));d.appendChild(mk("b",null,x[0]));d.appendChild(mk("small",null,x[1]));sg.appendChild(d)});st.appendChild(sg);app.appendChild(st);
+  var ab=mk("section","sec about"),ph=mk("div","ph"),fi=mk("img");fi.src=ABOUT.foto;fi.alt="Foto do dono da loja";fi.onerror=function(){fi.src="/logo.png";fi.style.objectFit="contain";fi.style.padding="18%";fi.onerror=null};ph.appendChild(fi);ab.appendChild(ph);
+  var at=mk("div");at.appendChild(mk("div","eyebrow","Sobre mim"));at.appendChild(mk("h2",null,ABOUT.titulo));ABOUT.txt.forEach(function(t){at.appendChild(mk("p",null,t))});
+  var c2=mk("div","cta");var b1=mk("a","p","Falar comigo");b1.href="https://wa.me/"+(CFG&&CFG.whatsapp||"");b1.target="_blank";b1.rel="noopener noreferrer";c2.appendChild(b1);if(CFG&&CFG.ig)c2.appendChild(aExt("s","Ver Instagram",CFG.ig));at.appendChild(c2);ab.appendChild(at);app.appendChild(ab);
+  var fb=mk("section","sec");fb.id="fb";var fh=mk("div","fbhead"),ft=mk("div");ft.appendChild(mk("div","eyebrow","Depoimentos"));ft.appendChild(mk("h2",null,"Feedbacks de quem já negociou"));fh.appendChild(ft);
+  var fl=mk("div","cta");fl.style.margin="0";fh.appendChild(fl);fb.appendChild(fh);var fg=mk("div","fbgrid");fb.appendChild(fg);app.appendChild(fb);
+  var fin=mk("div","final"),fx=mk("div");fx.appendChild(mk("div","eyebrow","Compra e venda"));fx.appendChild(mk("h2",null,"Quer vender suas skins?"));fx.appendChild(mk("p",null,"Fale comigo para avaliar seus itens e combinar a negociação."));fin.appendChild(fx);
+  var fc=mk("div","cta");fc.style.margin="0";fc.appendChild(aExt("p","Chamar no "+(CFG&&CFG.ig?"Instagram":"WhatsApp")+" →",sellLink()));fin.appendChild(fc);app.appendChild(fin);
+  fetch("/api/feedbacks").then(function(r){return r.json()}).then(function(d){
+    if(my!==seq)return;var it=(d&&d.items)||[];if(!it.length){fb.hidden=true;return}
+    if(CFG&&CFG.ig_post)fl.appendChild(aExt("s","Ver todos no Instagram ("+(d.total||it.length)+")",CFG.ig_post));
+    it.slice(0,9).forEach(function(x,i){var c=CFG&&CFG.ig_post?aExt("fbc","",CFG.ig_post):mk("div","fbc");c.appendChild(mk("p",null,x.t));var w=mk("div","fbw"),av=mk("span","av",x.u.charAt(0).toUpperCase());av.style.background=AVC[i%AVC.length];w.appendChild(av);
+      var n=mk("div");n.appendChild(mk("b",null,"@"+x.u));n.appendChild(mk("small",null,x.d?x.d.split("-").reverse().join("/"):"Comentário no Instagram"));w.appendChild(n);
+      var ig=mk("span","igb");ig.innerHTML=IGSVG;ig.appendChild(document.createTextNode("Instagram"));w.appendChild(ig);c.appendChild(w);fg.appendChild(c)})
+  }).catch(function(){fb.hidden=true})
+}
+
+function nostock(){return CAT&&CAT.complete===false?"carregando…":"sem estoque"}
+function itemSig(){var m=/^\/item\/([^\/?]+)/.exec(ROUTE||"");if(!m||!CAT)return"";var b=decodeURIComponent(m[1]),g=CAT.items.filter(function(x){return x.base===b})[0];return g?JSON.stringify([g.wears,CAT.complete]):""}
+function tick(){var before=itemSig();loadCatalog().then(function(){
+    if(ROUTE==="/"){var g=$("grid");if(g)draw()}else if(inCart()){if(repriceLocal())viewCart(true)}else if(itemSig()!==before){view()}
+    setTimeout(tick,CAT&&CAT.complete===false?15000:60000)}).catch(function(){setTimeout(tick,30000)})}
+function loadCatalog(){return fetch("/api/catalog").then(function(r){return r.json()}).then(function(c){CAT=c;PMAX=Math.ceil(c.max_brl||0);saveBoot()})}
+function saveBoot(){try{if(CAT&&CAT.complete!==false&&CFG&&CAT.items&&CAT.items.length){var j=JSON.stringify({t:Date.now(),c:CAT,f:CFG});if(j.length<3500000)localStorage.setItem("sk_boot",j)}}catch(e){}}
+var STARTED=false;
+function startApp(){STARTED=true;cartBadge();
+  window.addEventListener("popstate",function(){var c=fromLoc();if(c!==ROUTE){ROUTE=c;view()}});view();
+  setTimeout(tick,CAT&&CAT.complete===false?15000:60000)}
+(function(){var cb=null;try{cb=JSON.parse(localStorage.getItem("sk_boot")||"null")}catch(e){}
+  if(cb&&cb.c&&cb.f&&cb.c.items&&Date.now()-cb.t<6*3600000){CFG=cb.f;CAT=cb.c;PMAX=Math.ceil(CAT.max_brl||0);startApp()}
+  Promise.all([fetch("/api/config").then(function(r){return r.json()}),fetch("/api/catalog").then(function(r){return r.json()})]).then(function(a){
+    var before=STARTED?itemSig():"";CFG=a[0];CAT=a[1];PMAX=Math.ceil(CAT.max_brl||0);saveBoot();
+    if(!STARTED){startApp();return}
+    if(ROUTE==="/"){var g=$("grid");if(g)draw()}else if(inCart()){if(repriceLocal())viewCart(true)}else if(itemSig()!==before){view()}
+  }).catch(function(){if(!STARTED){var ap=$("app");ap.textContent="";ap.appendChild(mk("p","empty","Sem conexão com o servidor. Recarregue a página."))}})})();
+</script>
+</body>
+</html>
