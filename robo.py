@@ -83,6 +83,38 @@ def ler_docs(z, kind, cnpjs):
                     d["dre"].setdefault(p, {})[cd] = (norm(r["DS_CONTA"]), val)
                 elif ult:
                     d["bpp"][cd] = (norm(r["DS_CONTA"]), val)
+    fcx = {}
+    try:
+        for tipo in ("con", "ind"):
+            for r in linhas(z, f"{kind}_cia_aberta_dfc_mi_{tipo}_"):
+                c = so(r["CNPJ_CIA"])
+                if c not in cnpjs:
+                    continue
+                cd = r["CD_CONTA"].strip()
+                if not cd.startswith("6.0"):
+                    continue
+                k = (c, r["DT_REFER"], tipo)
+                v = int(num(r.get("VERSAO")) or 1)
+                d = fcx.get(k)
+                if d is None or v > d["v"]:
+                    d = fcx[k] = {"v": v, "p": {}}
+                if v < d["v"]:
+                    continue
+                val = num(r["VL_CONTA"]) * (1000 if norm(r.get("ESCALA_MOEDA")).startswith("mil") else 1)
+                ult = not norm(r["ORDEM_EXERC"]).startswith("pen")
+                p = d["p"].setdefault((ult, r.get("DT_INI_EXERC") or "", r["DT_FIM_EXERC"]), {"cfo": None, "capex": 0.0, "dep": 0.0, "div": 0.0})
+                n = norm(r["DS_CONTA"])
+                if cd == "6.01":
+                    p["cfo"] = val
+                elif cd.startswith("6.02.") and cd.count(".") == 2 and ("imobilizado" in n or "intangive" in n) and val < 0 and "venda" not in n and "alienac" not in n:
+                    p["capex"] += -val
+                elif cd.startswith("6.01.01.") and cd.count(".") == 3 and ("deprecia" in n or "amortiza" in n or "exaust" in n) and "direito de uso" not in n and val > 0:
+                    p["dep"] += val
+                elif cd.startswith("6.03.") and cd.count(".") == 2 and ("dividend" in n or "juros sobre" in n or "jscp" in n or "jcp" in n) and val < 0:
+                    p["div"] += -val
+    except Exception as ex:
+        print("DFC falhou", kind, ex)
+        fcx = {}
     qt = {}
     for r in linhas(z, "composicao_capital"):
         c = so(r.get("CNPJ_CIA"))
@@ -97,7 +129,8 @@ def ler_docs(z, kind, cnpjs):
         e = patrimonio(d["bpp"])
         if e is None or not d["dre"]:
             continue
-        out[(c, dt)] = {"dre": d["dre"], "pl": e, "qt": qt.get((c, dt))}
+        f = fcx.get((c, dt, tipo)) or fcx.get((c, dt, "ind" if tipo == "con" else "con"))
+        out[(c, dt)] = {"dre": d["dre"], "pl": e, "qt": qt.get((c, dt)), "fc": f["p"] if f else {}}
     return out
 
 def lucro(d):
@@ -116,6 +149,12 @@ def patrimonio(b):
             menos = sum(x for c2, (n2, x) in b.items() if c2.startswith(cd + ".") and c2.count(".") == cd.count(".") + 1 and "nao controlador" in n2)
             return v - menos
     return None
+
+def caixa(doc, p):
+    f = (doc.get("fc") or {}).get(p)
+    if not f or f["cfo"] is None:
+        return None
+    return [f["cfo"], f["capex"], f["dep"], f["div"]]
 
 def receita(d):
     return d.get("3.01", ("", 0.0))[1] or None
@@ -146,7 +185,8 @@ def principal():
         sys.exit("ERRO: poucos codigos encontrados na CVM; nada foi alterado")
     cnpjs = set(tic.values())
     hist = velho.get("hist", {})
-    anos = range(HOJE.year - 2, HOJE.year + 1) if hist else range(HOJE.year - 10, HOJE.year + 1)
+    fch = velho.get("fch", {})
+    anos = range(HOJE.year - 2, HOJE.year + 1) if hist and fch else range(HOJE.year - 10, HOJE.year + 1) if not hist else range(HOJE.year - 6, HOJE.year + 1)
     anual, ultimo, sem = {}, {}, 0
     for y in anos:
         z = baixar("dfp", y)
@@ -158,8 +198,10 @@ def principal():
             if not p:
                 continue
             p = min(p, key=lambda q: q[1])
-            x = {"lucro": lucro(doc["dre"][p]), "rec": receita(doc["dre"][p])}
+            x = {"lucro": lucro(doc["dre"][p]), "rec": receita(doc["dre"][p]), "fc": caixa(doc, p)}
             anual.setdefault(c, {})[dt] = x
+            if x["fc"]:
+                fch.setdefault(c, {})[dt[:4]] = [round(v / 1e6, 1) for v in x["fc"]] + [round(doc["pl"] / 1e6, 1) if doc["pl"] else None]
             if x["lucro"] is not None:
                 hist.setdefault(c, {})[dt[:4]] = [round(x["lucro"] / 1e6, 2), round((x["rec"] or 0) / 1e6, 1)]
                 if dt > ultimo.get(c, {}).get("ref", ""):
@@ -187,7 +229,11 @@ def principal():
             if tra:
                 q = [tr[1], lucro(doc["dre"][tr]), lucro(doc["dre"][tra]), receita(doc["dre"][tr]), receita(doc["dre"][tra])]
                 q = [q[0]] + [None if v is None else round(v / 1e6, 1) for v in q[1:]]
-            ultimo[c] = {"ref": dt, "ni": an["lucro"] + la - lb, "pl": doc["pl"], "qt": doc["qt"], "q": q}
+            fq = None
+            fa, fb = caixa(doc, (True,) + ac[1:]), caixa(doc, (False,) + ant[1:])
+            if an.get("fc") and fa and fb:
+                fq = [dt] + [round((an["fc"][i] + fa[i] - fb[i]) / 1e6, 1) for i in range(3)]
+            ultimo[c] = {"ref": dt, "ni": an["lucro"] + la - lb, "pl": doc["pl"], "qt": doc["qt"], "q": q, "fq": fq}
     if sem or not n_itr:
         print("ERRO: a CVM nao respondeu por completo; balancos mantidos")
         return
@@ -241,9 +287,12 @@ def principal():
         e["g"] = round(g[len(g) // 2], 4) if len(g) >= 3 else None
         e["q"] = ultimo.get(c, {}).get("q")
         e["ni"] = round(ultimo[c]["ni"] / 1e6, 2) if c in ultimo else None
+        fh = fch.get(c, {})
+        e["fc"] = [[int(y)] + fh[y] for y in sorted(fh)[-6:]] if fh else None
+        e["fq"] = ultimo.get(c, {}).get("fq")
         emp[c] = e
     sem_dado = sorted(set(base) - set(sai))
-    res = {"checagem": HOJE.isoformat(), "t": {t: dict(x, c=tic[t]) for t, x in sai.items()}, "c": emp, "cal": cal, "hist": hist, "sem": sem_dado, "avisos": avisos}
+    res = {"checagem": HOJE.isoformat(), "t": {t: dict(x, c=tic[t]) for t, x in sai.items()}, "c": emp, "cal": cal, "hist": hist, "fch": fch, "sem": sem_dado, "avisos": avisos}
     try:
         import robo_eua
         res["us"] = robo_eua.ler(velho.get("us"))
