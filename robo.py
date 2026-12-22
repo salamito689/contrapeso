@@ -106,7 +106,7 @@ def ler_docs(z, kind, cnpjs):
                 n = norm(r["DS_CONTA"])
                 if cd == "6.01":
                     p["cfo"] = val
-                elif cd.startswith("6.02.") and cd.count(".") == 2 and ("imobilizado" in n or "intangive" in n) and val < 0 and "venda" not in n and "alienac" not in n:
+                elif cd.startswith("6.02.") and cd.count(".") == 2 and ("imobilizado" in n or "intangive" in n or "ativo de contrato" in n or "ativos de contrato" in n or "ativo contratual" in n or "ativos contratuais" in n or "concess" in n or "infraestrutura" in n) and val < 0 and "venda" not in n and "alienac" not in n:
                     p["capex"] += -val
                 elif cd.startswith("6.01.01.") and cd.count(".") == 3 and ("deprecia" in n or "amortiza" in n or "exaust" in n) and "direito de uso" not in n and val > 0:
                     p["dep"] += val
