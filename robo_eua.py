@@ -68,6 +68,51 @@ def anual(g, tags, un="USD"):
                 o[k[1]] = v
     return o
 
+def extra(g, ref, dq):
+    """Numeros extras que os analistas dos EUA usam: margens, ROIC, divida, juros, recompras, FFO."""
+    o = {}
+    def tt(tags):
+        r = melhor(g, tags)
+        return r[0][0] if r and abs((D(r[0][1]) - D(ref)).days) <= 100 else None
+    def ins(tags):
+        for t in tags:
+            s = {k: v for k, v in serie(g, t).items() if k[0] is None}
+            if s:
+                k = max(s, key=lambda k: k[1])
+                if abs((D(k[1]) - D(dq)).days) <= 100:
+                    return s[k]
+        return None
+    M = lambda v: None if v is None else round(v / 1e6, 1)
+    o["op"] = M(tt(["OperatingIncomeLoss"]))
+    o["gp"] = M(tt(["GrossProfit"]))
+    o["rt"] = M(tt(RC))
+    o["ie"] = M(tt(["InterestExpense", "InterestExpenseNonoperating", "InterestExpenseDebt", "InterestExpenseDebtExcludingAmortization"]))
+    o["da"] = M(tt(["DepreciationDepletionAndAmortization", "DepreciationAndAmortization", "DepreciationAmortizationAndAccretionNet", "Depreciation"]))
+    o["bb"] = M(tt(["PaymentsForRepurchaseOfCommonStock"]))
+    o["sbc"] = M(tt(["ShareBasedCompensation"]))
+    o["tx"] = M(tt(["IncomeTaxExpenseBenefit"]))
+    o["pt"] = M(tt(["IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest", "IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"]))
+    o["gs"] = M(tt(["GainLossOnSaleOfProperties", "GainLossOnSaleOfPropertiesNetOfApplicableIncomeTaxes", "GainsLossesOnSalesOfInvestmentRealEstate", "GainLossOnSaleOfRealEstateInvestmentPropertyNet"]))
+    lt = ins(["LongTermDebt", "LongTermDebtAndCapitalLeaseObligationsIncludingCurrentMaturities", "DebtLongtermAndShorttermCombinedAmount"])
+    if lt is not None:
+        d = lt + (ins(["ShortTermBorrowings"]) or 0) + (ins(["CommercialPaper"]) or 0)
+    else:
+        nc = ins(["LongTermDebtNoncurrent", "LongTermDebtAndCapitalLeaseObligations"])
+        cu = ins(["DebtCurrent"])
+        if cu is None:
+            cu = (ins(["LongTermDebtCurrent", "LongTermDebtAndCapitalLeaseObligationsCurrent"]) or 0) + (ins(["ShortTermBorrowings"]) or 0) + (ins(["CommercialPaper"]) or 0)
+        d = None if nc is None else nc + cu
+    o["dbt"] = M(d)
+    c = ins(["CashAndCashEquivalentsAtCarryingValue", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents", "Cash"])
+    if c is not None:
+        c += ins(["ShortTermInvestments", "MarketableSecuritiesCurrent", "AvailableForSaleSecuritiesDebtSecuritiesCurrent"]) or 0
+    o["cx"] = M(c)
+    oa = anual(g, ["OperatingIncomeLoss"])
+    o["oh"] = [[e[:10], round(oa[e] / 1e6, 1)] for e in sorted(oa)[-7:]]
+    dp = anual(g, ["CommonStockDividendsPerShareCashPaid", "CommonStockDividendsPerShareDeclared"], "USD/shares")
+    o["dh"] = [[e[:10], round(dp[e], 4)] for e in sorted(dp)[-16:]]
+    return {k: v for k, v in o.items() if v not in (None, [])}
+
 def empresa(j):
     g = j.get("facts", {}).get("us-gaap", {})
     ni = melhor(g, NI)
@@ -119,7 +164,8 @@ def empresa(j):
     rh = [[e[:10], round(rv[e] / 1e6, 1)] for e in sorted(rv)[-7:]]
     ep = anual(g, ["EarningsPerShareDiluted", "EarningsPerShareBasic"], "USD/shares")
     eh = [[e[:10], round(ep[e], 3)] for e in sorted(ep)[-7:]]
-    return {"ni": round(lucro / 1e6, 1), "eq": round((eq[0] - p) / 1e6, 1), "dv": round(d / 1e6, 1), "g": cr, "sh": sh, "ref": ref, "h": [[k, h[k]] for k in sorted(h)[-10:]], "fcf": fcf, "fh": fh, "eh": eh, "rh": rh}
+    xi = extra(g, ref, eq[1])
+    return {**xi, "ni": round(lucro / 1e6, 1), "eq": round((eq[0] - p) / 1e6, 1), "dv": round(d / 1e6, 1), "g": cr, "sh": sh, "ref": ref, "h": [[k, h[k]] for k in sorted(h)[-10:]], "fcf": fcf, "fh": fh, "eh": eh, "rh": rh}
 
 def ler(velho):
     base = json.load(open("base_eua.json"))
